@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blunder Mono — Chess Game Review in a 62 KB Font</title>
+<meta name="description" content="Paste any Chess.com or Lichess PGN into a plain text box. Blunders, opening mistakes, sacrifices, and GM book moves highlight live inside a 62.5 KB OpenType font. Zero JavaScript." />
+<meta property="og:title" content="Blunder Mono — Chess Game Review in a 62 KB Font" />
+<meta property="og:description" content="Paste any Chess.com or Lichess PGN. Blunders, sacrifices, and book moves highlight live inside a pure OpenType font. Zero JS, zero engine." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Blunder Mono — Chess Game Review in a 62 KB Font" />
+<meta name="twitter:description" content="Paste any Chess.com or Lichess PGN into a plain textarea. Blunders, sacrifices, and book moves highlight live inside a pure OpenType font." />
+<meta name="twitter:image" content="/og.png" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23dc2626'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='monospace' font-weight='700' font-size='32' fill='%23fff'%3E??%3C/text%3E%3C/svg%3E" />
+<style>
+  @font-face {
+    font-family: 'Blunder Mono';
+    src: url('./fonts/BlunderMono.woff2') format('woff2'),
+         url('./fonts/BlunderMono.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-palette-values --blunder-light {
+    font-family: 'Blunder Mono';
+    base-palette: 0;
+  }
+  @font-palette-values --blunder-dark {
+    font-family: 'Blunder Mono';
+    base-palette: 1;
+  }
+
+  :root {
+    --bg: #f8f7f4;
+    --surface: #ffffff;
+    --surface-subtle: #f1efe9;
+    --border: #e4e1d8;
+    --border-strong: #d1cdc1;
+    --ink: #18181b;
+    --ink-muted: #52525b;
+    --ink-faint: #71717a;
+    --accent: #18181b;
+    --accent-fg: #ffffff;
+    --red: #dc2626;
+    --orange: #d97706;
+    --brown: #8c5a32;
+    --blue: #1d4ed8;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    --font-mono-plain: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0c0e13;
+    --surface: #13161e;
+    --surface-subtle: #1a1e28;
+    --border: #252a37;
+    --border-strong: #353c4f;
+    --ink: #f1f5f9;
+    --ink-muted: #94a3b8;
+    --ink-faint: #64748b;
+    --accent: #f8fafc;
+    --accent-fg: #0c0e13;
+    --red: #ff6b6b;
+    --orange: #ffa94d;
+    --brown: #d5a47d;
+    --blue: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px 72px;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+
+  .brand h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .meta-tag {
+    font-family: var(--font-mono-plain);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    color: var(--ink-muted);
+    letter-spacing: 0;
+  }
+
+  .subtitle {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 580px;
+  }
+
+  .actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  button, .btn {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 7px 13px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.12s, border-color 0.12s;
+  }
+  button:hover, .btn:hover {
+    background: var(--surface-subtle);
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+  }
+  .btn-primary:hover {
+    opacity: 0.9;
+    background: var(--accent);
+  }
+
+  .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+
+  .seg {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  .seg button.active {
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  }
+
+  .presets {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .presets button {
+    padding: 5px 10px;
+    font-size: 12.5px;
+    border-radius: 7px;
+    border-color: var(--border);
+  }
+  .presets button.active {
+    border-color: var(--ink);
+    font-weight: 600;
+  }
+
+  .telemetry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 10px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    font-size: 13px;
+  }
+  .counts {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .telemetry-note {
+    font-size: 12px;
+    color: var(--ink-faint);
+  }
+
+  .editor-shell {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0 0 12px 12px;
+    overflow: hidden;
+  }
+
+  #pgn-editor {
+    width: 100%;
+    min-height: 350px;
+    padding: 18px 22px;
+    border: none;
+    outline: none;
+    resize: vertical;
+    background: transparent;
+    color: var(--ink);
+    font-family: 'Blunder Mono', monospace;
+    font-palette: --blunder-light;
+    font-size: 16.5px;
+    line-height: 1.72;
+    font-feature-settings: "calt" 1;
+    font-variant-ligatures: contextual;
+  }
+  [data-theme="dark"] #pgn-editor {
+    font-palette: --blunder-dark;
+  }
+  #pgn-editor.mode-review { font-feature-settings: "calt" 1, "ss01" 0, "ss02" 0; }
+  #pgn-editor.mode-focus  { font-feature-settings: "calt" 1, "ss01" 1, "ss02" 0; }
+  #pgn-editor.mode-ink    { font-feature-settings: "calt" 1, "ss01" 0, "ss02" 1; }
+  #pgn-editor.mode-raw    { font-feature-settings: "calt" 0, "ss01" 0, "ss02" 0; font-variant-ligatures: none; }
+
+  .legend {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 12px 18px;
+    border-top: 1px solid var(--border);
+    background: var(--surface-subtle);
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    align-items: center;
+  }
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .mini-pill {
+    font-family: var(--font-mono-plain);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 999px;
+    color: #fff;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  @media (max-width: 760px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .card h2 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .card p {
+    margin: 0 0 12px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--ink-muted);
+  }
+
+  #plain-mirror {
+    width: 100%;
+    height: 140px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--ink-muted);
+    font-family: var(--font-mono-plain);
+    font-size: 12px;
+    line-height: 1.5;
+    resize: none;
+    outline: none;
+  }
+
+  table.bench {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  table.bench th, table.bench td {
+    text-align: left;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  table.bench th {
+    color: var(--ink-faint);
+    font-weight: 500;
+  }
+  table.bench td:last-child, table.bench th:last-child {
+    text-align: right;
+    font-family: var(--font-mono-plain);
+    font-weight: 600;
+  }
+  table.bench tr:last-child td { border-bottom: none; }
+
+  .footnote {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--ink-faint);
+    line-height: 1.5;
+  }
+
+  .gpos-probe {
+    position: fixed;
+    top: -9999px;
+    left: -9999px;
+    visibility: hidden;
+    white-space: pre;
+    font-family: 'Blunder Mono', monospace;
+    font-size: 100px;
+    font-variant-ligatures: contextual;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>
+        Blunder Mono
+        <span class="meta-tag">62.5 KB WOFF2</span>
+        <span class="meta-tag">Pure OpenType</span>
+      </h1>
+      <p class="subtitle">
+        Paste any Chess.com or Lichess PGN into the box below. Blunders, opening mistakes, tactical sacrifices, and GM book moves highlight directly inside the font.
+      </p>
+    </div>
+    <div class="actions">
+      <button id="theme-btn" type="button">Light mode</button>
+      <a class="btn" href="https://github.com/aryankeluskar/blunder-mono" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="btn" href="./fonts/BlunderMono.woff2" download>WOFF2</a>
+      <a class="btn btn-primary" href="./fonts/BlunderMono.ttf" download>Download TTF</a>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="seg" role="tablist" aria-label="Font display mode">
+      <button type="button" class="active" data-mode="review">Review</button>
+      <button type="button" data-mode="focus">Blunders Focus</button>
+      <button type="button" data-mode="ink">Ink Only</button>
+      <button type="button" data-mode="raw">Raw PGN</button>
+    </div>
+
+    <div class="presets" aria-label="Example games">
+      <button type="button" class="active" data-preset="user">526 vs 485 (Chess.com)</button>
+      <button type="button" data-preset="opera">Morphy's Opera (1858)</button>
+      <button type="button" data-preset="clocks">With Clock Comments</button>
+      <button type="button" data-preset="traps">Opening Traps</button>
+    </div>
+  </div>
+
+  <div class="telemetry">
+    <div class="counts" id="telemetry-counts">
+      <span class="stat"><span class="dot" style="background:var(--red)"></span><span id="c-blunder">—</span> Blunders</span>
+      <span class="stat"><span class="dot" style="background:var(--orange)"></span><span id="c-mistake">—</span> Mistakes / Inacc</span>
+      <span class="stat"><span class="dot" style="background:var(--blue)"></span><span id="c-great">—</span> Great / Brilliant / Mate</span>
+      <span class="stat"><span class="dot" style="background:var(--brown)"></span><span id="c-book">—</span> Book</span>
+    </div>
+    <span class="telemetry-note">Read from GPOS text width</span>
+  </div>
+
+  <div class="editor-shell">
+    <textarea id="pgn-editor" class="mode-review" spellcheck="false" aria-label="Chess PGN editor"></textarea>
+    <div class="legend">
+      <span class="legend-item"><span class="mini-pill" style="background:#ef4444">??</span> Blunder</span>
+      <span class="legend-item"><span class="mini-pill" style="background:#f59e0b">?</span> Mistake</span>
+      <span class="legend-item"><span class="mini-pill" style="background:#eab308;color:#1c1917">?!</span> Inaccuracy</span>
+      <span class="legend-item"><span class="mini-pill" style="background:#b98456">Book</span> GM Book</span>
+      <span class="legend-item"><span class="mini-pill" style="background:#3b82f6">!</span> Great</span>
+      <span class="legend-item"><span class="mini-pill" style="background:#14b8a6">!!</span> Brilliant Sac</span>
+      <span class="legend-item"><span class="mini-pill" style="background:#10b981">♛</span> Checkmate</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>
+        Copy-Paste Proof
+        <button id="copy-btn" type="button" style="padding:4px 10px;font-size:12px;">Copy PGN</button>
+      </h2>
+      <p>The editor above is a standard HTML <code>&lt;textarea&gt;</code>. Copy from it and paste anywhere—the text stays plain PGN.</p>
+      <textarea id="plain-mirror" readonly aria-label="Plain monospace mirror"></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Stockfish 18 Benchmark</h2>
+      <p>Shaped 76 real games (4,729 plies: 36 Chess.com games + 40 Carlsen/Nakamura games) directly through <code>BlunderMono.ttf</code> against Stockfish 18.</p>
+      <table class="bench">
+        <thead>
+          <tr><th>Font Signal</th><th>Precision vs Stockfish 18</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Blunder <code>??</code> (Chess.com games)</td><td id="b-blunder">92.0% (23/25)</td></tr>
+          <tr><td>Any Error <code>?? / ? / ?!</code> (Chess.com)</td><td id="b-err">94.1% (32/34)</td></tr>
+          <tr><td>Great / Brilliant / Mate <code>! !! ♛</code></td><td id="b-great">93.6% (103/110)</td></tr>
+          <tr><td>GM Opening Book (38,285 games)</td><td id="b-book">98.7% (303/307)</td></tr>
+        </tbody>
+      </table>
+      <div class="footnote">
+        OpenType has no 64-square board state, so it catches hanging pieces, bad pawn trades, mate-in-1 blunders, sacrifices into check/mate, and 203 Stockfish-18 opening positions in under 1 ms. Quiet positional mistakes still need Stockfish.
+      </div>
+    </div>
+  </div>
+</div>
+
+<span id="probe-off" class="gpos-probe" style="font-feature-settings:'calt' 1,'ss03' 0;"></span>
+<span id="probe-on" class="gpos-probe" style="font-feature-settings:'calt' 1,'ss03' 1;"></span>
+
+<script>
+  // Zero JavaScript chess logic. JS only toggles CSS font-feature-settings,
+  // loads text presets, and measures the font's GPOS ss03 advance-width difference.
+  const PRESETS = {
+    user: `[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2026.12.11"]
+[White "IntrepidOffer"]
+[Black "aryankeluskar"]
+[Result "0-1"]
+[WhiteElo "526"]
+[BlackElo "485"]
+[ECO "C24"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nh3 d5 4. Bd3 dxe4 5. Bxe4 Nxe4 6. Ng1 Bc5 7. f3 Nd6 8. Ne2 Qh4+ 9. Ng3 Qf4 10. Rf1 Ne4 11. d3 Nxg3 12. hxg3 Qxg3+ 13. Rf2 Qxf2# 0-1`,
+
+    opera: `[Event "Paris Opera House"]
+[Site "Paris FRA"]
+[Date "1858.11.02"]
+[White "Paul Morphy"]
+[Black "Duke Karl / Count Isouard"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8# 1-0`,
+
+    clocks: `[Event "Live Chess"]
+[Site "Chess.com"]
+[White "aryankeluskar"]
+[Black "DeSull7"]
+[Result "1-0"]
+[ECO "C47"]
+
+1. e4 {[%clk 0:09:59.2]} 1... e5 {[%clk 0:09:58.3]} 2. Nc3 {[%clk 0:09:58.3]} 2... Nc6 {[%clk 0:09:49.5]} 3. Nf3 {[%clk 0:09:53.7]} 3... Nf6 {[%clk 0:09:45.1]} 4. d4 {[%clk 0:09:51.8]} 4... d6 {[%clk 0:09:41.3]} 5. d5 {[%clk 0:09:45.8]} 5... Nb4 {[%clk 0:09:29.2]} 6. a3 {[%clk 0:09:40.7]} 6... Nxc2+ {[%clk 0:09:20.2]} 7. Qxc2 {[%clk 0:09:38.3]} 7... Ng4 26. Rg7 Be8 27. Qxb7+ Kd8 28. Qa8# 1-0`,
+
+    traps: `[Event "Fool's Mate"]
+1. f3 e5 2. g4 Qh4# 0-1
+
+[Event "Bongcloud & Early Mistakes"]
+1. e4 e5 2. Ke2 Nf6 3. Nf3 Nc6
+
+[Event "Scholar's Mate Blunder"]
+1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7# 1-0
+
+[Event "Rook Sacrifice Into Mate"]
+24. Bg5 Qd7 25. Re8+ Qxe8 26. Qxg7# 1-0`
+  };
+
+  const editor = document.getElementById('pgn-editor');
+  const mirror = document.getElementById('plain-mirror');
+  const probeOff = document.getElementById('probe-off');
+  const probeOn = document.getElementById('probe-on');
+
+  function autoSizeEditor() {
+    editor.style.height = 'auto';
+    editor.style.height = Math.max(320, editor.scrollHeight + 8) + 'px';
+  }
+
+  function updateTelemetryFromFontWidth() {
+    const text = editor.value;
+    mirror.value = text;
+    autoSizeEditor();
+    let totalUnits = 0;
+    for (const line of text.split('\n')) {
+      if (!line.trim() || line.trim().startsWith('[')) continue;
+      probeOff.textContent = line;
+      probeOn.textContent = line;
+      const dx = probeOn.getBoundingClientRect().width - probeOff.getBoundingClientRect().width;
+      totalUnits += Math.round(dx * 10);
+    }
+    if (totalUnits < 0) totalUnits = 0;
+    const blunders = Math.floor(totalUnits / 3000);
+    const rem1 = totalUnits % 3000;
+    const mistakes = Math.floor(rem1 / 250);
+    const rem2 = rem1 % 250;
+    const great = Math.floor(rem2 / 10);
+    const book = rem2 % 10;
+    document.getElementById('c-blunder').textContent = blunders;
+    document.getElementById('c-mistake').textContent = mistakes;
+    document.getElementById('c-great').textContent = great;
+    document.getElementById('c-book').textContent = book;
+  }
+
+  document.querySelectorAll('.seg button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.seg button').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      editor.className = 'mode-' + btn.dataset.mode;
+    });
+  });
+
+  document.querySelectorAll('.presets button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.presets button').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      editor.value = PRESETS[btn.dataset.preset];
+      updateTelemetryFromFontWidth();
+    });
+  });
+
+  const themeBtn = document.getElementById('theme-btn');
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    themeBtn.textContent = next === 'dark' ? 'Light mode' : 'Dark mode';
+  });
+
+  document.getElementById('copy-btn').addEventListener('click', async () => {
+    await navigator.clipboard.writeText(editor.value);
+    const b = document.getElementById('copy-btn');
+    b.textContent = 'Copied raw PGN';
+    setTimeout(() => (b.textContent = 'Copy PGN'), 1400);
+  });
+
+  editor.addEventListener('input', updateTelemetryFromFontWidth);
+
+  editor.value = PRESETS.user;
+  mirror.value = PRESETS.user;
+  document.fonts.ready.then(updateTelemetryFromFontWidth);
+</script>
+</body>
+</html>

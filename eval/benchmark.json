@@ -1,0 +1,69 @@
+{
+  "games": 76,
+  "plies": 4729,
+  "per_badge": {
+    "book": {
+      "best": 144,
+      "good": 159,
+      "inaccuracy": 4
+    },
+    "inacc": {
+      "mistake": 2,
+      "inaccuracy": 6
+    },
+    "none": {
+      "inaccuracy": 410,
+      "mistake": 259,
+      "good": 1650,
+      "best": 1805,
+      "blunder": 150
+    },
+    "blunder": {
+      "blunder": 17,
+      "mistake": 5,
+      "good": 5,
+      "inaccuracy": 1
+    },
+    "great": {
+      "best": 62,
+      "good": 14,
+      "blunder": 1,
+      "inaccuracy": 1,
+      "mistake": 2
+    },
+    "mate": {
+      "mate": 21
+    },
+    "mistake": {
+      "mistake": 1,
+      "inaccuracy": 1
+    },
+    "brilliant": {
+      "mistake": 3,
+      "good": 1,
+      "best": 5
+    }
+  },
+  "by_source": {
+    "mine": {
+      "pbk": 108,
+      "tbk": 104,
+      "pe": 34,
+      "te": 32,
+      "pb": 25,
+      "tb": 23,
+      "pg": 70,
+      "tg": 66
+    },
+    "gm": {
+      "pbk": 199,
+      "tbk": 199,
+      "pg": 40,
+      "tg": 37,
+      "pe": 4,
+      "te": 3,
+      "pb": 3,
+      "tb": 2
+    }
+  }
+}

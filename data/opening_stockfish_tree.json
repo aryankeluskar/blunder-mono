@@ -1,0 +1,12243 @@
+{
+  "": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "a3",
+      "c4",
+      "d4",
+      "e3",
+      "e4",
+      "g3",
+      "h3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        102
+      ],
+      "Na3": [
+        "mistake",
+        118
+      ],
+      "f3": [
+        "mistake",
+        134
+      ],
+      "d3": [
+        "inaccuracy",
+        76
+      ],
+      "b3": [
+        "inaccuracy",
+        72
+      ],
+      "h4": [
+        "inaccuracy",
+        81
+      ],
+      "g4": [
+        "mistake",
+        169
+      ],
+      "f4": [
+        "inaccuracy",
+        74
+      ],
+      "b4": [
+        "inaccuracy",
+        79
+      ],
+      "a4": [
+        "inaccuracy",
+        88
+      ]
+    }
+  },
+  "Nf3": {
+    "book": [
+      "Nf6",
+      "b6",
+      "c5",
+      "d5",
+      "d6",
+      "e6",
+      "f5",
+      "g6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        87
+      ],
+      "Na6": [
+        "inaccuracy",
+        86
+      ],
+      "f6": [
+        "inaccuracy",
+        90
+      ],
+      "g5": [
+        "inaccuracy",
+        94
+      ],
+      "e5": [
+        "mistake",
+        102
+      ]
+    }
+  },
+  "b3": {
+    "book": [
+      "Nf6",
+      "c5",
+      "d5",
+      "e5",
+      "g6"
+    ],
+    "bad": {
+      "Na6": [
+        "inaccuracy",
+        99
+      ],
+      "f6": [
+        "mistake",
+        110
+      ],
+      "g5": [
+        "mistake",
+        145
+      ],
+      "f5": [
+        "inaccuracy",
+        71
+      ],
+      "b5": [
+        "inaccuracy",
+        76
+      ]
+    }
+  },
+  "c4": {
+    "book": [
+      "Nf6",
+      "c5",
+      "c6",
+      "e5",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        94
+      ],
+      "f6": [
+        "inaccuracy",
+        84
+      ],
+      "h5": [
+        "inaccuracy",
+        82
+      ],
+      "g5": [
+        "mistake",
+        138
+      ],
+      "b5": [
+        "inaccuracy",
+        81
+      ]
+    }
+  },
+  "d4": {
+    "book": [
+      "Nf6",
+      "a6",
+      "b6",
+      "c5",
+      "d5",
+      "d6",
+      "e6",
+      "f5",
+      "g6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        87
+      ],
+      "Nc6": [
+        "inaccuracy",
+        76
+      ],
+      "f6": [
+        "mistake",
+        117
+      ],
+      "h5": [
+        "inaccuracy",
+        82
+      ],
+      "g5": [
+        "mistake",
+        174
+      ],
+      "e5": [
+        "inaccuracy",
+        97
+      ],
+      "b5": [
+        "inaccuracy",
+        79
+      ]
+    }
+  },
+  "e4": {
+    "book": [
+      "Nc6",
+      "Nf6",
+      "a6",
+      "b6",
+      "c5",
+      "c6",
+      "d5",
+      "d6",
+      "e5",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        91
+      ],
+      "h5": [
+        "inaccuracy",
+        76
+      ],
+      "g5": [
+        "mistake",
+        119
+      ],
+      "f5": [
+        "mistake",
+        110
+      ],
+      "b5": [
+        "mistake",
+        113
+      ]
+    }
+  },
+  "g3": {
+    "book": [
+      "Nf6",
+      "d5",
+      "g6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        77
+      ],
+      "g5": [
+        "inaccuracy",
+        88
+      ]
+    }
+  },
+  "Nf3 Nf6": {
+    "book": [
+      "b3",
+      "c4",
+      "d4",
+      "e3",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        116
+      ],
+      "Ne5": [
+        "inaccuracy",
+        73
+      ],
+      "Nh4": [
+        "mistake",
+        116
+      ],
+      "Nd4": [
+        "mistake",
+        139
+      ],
+      "Ng1": [
+        "mistake",
+        124
+      ],
+      "Rg1": [
+        "inaccuracy",
+        96
+      ],
+      "g4": [
+        "mistake",
+        132
+      ],
+      "e4": [
+        "mistake",
+        106
+      ]
+    }
+  },
+  "Nf3 c5": {
+    "book": [
+      "b3",
+      "c4",
+      "e3",
+      "e4",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        129
+      ],
+      "Ne5": [
+        "inaccuracy",
+        94
+      ],
+      "Nh4": [
+        "mistake",
+        138
+      ],
+      "Nd4": [
+        "blunder",
+        526
+      ],
+      "Ng1": [
+        "mistake",
+        126
+      ],
+      "Rg1": [
+        "mistake",
+        127
+      ],
+      "Na3": [
+        "inaccuracy",
+        89
+      ],
+      "h4": [
+        "mistake",
+        106
+      ],
+      "g4": [
+        "mistake",
+        123
+      ],
+      "b4": [
+        "mistake",
+        102
+      ]
+    }
+  },
+  "Nf3 d5": {
+    "book": [
+      "b3",
+      "c4",
+      "d4",
+      "e3",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        142
+      ],
+      "Ne5": [
+        "mistake",
+        121
+      ],
+      "Nh4": [
+        "mistake",
+        141
+      ],
+      "Nd4": [
+        "mistake",
+        141
+      ],
+      "Ng1": [
+        "mistake",
+        117
+      ],
+      "Rg1": [
+        "mistake",
+        116
+      ],
+      "h4": [
+        "inaccuracy",
+        86
+      ],
+      "g4": [
+        "mistake",
+        206
+      ],
+      "e4": [
+        "mistake",
+        124
+      ]
+    }
+  },
+  "Nf3 g6": {
+    "book": [
+      "d4",
+      "e4",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        140
+      ],
+      "Ne5": [
+        "inaccuracy",
+        98
+      ],
+      "Nh4": [
+        "mistake",
+        119
+      ],
+      "Nd4": [
+        "mistake",
+        146
+      ],
+      "Ng1": [
+        "mistake",
+        115
+      ],
+      "Rg1": [
+        "mistake",
+        130
+      ],
+      "Na3": [
+        "inaccuracy",
+        79
+      ],
+      "h3": [
+        "inaccuracy",
+        73
+      ],
+      "b3": [
+        "inaccuracy",
+        91
+      ],
+      "h4": [
+        "inaccuracy",
+        81
+      ],
+      "g4": [
+        "mistake",
+        132
+      ],
+      "b4": [
+        "inaccuracy",
+        70
+      ]
+    }
+  },
+  "b3 Nf6": {
+    "book": [
+      "Bb2"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        105
+      ],
+      "Na3": [
+        "inaccuracy",
+        96
+      ],
+      "b4": [
+        "inaccuracy",
+        76
+      ],
+      "g3": [
+        "inaccuracy",
+        71
+      ],
+      "f3": [
+        "mistake",
+        103
+      ],
+      "d3": [
+        "inaccuracy",
+        71
+      ],
+      "c3": [
+        "inaccuracy",
+        78
+      ],
+      "h4": [
+        "inaccuracy",
+        78
+      ],
+      "g4": [
+        "mistake",
+        141
+      ],
+      "e4": [
+        "mistake",
+        144
+      ],
+      "a4": [
+        "inaccuracy",
+        74
+      ]
+    }
+  },
+  "b3 d5": {
+    "book": [
+      "Bb2"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        130
+      ],
+      "Nc3": [
+        "inaccuracy",
+        75
+      ],
+      "Na3": [
+        "inaccuracy",
+        93
+      ],
+      "b4": [
+        "mistake",
+        111
+      ],
+      "h3": [
+        "inaccuracy",
+        81
+      ],
+      "g3": [
+        "inaccuracy",
+        70
+      ],
+      "f3": [
+        "mistake",
+        122
+      ],
+      "c3": [
+        "inaccuracy",
+        78
+      ],
+      "a3": [
+        "inaccuracy",
+        80
+      ],
+      "h4": [
+        "mistake",
+        102
+      ],
+      "g4": [
+        "mistake",
+        213
+      ],
+      "e4": [
+        "mistake",
+        127
+      ],
+      "a4": [
+        "inaccuracy",
+        98
+      ]
+    }
+  },
+  "b3 e5": {
+    "book": [
+      "Bb2"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        88
+      ],
+      "Ba3": [
+        "inaccuracy",
+        79
+      ],
+      "b4": [
+        "mistake",
+        126
+      ],
+      "f3": [
+        "inaccuracy",
+        85
+      ],
+      "h4": [
+        "inaccuracy",
+        71
+      ],
+      "g4": [
+        "mistake",
+        150
+      ],
+      "f4": [
+        "mistake",
+        158
+      ]
+    }
+  },
+  "c4 Nf6": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "d4",
+      "g3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        108
+      ],
+      "Qa4": [
+        "inaccuracy",
+        78
+      ],
+      "Na3": [
+        "mistake",
+        105
+      ],
+      "c5": [
+        "mistake",
+        174
+      ],
+      "f3": [
+        "mistake",
+        142
+      ],
+      "b3": [
+        "inaccuracy",
+        74
+      ],
+      "h4": [
+        "inaccuracy",
+        82
+      ],
+      "g4": [
+        "mistake",
+        156
+      ],
+      "e4": [
+        "mistake",
+        128
+      ],
+      "b4": [
+        "inaccuracy",
+        70
+      ],
+      "a4": [
+        "mistake",
+        115
+      ]
+    }
+  },
+  "c4 c5": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "g3"
+    ],
+    "bad": {
+      "f3": [
+        "mistake",
+        117
+      ],
+      "g4": [
+        "mistake",
+        106
+      ],
+      "f4": [
+        "inaccuracy",
+        88
+      ],
+      "b4": [
+        "mistake",
+        102
+      ],
+      "a4": [
+        "inaccuracy",
+        79
+      ]
+    }
+  },
+  "c4 c6": {
+    "book": [
+      "Nf3",
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        107
+      ],
+      "Na3": [
+        "mistake",
+        116
+      ],
+      "c5": [
+        "mistake",
+        149
+      ],
+      "f3": [
+        "mistake",
+        126
+      ],
+      "d3": [
+        "inaccuracy",
+        71
+      ],
+      "g4": [
+        "mistake",
+        142
+      ],
+      "a4": [
+        "inaccuracy",
+        88
+      ]
+    }
+  },
+  "c4 e5": {
+    "book": [
+      "Nc3",
+      "d3",
+      "g3"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        86
+      ],
+      "Na3": [
+        "inaccuracy",
+        96
+      ],
+      "c5": [
+        "mistake",
+        209
+      ],
+      "f3": [
+        "mistake",
+        129
+      ],
+      "g4": [
+        "mistake",
+        109
+      ],
+      "f4": [
+        "mistake",
+        127
+      ],
+      "b4": [
+        "mistake",
+        117
+      ],
+      "a4": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "c4 e6": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "g3"
+    ],
+    "bad": {
+      "Qb3": [
+        "inaccuracy",
+        74
+      ],
+      "Na3": [
+        "inaccuracy",
+        75
+      ],
+      "c5": [
+        "mistake",
+        182
+      ],
+      "f3": [
+        "mistake",
+        122
+      ],
+      "h4": [
+        "inaccuracy",
+        71
+      ],
+      "g4": [
+        "inaccuracy",
+        99
+      ],
+      "f4": [
+        "inaccuracy",
+        82
+      ],
+      "b4": [
+        "mistake",
+        166
+      ]
+    }
+  },
+  "c4 g6": {
+    "book": [
+      "Nc3",
+      "d4",
+      "g3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        107
+      ],
+      "Qa4": [
+        "inaccuracy",
+        79
+      ],
+      "Qc2": [
+        "inaccuracy",
+        87
+      ],
+      "Na3": [
+        "inaccuracy",
+        88
+      ],
+      "c5": [
+        "mistake",
+        108
+      ],
+      "f3": [
+        "mistake",
+        125
+      ],
+      "b3": [
+        "inaccuracy",
+        75
+      ],
+      "g4": [
+        "mistake",
+        113
+      ],
+      "f4": [
+        "inaccuracy",
+        77
+      ]
+    }
+  },
+  "d4 Nf6": {
+    "book": [
+      "Bf4",
+      "Bg5",
+      "Nc3",
+      "Nf3",
+      "c4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        100
+      ],
+      "Kd2": [
+        "mistake",
+        146
+      ],
+      "Qd3": [
+        "inaccuracy",
+        83
+      ],
+      "Qd2": [
+        "inaccuracy",
+        87
+      ],
+      "Bh6": [
+        "blunder",
+        493
+      ],
+      "Be3": [
+        "inaccuracy",
+        70
+      ],
+      "Na3": [
+        "inaccuracy",
+        96
+      ],
+      "d5": [
+        "inaccuracy",
+        80
+      ],
+      "f3": [
+        "inaccuracy",
+        96
+      ],
+      "h4": [
+        "inaccuracy",
+        71
+      ],
+      "g4": [
+        "mistake",
+        122
+      ],
+      "f4": [
+        "inaccuracy",
+        81
+      ],
+      "e4": [
+        "mistake",
+        112
+      ],
+      "b4": [
+        "inaccuracy",
+        84
+      ]
+    }
+  },
+  "d4 d5": {
+    "book": [
+      "Bf4",
+      "Bg5",
+      "Nc3",
+      "Nf3",
+      "c4"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        99
+      ],
+      "Kd2": [
+        "mistake",
+        104
+      ],
+      "Qd3": [
+        "inaccuracy",
+        75
+      ],
+      "Qd2": [
+        "inaccuracy",
+        91
+      ],
+      "Bh6": [
+        "blunder",
+        526
+      ],
+      "Be3": [
+        "inaccuracy",
+        76
+      ],
+      "Na3": [
+        "inaccuracy",
+        90
+      ],
+      "f3": [
+        "inaccuracy",
+        95
+      ],
+      "b3": [
+        "inaccuracy",
+        76
+      ],
+      "g4": [
+        "mistake",
+        203
+      ],
+      "f4": [
+        "inaccuracy",
+        88
+      ],
+      "e4": [
+        "inaccuracy",
+        84
+      ],
+      "b4": [
+        "inaccuracy",
+        82
+      ]
+    }
+  },
+  "d4 d6": {
+    "book": [
+      "Nf3",
+      "e4"
+    ],
+    "bad": {
+      "Kd2": [
+        "mistake",
+        115
+      ],
+      "Bh6": [
+        "blunder",
+        478
+      ],
+      "g4": [
+        "mistake",
+        208
+      ],
+      "b4": [
+        "inaccuracy",
+        93
+      ]
+    }
+  },
+  "d4 e6": {
+    "book": [
+      "Nf3",
+      "c4",
+      "e4"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        81
+      ],
+      "Kd2": [
+        "inaccuracy",
+        98
+      ],
+      "Qd3": [
+        "inaccuracy",
+        81
+      ],
+      "Qd2": [
+        "inaccuracy",
+        73
+      ],
+      "Bh6": [
+        "blunder",
+        549
+      ],
+      "Bg5": [
+        "blunder",
+        494
+      ],
+      "Na3": [
+        "inaccuracy",
+        93
+      ],
+      "d5": [
+        "mistake",
+        140
+      ],
+      "f3": [
+        "mistake",
+        122
+      ],
+      "g4": [
+        "inaccuracy",
+        99
+      ],
+      "b4": [
+        "mistake",
+        138
+      ]
+    }
+  },
+  "d4 f5": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "c4",
+      "g3"
+    ],
+    "bad": {
+      "Kd2": [
+        "mistake",
+        106
+      ],
+      "Bh6": [
+        "blunder",
+        546
+      ],
+      "Na3": [
+        "inaccuracy",
+        82
+      ],
+      "e4": [
+        "inaccuracy",
+        90
+      ]
+    }
+  },
+  "d4 g6": {
+    "book": [
+      "Nf3",
+      "c4",
+      "e4"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        75
+      ],
+      "Kd2": [
+        "mistake",
+        125
+      ],
+      "Qd3": [
+        "inaccuracy",
+        91
+      ],
+      "Qd2": [
+        "inaccuracy",
+        74
+      ],
+      "Bh6": [
+        "blunder",
+        576
+      ],
+      "Be3": [
+        "inaccuracy",
+        78
+      ],
+      "Bd2": [
+        "inaccuracy",
+        78
+      ],
+      "Na3": [
+        "inaccuracy",
+        86
+      ],
+      "f3": [
+        "inaccuracy",
+        73
+      ],
+      "b3": [
+        "mistake",
+        104
+      ],
+      "g4": [
+        "mistake",
+        102
+      ],
+      "f4": [
+        "inaccuracy",
+        98
+      ]
+    }
+  },
+  "e4 Nf6": {
+    "book": [
+      "Nc3",
+      "e5"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        201
+      ],
+      "Nf3": [
+        "mistake",
+        166
+      ],
+      "Ne2": [
+        "mistake",
+        201
+      ],
+      "Ba6": [
+        "blunder",
+        524
+      ],
+      "Bb5": [
+        "mistake",
+        182
+      ],
+      "Bc4": [
+        "mistake",
+        167
+      ],
+      "Bd3": [
+        "mistake",
+        112
+      ],
+      "Be2": [
+        "mistake",
+        187
+      ],
+      "Ke2": [
+        "blunder",
+        263
+      ],
+      "Qh5": [
+        "blunder",
+        671
+      ],
+      "Qg4": [
+        "blunder",
+        732
+      ],
+      "Qf3": [
+        "mistake",
+        154
+      ],
+      "Qe2": [
+        "mistake",
+        112
+      ],
+      "Na3": [
+        "mistake",
+        215
+      ],
+      "h3": [
+        "mistake",
+        193
+      ],
+      "g3": [
+        "mistake",
+        184
+      ],
+      "f3": [
+        "mistake",
+        136
+      ],
+      "d3": [
+        "inaccuracy",
+        93
+      ],
+      "c3": [
+        "mistake",
+        173
+      ],
+      "b3": [
+        "mistake",
+        212
+      ],
+      "a3": [
+        "mistake",
+        193
+      ],
+      "h4": [
+        "mistake",
+        190
+      ],
+      "g4": [
+        "mistake",
+        206
+      ],
+      "f4": [
+        "mistake",
+        217
+      ],
+      "d4": [
+        "mistake",
+        144
+      ],
+      "c4": [
+        "mistake",
+        162
+      ],
+      "b4": [
+        "blunder",
+        220
+      ],
+      "a4": [
+        "mistake",
+        195
+      ]
+    }
+  },
+  "e4 a6": {
+    "book": [
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        138
+      ],
+      "Bxa6": [
+        "blunder",
+        453
+      ],
+      "Bb5": [
+        "blunder",
+        484
+      ],
+      "Ke2": [
+        "mistake",
+        149
+      ],
+      "Qh5": [
+        "mistake",
+        125
+      ],
+      "Qg4": [
+        "mistake",
+        167
+      ],
+      "Qf3": [
+        "mistake",
+        107
+      ],
+      "Qe2": [
+        "inaccuracy",
+        72
+      ],
+      "Na3": [
+        "inaccuracy",
+        89
+      ],
+      "e5": [
+        "inaccuracy",
+        80
+      ],
+      "f3": [
+        "mistake",
+        101
+      ],
+      "b3": [
+        "inaccuracy",
+        70
+      ],
+      "g4": [
+        "mistake",
+        160
+      ],
+      "b4": [
+        "inaccuracy",
+        83
+      ]
+    }
+  },
+  "e4 c5": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "c3",
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        96
+      ],
+      "Ba6": [
+        "blunder",
+        480
+      ],
+      "Ke2": [
+        "mistake",
+        123
+      ],
+      "Qh5": [
+        "inaccuracy",
+        99
+      ],
+      "Qg4": [
+        "mistake",
+        133
+      ],
+      "Qf3": [
+        "mistake",
+        118
+      ],
+      "Qe2": [
+        "inaccuracy",
+        90
+      ],
+      "e5": [
+        "inaccuracy",
+        85
+      ],
+      "f3": [
+        "mistake",
+        116
+      ],
+      "g4": [
+        "mistake",
+        121
+      ],
+      "b4": [
+        "inaccuracy",
+        92
+      ]
+    }
+  },
+  "e4 c6": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "c4",
+      "d3",
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        114
+      ],
+      "Ba6": [
+        "blunder",
+        503
+      ],
+      "Bb5": [
+        "blunder",
+        445
+      ],
+      "Bc4": [
+        "inaccuracy",
+        97
+      ],
+      "Ke2": [
+        "mistake",
+        132
+      ],
+      "Qh5": [
+        "inaccuracy",
+        99
+      ],
+      "Qg4": [
+        "inaccuracy",
+        95
+      ],
+      "f3": [
+        "inaccuracy",
+        77
+      ],
+      "b3": [
+        "inaccuracy",
+        73
+      ],
+      "g4": [
+        "mistake",
+        106
+      ],
+      "b4": [
+        "mistake",
+        113
+      ]
+    }
+  },
+  "e4 d5": {
+    "book": [
+      "exd5"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        166
+      ],
+      "Nf3": [
+        "mistake",
+        168
+      ],
+      "Ne2": [
+        "mistake",
+        166
+      ],
+      "Ba6": [
+        "blunder",
+        553
+      ],
+      "Bb5+": [
+        "mistake",
+        164
+      ],
+      "Bc4": [
+        "blunder",
+        516
+      ],
+      "Bd3": [
+        "mistake",
+        130
+      ],
+      "Be2": [
+        "mistake",
+        164
+      ],
+      "Ke2": [
+        "blunder",
+        268
+      ],
+      "Qh5": [
+        "blunder",
+        255
+      ],
+      "Qg4": [
+        "blunder",
+        708
+      ],
+      "Qf3": [
+        "mistake",
+        146
+      ],
+      "Qe2": [
+        "mistake",
+        148
+      ],
+      "Nc3": [
+        "mistake",
+        124
+      ],
+      "Na3": [
+        "mistake",
+        184
+      ],
+      "e5": [
+        "inaccuracy",
+        75
+      ],
+      "h3": [
+        "mistake",
+        138
+      ],
+      "g3": [
+        "mistake",
+        201
+      ],
+      "f3": [
+        "mistake",
+        143
+      ],
+      "d3": [
+        "inaccuracy",
+        92
+      ],
+      "c3": [
+        "mistake",
+        179
+      ],
+      "b3": [
+        "mistake",
+        210
+      ],
+      "a3": [
+        "mistake",
+        171
+      ],
+      "h4": [
+        "mistake",
+        199
+      ],
+      "g4": [
+        "blunder",
+        221
+      ],
+      "f4": [
+        "blunder",
+        234
+      ],
+      "d4": [
+        "mistake",
+        135
+      ],
+      "c4": [
+        "mistake",
+        188
+      ],
+      "b4": [
+        "blunder",
+        285
+      ],
+      "a4": [
+        "mistake",
+        187
+      ]
+    }
+  },
+  "e4 d6": {
+    "book": [
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        92
+      ],
+      "Ba6": [
+        "blunder",
+        511
+      ],
+      "Ke2": [
+        "mistake",
+        100
+      ],
+      "Qh5": [
+        "mistake",
+        127
+      ],
+      "Qg4": [
+        "blunder",
+        711
+      ],
+      "Na3": [
+        "inaccuracy",
+        80
+      ],
+      "e5": [
+        "mistake",
+        159
+      ],
+      "g4": [
+        "mistake",
+        117
+      ],
+      "b4": [
+        "inaccuracy",
+        92
+      ]
+    }
+  },
+  "e4 e5": {
+    "book": [
+      "Bc4",
+      "Nc3",
+      "Nf3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        137
+      ],
+      "Ba6": [
+        "blunder",
+        449
+      ],
+      "Bb5": [
+        "inaccuracy",
+        79
+      ],
+      "Ke2": [
+        "mistake",
+        165
+      ],
+      "Qh5": [
+        "inaccuracy",
+        82
+      ],
+      "Qg4": [
+        "mistake",
+        138
+      ],
+      "Qf3": [
+        "mistake",
+        102
+      ],
+      "Qe2": [
+        "mistake",
+        104
+      ],
+      "Na3": [
+        "mistake",
+        135
+      ],
+      "g3": [
+        "inaccuracy",
+        99
+      ],
+      "f3": [
+        "mistake",
+        132
+      ],
+      "c3": [
+        "inaccuracy",
+        71
+      ],
+      "b3": [
+        "mistake",
+        118
+      ],
+      "h4": [
+        "inaccuracy",
+        89
+      ],
+      "g4": [
+        "mistake",
+        168
+      ],
+      "f4": [
+        "mistake",
+        137
+      ],
+      "b4": [
+        "mistake",
+        179
+      ]
+    }
+  },
+  "e4 e6": {
+    "book": [
+      "d3",
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        102
+      ],
+      "Ne2": [
+        "inaccuracy",
+        72
+      ],
+      "Ba6": [
+        "blunder",
+        504
+      ],
+      "Bc4": [
+        "inaccuracy",
+        90
+      ],
+      "Ke2": [
+        "mistake",
+        117
+      ],
+      "Qh5": [
+        "mistake",
+        102
+      ],
+      "Qg4": [
+        "mistake",
+        107
+      ],
+      "Qf3": [
+        "inaccuracy",
+        80
+      ],
+      "Na3": [
+        "inaccuracy",
+        77
+      ],
+      "f3": [
+        "mistake",
+        107
+      ],
+      "b3": [
+        "inaccuracy",
+        89
+      ],
+      "h4": [
+        "inaccuracy",
+        71
+      ],
+      "g4": [
+        "mistake",
+        137
+      ],
+      "f4": [
+        "inaccuracy",
+        70
+      ],
+      "b4": [
+        "mistake",
+        133
+      ]
+    }
+  },
+  "e4 g6": {
+    "book": [
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        169
+      ],
+      "Ba6": [
+        "blunder",
+        525
+      ],
+      "Bd3": [
+        "inaccuracy",
+        78
+      ],
+      "Ke2": [
+        "mistake",
+        157
+      ],
+      "Qh5": [
+        "blunder",
+        684
+      ],
+      "Qg4": [
+        "mistake",
+        169
+      ],
+      "Qf3": [
+        "mistake",
+        108
+      ],
+      "Qe2": [
+        "mistake",
+        113
+      ],
+      "e5": [
+        "inaccuracy",
+        99
+      ],
+      "g3": [
+        "inaccuracy",
+        71
+      ],
+      "f3": [
+        "mistake",
+        102
+      ],
+      "b3": [
+        "mistake",
+        133
+      ],
+      "g4": [
+        "mistake",
+        169
+      ],
+      "f4": [
+        "inaccuracy",
+        89
+      ],
+      "b4": [
+        "mistake",
+        112
+      ]
+    }
+  },
+  "g3 d5": {
+    "book": [
+      "Bg2"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        85
+      ],
+      "Bh3": [
+        "mistake",
+        120
+      ],
+      "Na3": [
+        "inaccuracy",
+        81
+      ],
+      "g4": [
+        "mistake",
+        219
+      ],
+      "h3": [
+        "inaccuracy",
+        98
+      ],
+      "f3": [
+        "mistake",
+        132
+      ],
+      "e3": [
+        "inaccuracy",
+        90
+      ],
+      "b3": [
+        "mistake",
+        101
+      ],
+      "h4": [
+        "inaccuracy",
+        97
+      ],
+      "f4": [
+        "inaccuracy",
+        76
+      ],
+      "e4": [
+        "inaccuracy",
+        92
+      ],
+      "b4": [
+        "mistake",
+        111
+      ],
+      "a4": [
+        "inaccuracy",
+        79
+      ]
+    }
+  },
+  "Nf3 Nf6 b3": {
+    "book": [
+      "b6",
+      "d5",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        72
+      ],
+      "Ng8": [
+        "inaccuracy",
+        91
+      ],
+      "Nh5": [
+        "inaccuracy",
+        73
+      ],
+      "Nd5": [
+        "mistake",
+        109
+      ],
+      "Ng4": [
+        "mistake",
+        111
+      ],
+      "g5": [
+        "inaccuracy",
+        90
+      ],
+      "e5": [
+        "mistake",
+        129
+      ]
+    }
+  },
+  "Nf3 Nf6 c4": {
+    "book": [
+      "b6",
+      "c5",
+      "c6",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        107
+      ],
+      "Ng8": [
+        "inaccuracy",
+        80
+      ],
+      "Nd5": [
+        "blunder",
+        477
+      ],
+      "Ng4": [
+        "inaccuracy",
+        97
+      ],
+      "Ne4": [
+        "inaccuracy",
+        77
+      ],
+      "g5": [
+        "mistake",
+        142
+      ],
+      "e5": [
+        "mistake",
+        101
+      ],
+      "d5": [
+        "inaccuracy",
+        74
+      ]
+    }
+  },
+  "Nf3 Nf6 d4": {
+    "book": [
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        80
+      ],
+      "Ng8": [
+        "mistake",
+        101
+      ],
+      "Nh5": [
+        "inaccuracy",
+        72
+      ],
+      "Nd5": [
+        "mistake",
+        120
+      ],
+      "Ng4": [
+        "mistake",
+        123
+      ],
+      "h5": [
+        "inaccuracy",
+        72
+      ],
+      "g5": [
+        "mistake",
+        181
+      ],
+      "e5": [
+        "mistake",
+        161
+      ]
+    }
+  },
+  "Nf3 Nf6 e3": {
+    "book": [
+      "g6"
+    ],
+    "bad": {
+      "Ng8": [
+        "inaccuracy",
+        73
+      ],
+      "Nd5": [
+        "inaccuracy",
+        77
+      ],
+      "g5": [
+        "inaccuracy",
+        95
+      ],
+      "e5": [
+        "mistake",
+        100
+      ],
+      "b5": [
+        "mistake",
+        119
+      ]
+    }
+  },
+  "Nf3 Nf6 g3": {
+    "book": [
+      "b5",
+      "b6",
+      "c5",
+      "d5",
+      "g6"
+    ],
+    "bad": {
+      "Ng8": [
+        "inaccuracy",
+        82
+      ],
+      "Nd5": [
+        "inaccuracy",
+        85
+      ],
+      "Ng4": [
+        "inaccuracy",
+        77
+      ],
+      "g5": [
+        "mistake",
+        144
+      ],
+      "e5": [
+        "mistake",
+        108
+      ]
+    }
+  },
+  "Nf3 c5 c4": {
+    "book": [
+      "Nc6",
+      "Nf6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        92
+      ],
+      "g5": [
+        "mistake",
+        149
+      ],
+      "e5": [
+        "mistake",
+        129
+      ],
+      "b5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "Nf3 c5 e4": {
+    "book": [
+      "d6"
+    ],
+    "bad": {
+      "Na6": [
+        "inaccuracy",
+        81
+      ],
+      "f6": [
+        "inaccuracy",
+        99
+      ],
+      "c4": [
+        "mistake",
+        188
+      ],
+      "g5": [
+        "mistake",
+        195
+      ],
+      "f5": [
+        "mistake",
+        102
+      ],
+      "e5": [
+        "mistake",
+        121
+      ],
+      "b5": [
+        "mistake",
+        135
+      ],
+      "a5": [
+        "mistake",
+        127
+      ]
+    }
+  },
+  "Nf3 d5 b3": {
+    "book": [
+      "Bf5",
+      "Nf6",
+      "c5"
+    ],
+    "bad": {
+      "Kd7": [
+        "inaccuracy",
+        76
+      ],
+      "Bh3": [
+        "blunder",
+        453
+      ],
+      "g5": [
+        "mistake",
+        116
+      ],
+      "e5": [
+        "mistake",
+        100
+      ]
+    }
+  },
+  "Nf3 d5 c4": {
+    "book": [
+      "c6",
+      "d4",
+      "e6"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        200
+      ],
+      "Nf6": [
+        "inaccuracy",
+        90
+      ],
+      "Kd7": [
+        "blunder",
+        281
+      ],
+      "Qd7": [
+        "mistake",
+        158
+      ],
+      "Qd6": [
+        "mistake",
+        165
+      ],
+      "Bd7": [
+        "mistake",
+        170
+      ],
+      "Be6": [
+        "inaccuracy",
+        93
+      ],
+      "Bf5": [
+        "mistake",
+        125
+      ],
+      "Bg4": [
+        "mistake",
+        128
+      ],
+      "Bh3": [
+        "blunder",
+        450
+      ],
+      "Nd7": [
+        "blunder",
+        237
+      ],
+      "Nc6": [
+        "mistake",
+        128
+      ],
+      "Na6": [
+        "mistake",
+        193
+      ],
+      "h6": [
+        "mistake",
+        132
+      ],
+      "g6": [
+        "mistake",
+        105
+      ],
+      "f6": [
+        "mistake",
+        179
+      ],
+      "b6": [
+        "mistake",
+        145
+      ],
+      "a6": [
+        "mistake",
+        128
+      ],
+      "h5": [
+        "mistake",
+        164
+      ],
+      "g5": [
+        "mistake",
+        141
+      ],
+      "f5": [
+        "mistake",
+        128
+      ],
+      "e5": [
+        "mistake",
+        116
+      ],
+      "c5": [
+        "mistake",
+        104
+      ],
+      "b5": [
+        "mistake",
+        158
+      ],
+      "a5": [
+        "mistake",
+        156
+      ]
+    }
+  },
+  "Nf3 d5 d4": {
+    "book": [
+      "Nf6",
+      "e6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        94
+      ],
+      "Kd7": [
+        "inaccuracy",
+        99
+      ],
+      "Bh3": [
+        "blunder",
+        448
+      ],
+      "f6": [
+        "inaccuracy",
+        75
+      ],
+      "g5": [
+        "mistake",
+        178
+      ],
+      "e5": [
+        "mistake",
+        115
+      ]
+    }
+  },
+  "Nf3 d5 e3": {
+    "book": [
+      "Nf6",
+      "c5"
+    ],
+    "bad": {
+      "Bh3": [
+        "blunder",
+        434
+      ],
+      "Na6": [
+        "inaccuracy",
+        77
+      ],
+      "f6": [
+        "inaccuracy",
+        72
+      ],
+      "d4": [
+        "mistake",
+        115
+      ],
+      "g5": [
+        "inaccuracy",
+        76
+      ],
+      "e5": [
+        "inaccuracy",
+        91
+      ],
+      "b5": [
+        "mistake",
+        149
+      ]
+    }
+  },
+  "Nf3 d5 g3": {
+    "book": [
+      "Bg4",
+      "Nc6",
+      "Nf6",
+      "c5",
+      "c6",
+      "g6"
+    ],
+    "bad": {
+      "Kd7": [
+        "inaccuracy",
+        99
+      ],
+      "Bh3": [
+        "blunder",
+        501
+      ],
+      "d4": [
+        "inaccuracy",
+        89
+      ],
+      "g5": [
+        "mistake",
+        121
+      ],
+      "e5": [
+        "mistake",
+        111
+      ]
+    }
+  },
+  "Nf3 g6 e4": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        86
+      ],
+      "g5": [
+        "mistake",
+        186
+      ],
+      "h5": [
+        "inaccuracy",
+        75
+      ],
+      "f5": [
+        "inaccuracy",
+        71
+      ],
+      "e5": [
+        "inaccuracy",
+        99
+      ],
+      "b5": [
+        "mistake",
+        134
+      ]
+    }
+  },
+  "b3 Nf6 Bb2": {
+    "book": [
+      "g6"
+    ],
+    "bad": {
+      "Ng8": [
+        "inaccuracy",
+        77
+      ],
+      "Nh5": [
+        "mistake",
+        130
+      ],
+      "Nd5": [
+        "mistake",
+        127
+      ],
+      "Ng4": [
+        "inaccuracy",
+        95
+      ],
+      "Ne4": [
+        "inaccuracy",
+        82
+      ],
+      "g5": [
+        "inaccuracy",
+        87
+      ],
+      "e5": [
+        "mistake",
+        115
+      ]
+    }
+  },
+  "b3 d5 Bb2": {
+    "book": [
+      "Bf5",
+      "Bg4",
+      "Nf6",
+      "c5"
+    ],
+    "bad": {
+      "Kd7": [
+        "mistake",
+        112
+      ],
+      "Bh3": [
+        "blunder",
+        474
+      ],
+      "g6": [
+        "blunder",
+        410
+      ],
+      "g5": [
+        "blunder",
+        429
+      ],
+      "e5": [
+        "mistake",
+        111
+      ],
+      "b5": [
+        "inaccuracy",
+        83
+      ]
+    }
+  },
+  "b3 e5 Bb2": {
+    "book": [
+      "Nc6"
+    ],
+    "bad": {
+      "Ne7": [
+        "mistake",
+        184
+      ],
+      "Nh6": [
+        "mistake",
+        204
+      ],
+      "Nf6": [
+        "mistake",
+        159
+      ],
+      "Be7": [
+        "mistake",
+        133
+      ],
+      "Bd6": [
+        "inaccuracy",
+        80
+      ],
+      "Bc5": [
+        "mistake",
+        170
+      ],
+      "Bb4": [
+        "mistake",
+        166
+      ],
+      "Ba3": [
+        "blunder",
+        502
+      ],
+      "Ke7": [
+        "blunder",
+        222
+      ],
+      "Qe7": [
+        "inaccuracy",
+        98
+      ],
+      "Qf6": [
+        "mistake",
+        112
+      ],
+      "Qg5": [
+        "blunder",
+        234
+      ],
+      "Qh4": [
+        "blunder",
+        226
+      ],
+      "Na6": [
+        "mistake",
+        194
+      ],
+      "h6": [
+        "mistake",
+        179
+      ],
+      "g6": [
+        "mistake",
+        167
+      ],
+      "f6": [
+        "mistake",
+        120
+      ],
+      "c6": [
+        "mistake",
+        179
+      ],
+      "b6": [
+        "mistake",
+        202
+      ],
+      "a6": [
+        "mistake",
+        182
+      ],
+      "e4": [
+        "inaccuracy",
+        84
+      ],
+      "h5": [
+        "mistake",
+        166
+      ],
+      "g5": [
+        "mistake",
+        199
+      ],
+      "f5": [
+        "mistake",
+        197
+      ],
+      "d5": [
+        "mistake",
+        165
+      ],
+      "c5": [
+        "mistake",
+        138
+      ],
+      "b5": [
+        "mistake",
+        209
+      ],
+      "a5": [
+        "mistake",
+        168
+      ]
+    }
+  },
+  "c4 Nf6 Nc3": {
+    "book": [
+      "c5",
+      "e5",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        141
+      ],
+      "Na6": [
+        "inaccuracy",
+        78
+      ],
+      "Ng8": [
+        "mistake",
+        109
+      ],
+      "Nh5": [
+        "mistake",
+        138
+      ],
+      "Nd5": [
+        "blunder",
+        491
+      ],
+      "Ng4": [
+        "mistake",
+        135
+      ],
+      "Ne4": [
+        "blunder",
+        434
+      ],
+      "h6": [
+        "inaccuracy",
+        74
+      ],
+      "a6": [
+        "inaccuracy",
+        75
+      ],
+      "h5": [
+        "mistake",
+        106
+      ],
+      "g5": [
+        "mistake",
+        135
+      ],
+      "b5": [
+        "inaccuracy",
+        87
+      ],
+      "a5": [
+        "inaccuracy",
+        79
+      ]
+    }
+  },
+  "c4 Nf6 Nf3": {
+    "book": [
+      "e6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        99
+      ],
+      "Ng8": [
+        "inaccuracy",
+        95
+      ],
+      "Nd5": [
+        "blunder",
+        492
+      ],
+      "Ng4": [
+        "inaccuracy",
+        92
+      ],
+      "Ne4": [
+        "inaccuracy",
+        83
+      ],
+      "g5": [
+        "mistake",
+        131
+      ],
+      "e5": [
+        "mistake",
+        114
+      ],
+      "a5": [
+        "inaccuracy",
+        75
+      ]
+    }
+  },
+  "c4 c5 Nf3": {
+    "book": [
+      "Nc6",
+      "Nf6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        96
+      ],
+      "g5": [
+        "mistake",
+        134
+      ],
+      "e5": [
+        "mistake",
+        117
+      ],
+      "b5": [
+        "inaccuracy",
+        84
+      ]
+    }
+  },
+  "c4 c5 g3": {
+    "book": [
+      "g6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        96
+      ],
+      "g5": [
+        "inaccuracy",
+        83
+      ],
+      "b5": [
+        "blunder",
+        350
+      ]
+    }
+  },
+  "c4 e5 Nc3": {
+    "book": [
+      "Bb4",
+      "Nc6",
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        90
+      ],
+      "Ba3": [
+        "blunder",
+        457
+      ],
+      "Ke7": [
+        "mistake",
+        136
+      ],
+      "Qe7": [
+        "inaccuracy",
+        91
+      ],
+      "Qf6": [
+        "mistake",
+        103
+      ],
+      "Qg5": [
+        "mistake",
+        183
+      ],
+      "Qh4": [
+        "mistake",
+        160
+      ],
+      "Na6": [
+        "inaccuracy",
+        87
+      ],
+      "f6": [
+        "inaccuracy",
+        95
+      ],
+      "b6": [
+        "inaccuracy",
+        88
+      ],
+      "e4": [
+        "mistake",
+        181
+      ],
+      "g5": [
+        "mistake",
+        127
+      ],
+      "d5": [
+        "mistake",
+        125
+      ],
+      "b5": [
+        "mistake",
+        116
+      ]
+    }
+  },
+  "c4 e5 d3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Ba3": [
+        "blunder",
+        504
+      ],
+      "Ke7": [
+        "inaccuracy",
+        89
+      ],
+      "Qf6": [
+        "inaccuracy",
+        79
+      ],
+      "Qg5": [
+        "blunder",
+        650
+      ],
+      "e4": [
+        "mistake",
+        168
+      ],
+      "g5": [
+        "inaccuracy",
+        95
+      ],
+      "b5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "c4 e5 g3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        85
+      ],
+      "Ba3": [
+        "blunder",
+        483
+      ],
+      "Ke7": [
+        "mistake",
+        131
+      ],
+      "Qf6": [
+        "inaccuracy",
+        95
+      ],
+      "Qg5": [
+        "mistake",
+        106
+      ],
+      "Qh4": [
+        "blunder",
+        601
+      ],
+      "b6": [
+        "inaccuracy",
+        74
+      ],
+      "e4": [
+        "mistake",
+        132
+      ],
+      "g5": [
+        "mistake",
+        116
+      ],
+      "b5": [
+        "mistake",
+        138
+      ]
+    }
+  },
+  "c4 e6 Nc3": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        95
+      ],
+      "Ba3": [
+        "blunder",
+        415
+      ],
+      "Ke7": [
+        "mistake",
+        110
+      ],
+      "Qe7": [
+        "inaccuracy",
+        91
+      ],
+      "Qf6": [
+        "inaccuracy",
+        89
+      ],
+      "Qg5": [
+        "mistake",
+        108
+      ],
+      "Qh4": [
+        "mistake",
+        108
+      ],
+      "Na6": [
+        "inaccuracy",
+        76
+      ],
+      "f6": [
+        "inaccuracy",
+        76
+      ],
+      "g5": [
+        "mistake",
+        128
+      ]
+    }
+  },
+  "c4 e6 Nf3": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        76
+      ],
+      "Ba3": [
+        "blunder",
+        534
+      ],
+      "Ke7": [
+        "mistake",
+        115
+      ],
+      "Qe7": [
+        "mistake",
+        108
+      ],
+      "Qf6": [
+        "inaccuracy",
+        81
+      ],
+      "Qg5": [
+        "blunder",
+        615
+      ],
+      "Qh4": [
+        "blunder",
+        604
+      ],
+      "Na6": [
+        "inaccuracy",
+        83
+      ],
+      "f6": [
+        "inaccuracy",
+        85
+      ],
+      "e5": [
+        "mistake",
+        140
+      ],
+      "h5": [
+        "inaccuracy",
+        71
+      ]
+    }
+  },
+  "c4 e6 g3": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        80
+      ],
+      "Ba3": [
+        "blunder",
+        529
+      ],
+      "Ke7": [
+        "inaccuracy",
+        94
+      ],
+      "Qe7": [
+        "inaccuracy",
+        86
+      ],
+      "Qf6": [
+        "inaccuracy",
+        82
+      ],
+      "Qg5": [
+        "inaccuracy",
+        90
+      ],
+      "Qh4": [
+        "blunder",
+        640
+      ],
+      "f6": [
+        "inaccuracy",
+        77
+      ],
+      "g5": [
+        "mistake",
+        106
+      ],
+      "b5": [
+        "inaccuracy",
+        80
+      ]
+    }
+  },
+  "c4 g6 Nc3": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        74
+      ],
+      "Bh6": [
+        "inaccuracy",
+        74
+      ],
+      "f6": [
+        "inaccuracy",
+        99
+      ],
+      "g5": [
+        "mistake",
+        168
+      ],
+      "h5": [
+        "inaccuracy",
+        75
+      ],
+      "d5": [
+        "inaccuracy",
+        92
+      ],
+      "b5": [
+        "mistake",
+        120
+      ]
+    }
+  },
+  "d4 Nf6 Bf4": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        78
+      ],
+      "Ng8": [
+        "mistake",
+        104
+      ],
+      "Ng4": [
+        "inaccuracy",
+        97
+      ],
+      "g5": [
+        "mistake",
+        152
+      ],
+      "e5": [
+        "mistake",
+        125
+      ]
+    }
+  },
+  "d4 Nf6 Bg5": {
+    "book": [
+      "Ne4",
+      "c5",
+      "d5",
+      "e6"
+    ],
+    "bad": {
+      "Ng8": [
+        "inaccuracy",
+        93
+      ],
+      "Nh5": [
+        "inaccuracy",
+        85
+      ],
+      "Nd5": [
+        "inaccuracy",
+        99
+      ],
+      "Ng4": [
+        "mistake",
+        105
+      ],
+      "e5": [
+        "mistake",
+        103
+      ]
+    }
+  },
+  "d4 Nf6 Nc3": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        160
+      ],
+      "Nc6": [
+        "inaccuracy",
+        90
+      ],
+      "Na6": [
+        "mistake",
+        132
+      ],
+      "Ng8": [
+        "mistake",
+        141
+      ],
+      "Nh5": [
+        "mistake",
+        176
+      ],
+      "Nd5": [
+        "blunder",
+        487
+      ],
+      "Ng4": [
+        "mistake",
+        143
+      ],
+      "Ne4": [
+        "blunder",
+        459
+      ],
+      "h6": [
+        "inaccuracy",
+        98
+      ],
+      "g6": [
+        "inaccuracy",
+        97
+      ],
+      "d6": [
+        "inaccuracy",
+        76
+      ],
+      "c6": [
+        "inaccuracy",
+        84
+      ],
+      "b6": [
+        "inaccuracy",
+        99
+      ],
+      "a6": [
+        "mistake",
+        103
+      ],
+      "h5": [
+        "mistake",
+        126
+      ],
+      "g5": [
+        "blunder",
+        242
+      ],
+      "e5": [
+        "mistake",
+        181
+      ],
+      "c5": [
+        "inaccuracy",
+        74
+      ],
+      "b5": [
+        "mistake",
+        149
+      ],
+      "a5": [
+        "mistake",
+        118
+      ]
+    }
+  },
+  "d4 Nf6 Nf3": {
+    "book": [
+      "b6",
+      "c5",
+      "d5",
+      "d6",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        83
+      ],
+      "Ng8": [
+        "mistake",
+        109
+      ],
+      "Nh5": [
+        "inaccuracy",
+        87
+      ],
+      "Nd5": [
+        "mistake",
+        122
+      ],
+      "Ng4": [
+        "mistake",
+        104
+      ],
+      "g5": [
+        "mistake",
+        184
+      ],
+      "e5": [
+        "mistake",
+        150
+      ]
+    }
+  },
+  "d4 Nf6 c4": {
+    "book": [
+      "Nc6",
+      "b6",
+      "c5",
+      "c6",
+      "d6",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        97
+      ],
+      "Ng8": [
+        "inaccuracy",
+        74
+      ],
+      "Nh5": [
+        "mistake",
+        128
+      ],
+      "Nd5": [
+        "blunder",
+        472
+      ],
+      "Ng4": [
+        "inaccuracy",
+        89
+      ],
+      "h5": [
+        "inaccuracy",
+        71
+      ],
+      "g5": [
+        "mistake",
+        136
+      ],
+      "e5": [
+        "inaccuracy",
+        70
+      ]
+    }
+  },
+  "d4 d5 Bf4": {
+    "book": [
+      "Nf6",
+      "c5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        77
+      ],
+      "Kd7": [
+        "inaccuracy",
+        92
+      ],
+      "Qd7": [
+        "inaccuracy",
+        71
+      ],
+      "Qd6": [
+        "blunder",
+        511
+      ],
+      "Bh3": [
+        "blunder",
+        480
+      ],
+      "g5": [
+        "mistake",
+        144
+      ],
+      "f5": [
+        "inaccuracy",
+        73
+      ],
+      "e5": [
+        "inaccuracy",
+        98
+      ]
+    }
+  },
+  "d4 d5 Nf3": {
+    "book": [
+      "Nf6",
+      "e6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        88
+      ],
+      "Kd7": [
+        "mistake",
+        146
+      ],
+      "Qd7": [
+        "inaccuracy",
+        80
+      ],
+      "Qd6": [
+        "inaccuracy",
+        91
+      ],
+      "Bh3": [
+        "blunder",
+        477
+      ],
+      "f6": [
+        "inaccuracy",
+        94
+      ],
+      "g5": [
+        "mistake",
+        208
+      ],
+      "e5": [
+        "mistake",
+        122
+      ]
+    }
+  },
+  "d4 d5 c4": {
+    "book": [
+      "c6",
+      "dxc4",
+      "e6"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        174
+      ],
+      "Kd7": [
+        "blunder",
+        235
+      ],
+      "Qd7": [
+        "mistake",
+        121
+      ],
+      "Qd6": [
+        "inaccuracy",
+        87
+      ],
+      "Bd7": [
+        "mistake",
+        121
+      ],
+      "Be6": [
+        "inaccuracy",
+        82
+      ],
+      "Bg4": [
+        "mistake",
+        124
+      ],
+      "Bh3": [
+        "blunder",
+        476
+      ],
+      "Nd7": [
+        "mistake",
+        130
+      ],
+      "Na6": [
+        "mistake",
+        112
+      ],
+      "h6": [
+        "inaccuracy",
+        82
+      ],
+      "f6": [
+        "mistake",
+        125
+      ],
+      "b6": [
+        "mistake",
+        104
+      ],
+      "h5": [
+        "inaccuracy",
+        90
+      ],
+      "g5": [
+        "mistake",
+        167
+      ],
+      "f5": [
+        "inaccuracy",
+        94
+      ],
+      "b5": [
+        "inaccuracy",
+        94
+      ],
+      "a5": [
+        "inaccuracy",
+        82
+      ]
+    }
+  },
+  "d4 d6 Nf3": {
+    "book": [
+      "Nf6",
+      "g6"
+    ],
+    "bad": {
+      "Kd7": [
+        "inaccuracy",
+        93
+      ],
+      "Qd7": [
+        "inaccuracy",
+        93
+      ],
+      "Be6": [
+        "inaccuracy",
+        80
+      ],
+      "Bh3": [
+        "blunder",
+        451
+      ],
+      "f6": [
+        "mistake",
+        105
+      ],
+      "h5": [
+        "inaccuracy",
+        76
+      ],
+      "g5": [
+        "mistake",
+        202
+      ],
+      "e5": [
+        "mistake",
+        104
+      ]
+    }
+  },
+  "d4 d6 e4": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        71
+      ],
+      "Kd7": [
+        "inaccuracy",
+        73
+      ],
+      "Bf5": [
+        "blunder",
+        449
+      ],
+      "Bg4": [
+        "blunder",
+        446
+      ],
+      "Bh3": [
+        "blunder",
+        521
+      ],
+      "f6": [
+        "mistake",
+        103
+      ],
+      "d5": [
+        "inaccuracy",
+        72
+      ],
+      "g5": [
+        "mistake",
+        189
+      ],
+      "b5": [
+        "mistake",
+        144
+      ]
+    }
+  },
+  "d4 e6 c4": {
+    "book": [
+      "Bb4+",
+      "Nf6",
+      "b6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        94
+      ],
+      "Bd6": [
+        "inaccuracy",
+        70
+      ],
+      "Bc5": [
+        "blunder",
+        457
+      ],
+      "Ba3": [
+        "blunder",
+        489
+      ],
+      "Ke7": [
+        "mistake",
+        107
+      ],
+      "Qe7": [
+        "inaccuracy",
+        90
+      ],
+      "Qf6": [
+        "inaccuracy",
+        87
+      ],
+      "Qg5": [
+        "blunder",
+        606
+      ],
+      "Qh4": [
+        "mistake",
+        109
+      ],
+      "f6": [
+        "inaccuracy",
+        82
+      ],
+      "e5": [
+        "mistake",
+        118
+      ],
+      "h5": [
+        "inaccuracy",
+        71
+      ],
+      "g5": [
+        "inaccuracy",
+        94
+      ]
+    }
+  },
+  "d4 f5 g3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        179
+      ],
+      "h6": [
+        "mistake",
+        187
+      ],
+      "f4": [
+        "mistake",
+        193
+      ],
+      "h5": [
+        "inaccuracy",
+        81
+      ],
+      "g5": [
+        "mistake",
+        167
+      ],
+      "e5": [
+        "inaccuracy",
+        85
+      ]
+    }
+  },
+  "d4 g6 Nf3": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "Bh6": [
+        "inaccuracy",
+        79
+      ],
+      "f6": [
+        "inaccuracy",
+        91
+      ],
+      "g5": [
+        "mistake",
+        218
+      ],
+      "h5": [
+        "inaccuracy",
+        91
+      ],
+      "e5": [
+        "mistake",
+        163
+      ],
+      "b5": [
+        "mistake",
+        114
+      ]
+    }
+  },
+  "d4 g6 c4": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "Bh6": [
+        "inaccuracy",
+        76
+      ],
+      "f6": [
+        "inaccuracy",
+        80
+      ],
+      "g5": [
+        "mistake",
+        211
+      ],
+      "b5": [
+        "inaccuracy",
+        78
+      ]
+    }
+  },
+  "d4 g6 e4": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        84
+      ],
+      "g5": [
+        "mistake",
+        172
+      ],
+      "f5": [
+        "mistake",
+        122
+      ],
+      "e5": [
+        "inaccuracy",
+        91
+      ],
+      "b5": [
+        "mistake",
+        125
+      ]
+    }
+  },
+  "e4 Nf6 e5": {
+    "book": [
+      "Nd5"
+    ],
+    "bad": {
+      "Rg8": [
+        "blunder",
+        284
+      ],
+      "Nc6": [
+        "blunder",
+        241
+      ],
+      "Na6": [
+        "blunder",
+        355
+      ],
+      "Nh5": [
+        "blunder",
+        313
+      ],
+      "Ng4": [
+        "blunder",
+        284
+      ],
+      "Ne4": [
+        "inaccuracy",
+        77
+      ],
+      "h6": [
+        "blunder",
+        279
+      ],
+      "g6": [
+        "blunder",
+        283
+      ],
+      "e6": [
+        "blunder",
+        305
+      ],
+      "d6": [
+        "blunder",
+        292
+      ],
+      "c6": [
+        "blunder",
+        287
+      ],
+      "b6": [
+        "blunder",
+        312
+      ],
+      "a6": [
+        "blunder",
+        301
+      ],
+      "h5": [
+        "blunder",
+        297
+      ],
+      "g5": [
+        "blunder",
+        300
+      ],
+      "d5": [
+        "blunder",
+        244
+      ],
+      "c5": [
+        "blunder",
+        274
+      ],
+      "b5": [
+        "blunder",
+        343
+      ],
+      "a5": [
+        "blunder",
+        301
+      ]
+    }
+  },
+  "e4 a6 d4": {
+    "book": [
+      "c6",
+      "e6"
+    ],
+    "bad": {
+      "Nf6": [
+        "inaccuracy",
+        90
+      ],
+      "f6": [
+        "inaccuracy",
+        92
+      ],
+      "g5": [
+        "mistake",
+        154
+      ],
+      "f5": [
+        "mistake",
+        185
+      ],
+      "e5": [
+        "inaccuracy",
+        74
+      ]
+    }
+  },
+  "e4 c5 Nc3": {
+    "book": [
+      "Nc6",
+      "d6",
+      "e6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        83
+      ],
+      "Na6": [
+        "inaccuracy",
+        73
+      ],
+      "f6": [
+        "mistake",
+        170
+      ],
+      "c4": [
+        "mistake",
+        210
+      ],
+      "g5": [
+        "mistake",
+        175
+      ],
+      "f5": [
+        "mistake",
+        164
+      ],
+      "d5": [
+        "mistake",
+        103
+      ],
+      "b5": [
+        "mistake",
+        128
+      ],
+      "a5": [
+        "inaccuracy",
+        91
+      ]
+    }
+  },
+  "e4 c5 Nf3": {
+    "book": [
+      "Nc6",
+      "Nf6",
+      "a6",
+      "d6",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        87
+      ],
+      "c4": [
+        "mistake",
+        182
+      ],
+      "g5": [
+        "mistake",
+        148
+      ],
+      "f5": [
+        "inaccuracy",
+        83
+      ],
+      "e5": [
+        "mistake",
+        114
+      ],
+      "b5": [
+        "mistake",
+        117
+      ],
+      "a5": [
+        "inaccuracy",
+        98
+      ]
+    }
+  },
+  "e4 c5 c3": {
+    "book": [
+      "Nf6",
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        76
+      ],
+      "Na6": [
+        "inaccuracy",
+        83
+      ],
+      "f6": [
+        "mistake",
+        125
+      ],
+      "c4": [
+        "mistake",
+        195
+      ],
+      "g5": [
+        "mistake",
+        114
+      ],
+      "f5": [
+        "mistake",
+        146
+      ],
+      "b5": [
+        "inaccuracy",
+        92
+      ]
+    }
+  },
+  "e4 c6 Nc3": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        90
+      ],
+      "Qb6": [
+        "inaccuracy",
+        76
+      ],
+      "Na6": [
+        "mistake",
+        102
+      ],
+      "f6": [
+        "mistake",
+        111
+      ],
+      "b6": [
+        "inaccuracy",
+        74
+      ],
+      "g5": [
+        "mistake",
+        137
+      ],
+      "f5": [
+        "mistake",
+        186
+      ]
+    }
+  },
+  "e4 c6 Nf3": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        81
+      ],
+      "Qb6": [
+        "inaccuracy",
+        97
+      ],
+      "Na6": [
+        "inaccuracy",
+        91
+      ],
+      "g6": [
+        "inaccuracy",
+        76
+      ],
+      "f6": [
+        "mistake",
+        116
+      ],
+      "b6": [
+        "inaccuracy",
+        78
+      ],
+      "g5": [
+        "mistake",
+        197
+      ],
+      "f5": [
+        "mistake",
+        105
+      ],
+      "e5": [
+        "inaccuracy",
+        82
+      ],
+      "b5": [
+        "mistake",
+        110
+      ]
+    }
+  },
+  "e4 c6 d4": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        79
+      ],
+      "f6": [
+        "mistake",
+        124
+      ],
+      "b6": [
+        "inaccuracy",
+        71
+      ],
+      "c5": [
+        "inaccuracy",
+        97
+      ],
+      "h5": [
+        "inaccuracy",
+        72
+      ],
+      "g5": [
+        "mistake",
+        151
+      ],
+      "f5": [
+        "mistake",
+        183
+      ],
+      "e5": [
+        "mistake",
+        133
+      ],
+      "b5": [
+        "mistake",
+        109
+      ]
+    }
+  },
+  "e4 d5 exd5": {
+    "book": [
+      "Qxd5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        88
+      ],
+      "Kd7": [
+        "mistake",
+        151
+      ],
+      "Be6": [
+        "blunder",
+        539
+      ],
+      "Bg4": [
+        "blunder",
+        443
+      ],
+      "Bh3": [
+        "blunder",
+        437
+      ],
+      "Nd7": [
+        "inaccuracy",
+        85
+      ],
+      "Nc6": [
+        "blunder",
+        399
+      ],
+      "Na6": [
+        "inaccuracy",
+        83
+      ],
+      "f6": [
+        "mistake",
+        140
+      ],
+      "b6": [
+        "inaccuracy",
+        78
+      ],
+      "g5": [
+        "mistake",
+        104
+      ],
+      "f5": [
+        "mistake",
+        140
+      ],
+      "b5": [
+        "blunder",
+        240
+      ],
+      "a5": [
+        "inaccuracy",
+        83
+      ]
+    }
+  },
+  "e4 d6 d4": {
+    "book": [
+      "Nf6",
+      "g6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        71
+      ],
+      "Kd7": [
+        "inaccuracy",
+        73
+      ],
+      "Bf5": [
+        "blunder",
+        449
+      ],
+      "Bg4": [
+        "blunder",
+        446
+      ],
+      "Bh3": [
+        "blunder",
+        521
+      ],
+      "f6": [
+        "mistake",
+        103
+      ],
+      "d5": [
+        "inaccuracy",
+        72
+      ],
+      "g5": [
+        "mistake",
+        189
+      ],
+      "b5": [
+        "mistake",
+        144
+      ]
+    }
+  },
+  "e4 e5 Bc4": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Ne7": [
+        "inaccuracy",
+        87
+      ],
+      "Nh6": [
+        "mistake",
+        102
+      ],
+      "Be7": [
+        "inaccuracy",
+        91
+      ],
+      "Bb4": [
+        "mistake",
+        115
+      ],
+      "Ba3": [
+        "blunder",
+        446
+      ],
+      "Ke7": [
+        "blunder",
+        251
+      ],
+      "Qe7": [
+        "inaccuracy",
+        95
+      ],
+      "Qf6": [
+        "mistake",
+        101
+      ],
+      "Qg5": [
+        "mistake",
+        148
+      ],
+      "Qh4": [
+        "inaccuracy",
+        90
+      ],
+      "Na6": [
+        "mistake",
+        191
+      ],
+      "g6": [
+        "inaccuracy",
+        80
+      ],
+      "f6": [
+        "mistake",
+        124
+      ],
+      "b6": [
+        "mistake",
+        106
+      ],
+      "h5": [
+        "inaccuracy",
+        90
+      ],
+      "g5": [
+        "mistake",
+        164
+      ],
+      "f5": [
+        "inaccuracy",
+        93
+      ],
+      "d5": [
+        "inaccuracy",
+        95
+      ],
+      "b5": [
+        "mistake",
+        145
+      ]
+    }
+  },
+  "e4 e5 Nc3": {
+    "book": [
+      "Nc6",
+      "Nf6"
+    ],
+    "bad": {
+      "Ne7": [
+        "inaccuracy",
+        75
+      ],
+      "Nh6": [
+        "mistake",
+        109
+      ],
+      "Ba3": [
+        "blunder",
+        383
+      ],
+      "Ke7": [
+        "mistake",
+        159
+      ],
+      "Qe7": [
+        "inaccuracy",
+        72
+      ],
+      "Qf6": [
+        "mistake",
+        121
+      ],
+      "Qg5": [
+        "mistake",
+        216
+      ],
+      "Qh4": [
+        "mistake",
+        212
+      ],
+      "Na6": [
+        "mistake",
+        163
+      ],
+      "g6": [
+        "inaccuracy",
+        97
+      ],
+      "f6": [
+        "mistake",
+        108
+      ],
+      "b6": [
+        "inaccuracy",
+        77
+      ],
+      "h5": [
+        "inaccuracy",
+        77
+      ],
+      "g5": [
+        "mistake",
+        189
+      ],
+      "f5": [
+        "mistake",
+        152
+      ],
+      "d5": [
+        "inaccuracy",
+        88
+      ],
+      "b5": [
+        "mistake",
+        185
+      ]
+    }
+  },
+  "e4 e5 Nf3": {
+    "book": [
+      "Nc6",
+      "Nf6",
+      "d6"
+    ],
+    "bad": {
+      "Ne7": [
+        "mistake",
+        127
+      ],
+      "Nh6": [
+        "mistake",
+        165
+      ],
+      "Be7": [
+        "inaccuracy",
+        86
+      ],
+      "Bd6": [
+        "inaccuracy",
+        73
+      ],
+      "Bc5": [
+        "mistake",
+        108
+      ],
+      "Bb4": [
+        "mistake",
+        112
+      ],
+      "Ba3": [
+        "blunder",
+        481
+      ],
+      "Ke7": [
+        "blunder",
+        220
+      ],
+      "Qf6": [
+        "mistake",
+        129
+      ],
+      "Qg5": [
+        "blunder",
+        558
+      ],
+      "Qh4": [
+        "blunder",
+        592
+      ],
+      "Na6": [
+        "mistake",
+        140
+      ],
+      "h6": [
+        "mistake",
+        100
+      ],
+      "g6": [
+        "mistake",
+        103
+      ],
+      "f6": [
+        "mistake",
+        117
+      ],
+      "c6": [
+        "inaccuracy",
+        91
+      ],
+      "b6": [
+        "mistake",
+        155
+      ],
+      "a6": [
+        "mistake",
+        103
+      ],
+      "h5": [
+        "mistake",
+        117
+      ],
+      "g5": [
+        "mistake",
+        192
+      ],
+      "f5": [
+        "mistake",
+        123
+      ],
+      "c5": [
+        "mistake",
+        135
+      ],
+      "b5": [
+        "mistake",
+        210
+      ],
+      "a5": [
+        "mistake",
+        137
+      ]
+    }
+  },
+  "e4 e5 f4": {
+    "book": [
+      "exf4"
+    ],
+    "bad": {
+      "Ne7": [
+        "mistake",
+        168
+      ],
+      "Nh6": [
+        "mistake",
+        118
+      ],
+      "Nf6": [
+        "inaccuracy",
+        84
+      ],
+      "Be7": [
+        "mistake",
+        184
+      ],
+      "Bd6": [
+        "mistake",
+        154
+      ],
+      "Bc5": [
+        "mistake",
+        107
+      ],
+      "Bb4": [
+        "mistake",
+        140
+      ],
+      "Ba3": [
+        "blunder",
+        482
+      ],
+      "Ke7": [
+        "blunder",
+        297
+      ],
+      "Qe7": [
+        "mistake",
+        147
+      ],
+      "Qf6": [
+        "mistake",
+        177
+      ],
+      "Qg5": [
+        "blunder",
+        726
+      ],
+      "Qh4+": [
+        "mistake",
+        163
+      ],
+      "Na6": [
+        "mistake",
+        143
+      ],
+      "h6": [
+        "mistake",
+        102
+      ],
+      "g6": [
+        "mistake",
+        111
+      ],
+      "f6": [
+        "mistake",
+        189
+      ],
+      "d6": [
+        "inaccuracy",
+        80
+      ],
+      "b6": [
+        "mistake",
+        174
+      ],
+      "a6": [
+        "mistake",
+        132
+      ],
+      "h5": [
+        "mistake",
+        143
+      ],
+      "g5": [
+        "blunder",
+        260
+      ],
+      "f5": [
+        "mistake",
+        160
+      ],
+      "c5": [
+        "mistake",
+        144
+      ],
+      "b5": [
+        "blunder",
+        232
+      ],
+      "a5": [
+        "mistake",
+        144
+      ]
+    }
+  },
+  "e4 e6 d4": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        108
+      ],
+      "Nf6": [
+        "inaccuracy",
+        78
+      ],
+      "Bc5": [
+        "blunder",
+        458
+      ],
+      "Ba3": [
+        "blunder",
+        490
+      ],
+      "Ke7": [
+        "mistake",
+        114
+      ],
+      "Qe7": [
+        "mistake",
+        100
+      ],
+      "Qf6": [
+        "mistake",
+        113
+      ],
+      "Qg5": [
+        "blunder",
+        666
+      ],
+      "Qh4": [
+        "inaccuracy",
+        95
+      ],
+      "Na6": [
+        "inaccuracy",
+        76
+      ],
+      "g6": [
+        "inaccuracy",
+        84
+      ],
+      "f6": [
+        "inaccuracy",
+        95
+      ],
+      "e5": [
+        "mistake",
+        132
+      ],
+      "h5": [
+        "inaccuracy",
+        85
+      ],
+      "g5": [
+        "mistake",
+        134
+      ],
+      "f5": [
+        "inaccuracy",
+        92
+      ],
+      "b5": [
+        "mistake",
+        126
+      ]
+    }
+  },
+  "e4 g6 d4": {
+    "book": [
+      "Bg7",
+      "c6",
+      "d6"
+    ],
+    "bad": {
+      "f6": [
+        "inaccuracy",
+        84
+      ],
+      "g5": [
+        "mistake",
+        172
+      ],
+      "f5": [
+        "mistake",
+        122
+      ],
+      "e5": [
+        "inaccuracy",
+        91
+      ],
+      "b5": [
+        "mistake",
+        125
+      ]
+    }
+  },
+  "Nf3 Nf6 b3 d5": {
+    "book": [
+      "Bb2"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        142
+      ],
+      "Nh4": [
+        "mistake",
+        154
+      ],
+      "Nd4": [
+        "mistake",
+        160
+      ],
+      "Ng1": [
+        "mistake",
+        134
+      ],
+      "Rg1": [
+        "inaccuracy",
+        84
+      ],
+      "Na3": [
+        "mistake",
+        103
+      ],
+      "b4": [
+        "inaccuracy",
+        87
+      ],
+      "g4": [
+        "blunder",
+        243
+      ],
+      "e4": [
+        "blunder",
+        264
+      ]
+    }
+  },
+  "Nf3 Nf6 b3 g6": {
+    "book": [
+      "Bb2",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        82
+      ],
+      "Nh4": [
+        "inaccuracy",
+        95
+      ],
+      "Nd4": [
+        "mistake",
+        171
+      ],
+      "Ng1": [
+        "mistake",
+        100
+      ],
+      "Rg1": [
+        "mistake",
+        111
+      ],
+      "g4": [
+        "mistake",
+        179
+      ],
+      "e4": [
+        "mistake",
+        125
+      ]
+    }
+  },
+  "Nf3 Nf6 c4 b6": {
+    "book": [
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        90
+      ],
+      "Ne5": [
+        "inaccuracy",
+        85
+      ],
+      "Nh4": [
+        "inaccuracy",
+        72
+      ],
+      "Nd4": [
+        "mistake",
+        108
+      ],
+      "Ng1": [
+        "mistake",
+        104
+      ],
+      "Rg1": [
+        "inaccuracy",
+        81
+      ],
+      "Na3": [
+        "inaccuracy",
+        71
+      ],
+      "c5": [
+        "mistake",
+        160
+      ],
+      "g4": [
+        "mistake",
+        129
+      ],
+      "e4": [
+        "mistake",
+        132
+      ]
+    }
+  },
+  "Nf3 Nf6 c4 c5": {
+    "book": [
+      "Nc3",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        93
+      ],
+      "Ne5": [
+        "inaccuracy",
+        83
+      ],
+      "Nh4": [
+        "mistake",
+        100
+      ],
+      "Nd4": [
+        "blunder",
+        562
+      ],
+      "Ng1": [
+        "mistake",
+        124
+      ],
+      "Rg1": [
+        "mistake",
+        137
+      ],
+      "Qa4": [
+        "inaccuracy",
+        72
+      ],
+      "Qb3": [
+        "inaccuracy",
+        70
+      ],
+      "Qc2": [
+        "inaccuracy",
+        77
+      ],
+      "h4": [
+        "inaccuracy",
+        76
+      ],
+      "g4": [
+        "mistake",
+        155
+      ],
+      "e4": [
+        "mistake",
+        163
+      ],
+      "b4": [
+        "mistake",
+        121
+      ]
+    }
+  },
+  "Nf3 Nf6 c4 e6": {
+    "book": [
+      "Nc3",
+      "d4",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        101
+      ],
+      "Nh4": [
+        "inaccuracy",
+        98
+      ],
+      "Nd4": [
+        "mistake",
+        107
+      ],
+      "Ng1": [
+        "mistake",
+        106
+      ],
+      "Rg1": [
+        "inaccuracy",
+        97
+      ],
+      "Qa4": [
+        "inaccuracy",
+        74
+      ],
+      "c5": [
+        "mistake",
+        180
+      ],
+      "g4": [
+        "inaccuracy",
+        96
+      ],
+      "e4": [
+        "mistake",
+        140
+      ],
+      "b4": [
+        "mistake",
+        148
+      ]
+    }
+  },
+  "Nf3 Nf6 c4 g6": {
+    "book": [
+      "Nc3",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        117
+      ],
+      "Ne5": [
+        "inaccuracy",
+        94
+      ],
+      "Nh4": [
+        "mistake",
+        127
+      ],
+      "Nd4": [
+        "mistake",
+        122
+      ],
+      "Ng1": [
+        "mistake",
+        106
+      ],
+      "Rg1": [
+        "mistake",
+        121
+      ],
+      "Qa4": [
+        "inaccuracy",
+        85
+      ],
+      "Qc2": [
+        "inaccuracy",
+        86
+      ],
+      "Na3": [
+        "inaccuracy",
+        75
+      ],
+      "c5": [
+        "mistake",
+        108
+      ],
+      "h4": [
+        "inaccuracy",
+        84
+      ],
+      "g4": [
+        "mistake",
+        206
+      ],
+      "e4": [
+        "mistake",
+        131
+      ],
+      "a4": [
+        "inaccuracy",
+        82
+      ]
+    }
+  },
+  "Nf3 Nf6 g3 d5": {
+    "book": [
+      "Bg2"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        145
+      ],
+      "Nh4": [
+        "mistake",
+        116
+      ],
+      "Nd4": [
+        "mistake",
+        148
+      ],
+      "Ng1": [
+        "mistake",
+        139
+      ],
+      "Rg1": [
+        "mistake",
+        139
+      ],
+      "Bh3": [
+        "blunder",
+        582
+      ],
+      "Nc3": [
+        "inaccuracy",
+        88
+      ],
+      "Na3": [
+        "inaccuracy",
+        83
+      ],
+      "g4": [
+        "blunder",
+        256
+      ],
+      "h3": [
+        "inaccuracy",
+        77
+      ],
+      "e3": [
+        "inaccuracy",
+        73
+      ],
+      "h4": [
+        "inaccuracy",
+        78
+      ],
+      "e4": [
+        "blunder",
+        233
+      ],
+      "b4": [
+        "mistake",
+        100
+      ]
+    }
+  },
+  "Nf3 Nf6 g3 g6": {
+    "book": [
+      "Bg2",
+      "b3"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        84
+      ],
+      "Ne5": [
+        "inaccuracy",
+        75
+      ],
+      "Nh4": [
+        "inaccuracy",
+        77
+      ],
+      "Nd4": [
+        "mistake",
+        117
+      ],
+      "Ng1": [
+        "inaccuracy",
+        95
+      ],
+      "Rg1": [
+        "mistake",
+        113
+      ],
+      "g4": [
+        "mistake",
+        200
+      ],
+      "e4": [
+        "mistake",
+        138
+      ]
+    }
+  },
+  "Nf3 c5 c4 Nc6": {
+    "book": [
+      "Nc3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        107
+      ],
+      "Ne5": [
+        "blunder",
+        461
+      ],
+      "Nh4": [
+        "mistake",
+        106
+      ],
+      "Nd4": [
+        "blunder",
+        535
+      ],
+      "Ng1": [
+        "mistake",
+        111
+      ],
+      "Rg1": [
+        "mistake",
+        112
+      ],
+      "Qc2": [
+        "inaccuracy",
+        73
+      ],
+      "Na3": [
+        "inaccuracy",
+        72
+      ],
+      "h4": [
+        "inaccuracy",
+        76
+      ],
+      "g4": [
+        "mistake",
+        119
+      ],
+      "b4": [
+        "inaccuracy",
+        93
+      ],
+      "a4": [
+        "inaccuracy",
+        76
+      ]
+    }
+  },
+  "Nf3 d5 b3 Nf6": {
+    "book": [
+      "Bb2"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        175
+      ],
+      "Nh4": [
+        "mistake",
+        154
+      ],
+      "Nd4": [
+        "mistake",
+        205
+      ],
+      "Ng1": [
+        "mistake",
+        137
+      ],
+      "Rg1": [
+        "inaccuracy",
+        88
+      ],
+      "Na3": [
+        "mistake",
+        131
+      ],
+      "b4": [
+        "inaccuracy",
+        82
+      ],
+      "g4": [
+        "blunder",
+        246
+      ],
+      "e4": [
+        "blunder",
+        266
+      ]
+    }
+  },
+  "Nf3 d5 d4 Nf6": {
+    "book": [
+      "c4"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        102
+      ],
+      "Nh4": [
+        "mistake",
+        105
+      ],
+      "Nfd2": [
+        "inaccuracy",
+        79
+      ],
+      "Ng1": [
+        "mistake",
+        102
+      ],
+      "Rg1": [
+        "mistake",
+        104
+      ],
+      "Kd2": [
+        "mistake",
+        111
+      ],
+      "Qd3": [
+        "inaccuracy",
+        88
+      ],
+      "Qd2": [
+        "inaccuracy",
+        79
+      ],
+      "Bh6": [
+        "blunder",
+        457
+      ],
+      "Na3": [
+        "inaccuracy",
+        70
+      ],
+      "h4": [
+        "inaccuracy",
+        72
+      ],
+      "g4": [
+        "mistake",
+        187
+      ],
+      "e4": [
+        "mistake",
+        125
+      ],
+      "b4": [
+        "inaccuracy",
+        75
+      ]
+    }
+  },
+  "Nf3 d5 e3 Nf6": {
+    "book": [
+      "b3",
+      "c4"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        125
+      ],
+      "Nh4": [
+        "mistake",
+        141
+      ],
+      "Nd4": [
+        "mistake",
+        138
+      ],
+      "Ng1": [
+        "mistake",
+        118
+      ],
+      "Rg1": [
+        "inaccuracy",
+        97
+      ],
+      "Ba6": [
+        "blunder",
+        525
+      ],
+      "Bc4": [
+        "blunder",
+        423
+      ],
+      "Bd3": [
+        "inaccuracy",
+        90
+      ],
+      "Ke2": [
+        "inaccuracy",
+        85
+      ],
+      "e4": [
+        "mistake",
+        199
+      ],
+      "g4": [
+        "blunder",
+        247
+      ]
+    }
+  },
+  "Nf3 d5 g3 Nf6": {
+    "book": [
+      "Bg2"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        127
+      ],
+      "Nh4": [
+        "mistake",
+        115
+      ],
+      "Nd4": [
+        "mistake",
+        128
+      ],
+      "Ng1": [
+        "mistake",
+        140
+      ],
+      "Rg1": [
+        "mistake",
+        129
+      ],
+      "Bh3": [
+        "blunder",
+        605
+      ],
+      "Nc3": [
+        "inaccuracy",
+        79
+      ],
+      "Na3": [
+        "inaccuracy",
+        73
+      ],
+      "g4": [
+        "blunder",
+        238
+      ],
+      "h4": [
+        "inaccuracy",
+        79
+      ],
+      "e4": [
+        "blunder",
+        251
+      ]
+    }
+  },
+  "Nf3 d5 g3 g6": {
+    "book": [
+      "Bg2"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        81
+      ],
+      "Nh4": [
+        "inaccuracy",
+        71
+      ],
+      "Nd4": [
+        "mistake",
+        114
+      ],
+      "Ng1": [
+        "mistake",
+        104
+      ],
+      "Rg1": [
+        "inaccuracy",
+        97
+      ],
+      "Bh3": [
+        "blunder",
+        547
+      ],
+      "g4": [
+        "mistake",
+        216
+      ],
+      "e4": [
+        "mistake",
+        173
+      ]
+    }
+  },
+  "b3 e5 Bb2 Nc6": {
+    "book": [
+      "c4",
+      "e3"
+    ],
+    "bad": {
+      "Bxe5": [
+        "blunder",
+        370
+      ],
+      "Bd4": [
+        "blunder",
+        562
+      ],
+      "Bc3": [
+        "inaccuracy",
+        89
+      ],
+      "Ba3": [
+        "mistake",
+        101
+      ],
+      "Bc1": [
+        "inaccuracy",
+        85
+      ],
+      "Nh3": [
+        "inaccuracy",
+        87
+      ],
+      "Na3": [
+        "inaccuracy",
+        78
+      ],
+      "b4": [
+        "mistake",
+        122
+      ],
+      "f3": [
+        "inaccuracy",
+        81
+      ],
+      "c3": [
+        "inaccuracy",
+        76
+      ],
+      "h4": [
+        "inaccuracy",
+        77
+      ],
+      "g4": [
+        "mistake",
+        133
+      ],
+      "f4": [
+        "mistake",
+        180
+      ],
+      "d4": [
+        "inaccuracy",
+        78
+      ]
+    }
+  },
+  "c4 Nf6 Nc3 e5": {
+    "book": [
+      "Nf3",
+      "g3"
+    ],
+    "bad": {
+      "Nb5": [
+        "mistake",
+        119
+      ],
+      "Ne4": [
+        "blunder",
+        479
+      ],
+      "Na4": [
+        "mistake",
+        154
+      ],
+      "Nb1": [
+        "inaccuracy",
+        90
+      ],
+      "c5": [
+        "mistake",
+        182
+      ],
+      "f3": [
+        "inaccuracy",
+        95
+      ],
+      "g4": [
+        "mistake",
+        116
+      ],
+      "b4": [
+        "mistake",
+        169
+      ],
+      "a4": [
+        "mistake",
+        110
+      ]
+    }
+  },
+  "c4 Nf6 Nc3 e6": {
+    "book": [
+      "Nf3",
+      "e4"
+    ],
+    "bad": {
+      "Nd5": [
+        "blunder",
+        487
+      ],
+      "Nb5": [
+        "mistake",
+        126
+      ],
+      "Ne4": [
+        "blunder",
+        469
+      ],
+      "Na4": [
+        "mistake",
+        100
+      ],
+      "Nb1": [
+        "mistake",
+        105
+      ],
+      "Nh3": [
+        "inaccuracy",
+        81
+      ],
+      "Qa4": [
+        "inaccuracy",
+        80
+      ],
+      "Qb3": [
+        "inaccuracy",
+        99
+      ],
+      "Rb1": [
+        "inaccuracy",
+        70
+      ],
+      "c5": [
+        "mistake",
+        168
+      ],
+      "f3": [
+        "mistake",
+        106
+      ],
+      "d3": [
+        "inaccuracy",
+        72
+      ],
+      "g4": [
+        "inaccuracy",
+        95
+      ],
+      "f4": [
+        "mistake",
+        107
+      ],
+      "b4": [
+        "mistake",
+        208
+      ],
+      "a4": [
+        "inaccuracy",
+        73
+      ]
+    }
+  },
+  "c4 Nf6 Nc3 g6": {
+    "book": [
+      "e4",
+      "g3"
+    ],
+    "bad": {
+      "Nd5": [
+        "mistake",
+        154
+      ],
+      "Nb5": [
+        "mistake",
+        124
+      ],
+      "Ne4": [
+        "blunder",
+        512
+      ],
+      "Na4": [
+        "mistake",
+        114
+      ],
+      "Nb1": [
+        "mistake",
+        128
+      ],
+      "Nh3": [
+        "inaccuracy",
+        89
+      ],
+      "Qa4": [
+        "inaccuracy",
+        99
+      ],
+      "Qb3": [
+        "inaccuracy",
+        96
+      ],
+      "Qc2": [
+        "mistake",
+        101
+      ],
+      "c5": [
+        "mistake",
+        128
+      ],
+      "f3": [
+        "mistake",
+        119
+      ],
+      "e3": [
+        "inaccuracy",
+        72
+      ],
+      "d3": [
+        "inaccuracy",
+        78
+      ],
+      "b3": [
+        "inaccuracy",
+        97
+      ],
+      "a3": [
+        "inaccuracy",
+        84
+      ],
+      "h4": [
+        "inaccuracy",
+        73
+      ],
+      "g4": [
+        "mistake",
+        201
+      ],
+      "f4": [
+        "inaccuracy",
+        82
+      ],
+      "b4": [
+        "mistake",
+        115
+      ],
+      "a4": [
+        "inaccuracy",
+        85
+      ]
+    }
+  },
+  "c4 c5 Nf3 Nc6": {
+    "book": [
+      "Nc3",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        105
+      ],
+      "Ne5": [
+        "blunder",
+        497
+      ],
+      "Nh4": [
+        "mistake",
+        101
+      ],
+      "Nd4": [
+        "blunder",
+        545
+      ],
+      "Ng1": [
+        "mistake",
+        101
+      ],
+      "Rg1": [
+        "mistake",
+        121
+      ],
+      "Na3": [
+        "inaccuracy",
+        72
+      ],
+      "g4": [
+        "inaccuracy",
+        86
+      ],
+      "b4": [
+        "inaccuracy",
+        95
+      ],
+      "a4": [
+        "inaccuracy",
+        76
+      ]
+    }
+  },
+  "c4 c5 Nf3 Nf6": {
+    "book": [
+      "Nc3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        106
+      ],
+      "Ne5": [
+        "inaccuracy",
+        80
+      ],
+      "Nh4": [
+        "inaccuracy",
+        95
+      ],
+      "Nd4": [
+        "blunder",
+        514
+      ],
+      "Ng1": [
+        "mistake",
+        116
+      ],
+      "Rg1": [
+        "mistake",
+        122
+      ],
+      "Qc2": [
+        "inaccuracy",
+        73
+      ],
+      "h4": [
+        "inaccuracy",
+        77
+      ],
+      "g4": [
+        "mistake",
+        156
+      ],
+      "e4": [
+        "mistake",
+        139
+      ],
+      "b4": [
+        "mistake",
+        105
+      ],
+      "a4": [
+        "inaccuracy",
+        77
+      ]
+    }
+  },
+  "c4 e5 Nc3 Bb4": {
+    "book": [
+      "Nd5"
+    ],
+    "bad": {
+      "Nb5": [
+        "inaccuracy",
+        96
+      ],
+      "Ne4": [
+        "inaccuracy",
+        87
+      ],
+      "Nb1": [
+        "inaccuracy",
+        70
+      ],
+      "Rb1": [
+        "inaccuracy",
+        74
+      ],
+      "c5": [
+        "mistake",
+        174
+      ],
+      "f3": [
+        "mistake",
+        115
+      ],
+      "g4": [
+        "inaccuracy",
+        70
+      ],
+      "f4": [
+        "inaccuracy",
+        89
+      ],
+      "a4": [
+        "inaccuracy",
+        78
+      ]
+    }
+  },
+  "c4 e5 Nc3 Nf6": {
+    "book": [
+      "Nf3",
+      "g3"
+    ],
+    "bad": {
+      "Nd5": [
+        "inaccuracy",
+        93
+      ],
+      "Nb5": [
+        "mistake",
+        115
+      ],
+      "Ne4": [
+        "blunder",
+        510
+      ],
+      "Na4": [
+        "inaccuracy",
+        96
+      ],
+      "Nb1": [
+        "inaccuracy",
+        92
+      ],
+      "Nh3": [
+        "inaccuracy",
+        79
+      ],
+      "c5": [
+        "mistake",
+        193
+      ],
+      "f3": [
+        "inaccuracy",
+        99
+      ],
+      "g4": [
+        "inaccuracy",
+        99
+      ],
+      "b4": [
+        "mistake",
+        155
+      ],
+      "a4": [
+        "inaccuracy",
+        79
+      ]
+    }
+  },
+  "c4 e5 g3 Nf6": {
+    "book": [
+      "Bg2"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        124
+      ],
+      "Qb3": [
+        "inaccuracy",
+        76
+      ],
+      "Qc2": [
+        "inaccuracy",
+        97
+      ],
+      "Na3": [
+        "inaccuracy",
+        95
+      ],
+      "c5": [
+        "blunder",
+        248
+      ],
+      "g4": [
+        "mistake",
+        209
+      ],
+      "h3": [
+        "inaccuracy",
+        70
+      ],
+      "f3": [
+        "mistake",
+        137
+      ],
+      "e3": [
+        "mistake",
+        103
+      ],
+      "b3": [
+        "inaccuracy",
+        70
+      ],
+      "f4": [
+        "mistake",
+        164
+      ],
+      "e4": [
+        "mistake",
+        116
+      ],
+      "d4": [
+        "inaccuracy",
+        90
+      ],
+      "b4": [
+        "mistake",
+        160
+      ],
+      "a4": [
+        "mistake",
+        125
+      ]
+    }
+  },
+  "c4 e6 Nc3 d5": {
+    "book": [
+      "d4"
+    ],
+    "bad": {
+      "Nxd5": [
+        "blunder",
+        413
+      ],
+      "Nb5": [
+        "mistake",
+        146
+      ],
+      "Ne4": [
+        "blunder",
+        544
+      ],
+      "Na4": [
+        "mistake",
+        141
+      ],
+      "Nb1": [
+        "mistake",
+        104
+      ],
+      "Nh3": [
+        "mistake",
+        152
+      ],
+      "Nf3": [
+        "inaccuracy",
+        75
+      ],
+      "Qa4+": [
+        "mistake",
+        155
+      ],
+      "Qb3": [
+        "mistake",
+        138
+      ],
+      "Qc2": [
+        "mistake",
+        113
+      ],
+      "Rb1": [
+        "mistake",
+        179
+      ],
+      "c5": [
+        "blunder",
+        221
+      ],
+      "h3": [
+        "mistake",
+        122
+      ],
+      "g3": [
+        "inaccuracy",
+        75
+      ],
+      "f3": [
+        "mistake",
+        170
+      ],
+      "d3": [
+        "inaccuracy",
+        73
+      ],
+      "b3": [
+        "mistake",
+        115
+      ],
+      "a3": [
+        "inaccuracy",
+        81
+      ],
+      "h4": [
+        "mistake",
+        144
+      ],
+      "g4": [
+        "mistake",
+        121
+      ],
+      "f4": [
+        "mistake",
+        100
+      ],
+      "e4": [
+        "mistake",
+        112
+      ],
+      "b4": [
+        "mistake",
+        180
+      ],
+      "a4": [
+        "mistake",
+        173
+      ]
+    }
+  },
+  "d4 Nf6 Bg5 d5": {
+    "book": [
+      "e3"
+    ],
+    "bad": {
+      "Bh6": [
+        "blunder",
+        485
+      ],
+      "Be3": [
+        "inaccuracy",
+        73
+      ],
+      "Bc1": [
+        "inaccuracy",
+        76
+      ],
+      "Nh3": [
+        "inaccuracy",
+        92
+      ],
+      "Kd2": [
+        "blunder",
+        452
+      ],
+      "Qd3": [
+        "mistake",
+        136
+      ],
+      "Qd2": [
+        "mistake",
+        162
+      ],
+      "Qc1": [
+        "inaccuracy",
+        99
+      ],
+      "Na3": [
+        "inaccuracy",
+        99
+      ],
+      "h3": [
+        "inaccuracy",
+        76
+      ],
+      "b3": [
+        "mistake",
+        140
+      ],
+      "g4": [
+        "mistake",
+        183
+      ],
+      "f4": [
+        "inaccuracy",
+        91
+      ],
+      "e4": [
+        "mistake",
+        138
+      ],
+      "b4": [
+        "mistake",
+        136
+      ]
+    }
+  },
+  "d4 Nf6 Nc3 d5": {
+    "book": [
+      "Bf4"
+    ],
+    "bad": {
+      "Nxd5": [
+        "blunder",
+        321
+      ],
+      "Nb5": [
+        "inaccuracy",
+        98
+      ],
+      "Ne4": [
+        "blunder",
+        512
+      ],
+      "Nh3": [
+        "inaccuracy",
+        72
+      ],
+      "Kd2": [
+        "mistake",
+        101
+      ],
+      "Qd3": [
+        "inaccuracy",
+        77
+      ],
+      "Qd2": [
+        "inaccuracy",
+        70
+      ],
+      "Bh6": [
+        "blunder",
+        454
+      ],
+      "h4": [
+        "inaccuracy",
+        76
+      ],
+      "g4": [
+        "mistake",
+        206
+      ],
+      "f4": [
+        "inaccuracy",
+        71
+      ],
+      "e4": [
+        "inaccuracy",
+        72
+      ],
+      "b4": [
+        "mistake",
+        131
+      ]
+    }
+  },
+  "d4 Nf6 Nf3 d5": {
+    "book": [
+      "Bf4",
+      "c4",
+      "e3"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        94
+      ],
+      "Nh4": [
+        "inaccuracy",
+        95
+      ],
+      "Nfd2": [
+        "inaccuracy",
+        82
+      ],
+      "Ng1": [
+        "inaccuracy",
+        95
+      ],
+      "Rg1": [
+        "mistake",
+        105
+      ],
+      "Kd2": [
+        "mistake",
+        109
+      ],
+      "Qd3": [
+        "inaccuracy",
+        91
+      ],
+      "Qd2": [
+        "inaccuracy",
+        74
+      ],
+      "Bh6": [
+        "blunder",
+        486
+      ],
+      "Na3": [
+        "inaccuracy",
+        83
+      ],
+      "h4": [
+        "inaccuracy",
+        84
+      ],
+      "g4": [
+        "mistake",
+        196
+      ],
+      "e4": [
+        "mistake",
+        111
+      ]
+    }
+  },
+  "d4 Nf6 Nf3 e6": {
+    "book": [
+      "Bf4",
+      "Bg5",
+      "c4",
+      "e3",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        91
+      ],
+      "Nh4": [
+        "inaccuracy",
+        96
+      ],
+      "Nfd2": [
+        "inaccuracy",
+        87
+      ],
+      "Ng1": [
+        "inaccuracy",
+        76
+      ],
+      "Rg1": [
+        "inaccuracy",
+        90
+      ],
+      "Kd2": [
+        "inaccuracy",
+        98
+      ],
+      "Bh6": [
+        "blunder",
+        442
+      ],
+      "Na3": [
+        "inaccuracy",
+        82
+      ],
+      "d5": [
+        "mistake",
+        114
+      ],
+      "g4": [
+        "inaccuracy",
+        80
+      ],
+      "e4": [
+        "inaccuracy",
+        93
+      ],
+      "b4": [
+        "mistake",
+        199
+      ]
+    }
+  },
+  "d4 Nf6 Nf3 g6": {
+    "book": [
+      "Bf4",
+      "Bg5",
+      "c4",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        101
+      ],
+      "Ne5": [
+        "inaccuracy",
+        82
+      ],
+      "Nh4": [
+        "inaccuracy",
+        99
+      ],
+      "Nfd2": [
+        "inaccuracy",
+        86
+      ],
+      "Ng1": [
+        "mistake",
+        101
+      ],
+      "Rg1": [
+        "mistake",
+        115
+      ],
+      "Kd2": [
+        "mistake",
+        144
+      ],
+      "Qd2": [
+        "inaccuracy",
+        77
+      ],
+      "Bh6": [
+        "blunder",
+        509
+      ],
+      "b3": [
+        "inaccuracy",
+        76
+      ],
+      "g4": [
+        "mistake",
+        161
+      ],
+      "e4": [
+        "mistake",
+        120
+      ]
+    }
+  },
+  "d4 Nf6 c4 c5": {
+    "book": [
+      "d5"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        182
+      ],
+      "Kd2": [
+        "blunder",
+        374
+      ],
+      "Qa4": [
+        "mistake",
+        207
+      ],
+      "Qd3": [
+        "mistake",
+        140
+      ],
+      "Qb3": [
+        "blunder",
+        230
+      ],
+      "Qd2": [
+        "mistake",
+        162
+      ],
+      "Qc2": [
+        "blunder",
+        225
+      ],
+      "Bh6": [
+        "blunder",
+        474
+      ],
+      "Bg5": [
+        "mistake",
+        170
+      ],
+      "Bf4": [
+        "mistake",
+        188
+      ],
+      "Be3": [
+        "mistake",
+        113
+      ],
+      "Bd2": [
+        "mistake",
+        183
+      ],
+      "Nc3": [
+        "inaccuracy",
+        87
+      ],
+      "Na3": [
+        "mistake",
+        197
+      ],
+      "Nd2": [
+        "blunder",
+        258
+      ],
+      "h3": [
+        "mistake",
+        141
+      ],
+      "g3": [
+        "mistake",
+        129
+      ],
+      "f3": [
+        "mistake",
+        193
+      ],
+      "b3": [
+        "mistake",
+        187
+      ],
+      "a3": [
+        "mistake",
+        125
+      ],
+      "h4": [
+        "mistake",
+        144
+      ],
+      "g4": [
+        "mistake",
+        159
+      ],
+      "f4": [
+        "mistake",
+        160
+      ],
+      "e4": [
+        "mistake",
+        131
+      ],
+      "b4": [
+        "mistake",
+        182
+      ],
+      "a4": [
+        "mistake",
+        168
+      ]
+    }
+  },
+  "d4 Nf6 c4 e6": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "g3"
+    ],
+    "bad": {
+      "Kd2": [
+        "blunder",
+        225
+      ],
+      "Qa4": [
+        "inaccuracy",
+        76
+      ],
+      "Bh6": [
+        "blunder",
+        451
+      ],
+      "Na3": [
+        "inaccuracy",
+        89
+      ],
+      "d5": [
+        "inaccuracy",
+        77
+      ],
+      "c5": [
+        "inaccuracy",
+        96
+      ],
+      "f3": [
+        "inaccuracy",
+        86
+      ],
+      "g4": [
+        "mistake",
+        107
+      ],
+      "f4": [
+        "inaccuracy",
+        92
+      ],
+      "e4": [
+        "mistake",
+        117
+      ],
+      "b4": [
+        "mistake",
+        197
+      ]
+    }
+  },
+  "d4 Nf6 c4 g6": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "f3",
+      "g3"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        89
+      ],
+      "Kd2": [
+        "mistake",
+        187
+      ],
+      "Bh6": [
+        "blunder",
+        542
+      ],
+      "Bg5": [
+        "inaccuracy",
+        80
+      ],
+      "Be3": [
+        "mistake",
+        103
+      ],
+      "Bd2": [
+        "inaccuracy",
+        73
+      ],
+      "Na3": [
+        "inaccuracy",
+        82
+      ],
+      "c5": [
+        "mistake",
+        106
+      ],
+      "g4": [
+        "mistake",
+        174
+      ],
+      "f4": [
+        "inaccuracy",
+        74
+      ],
+      "e4": [
+        "mistake",
+        121
+      ],
+      "b4": [
+        "inaccuracy",
+        80
+      ]
+    }
+  },
+  "d4 d5 Nf3 Nf6": {
+    "book": [
+      "Bf4",
+      "c4",
+      "e3"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        94
+      ],
+      "Nh4": [
+        "inaccuracy",
+        92
+      ],
+      "Nfd2": [
+        "inaccuracy",
+        73
+      ],
+      "Ng1": [
+        "inaccuracy",
+        99
+      ],
+      "Rg1": [
+        "inaccuracy",
+        99
+      ],
+      "Kd2": [
+        "mistake",
+        120
+      ],
+      "Qd3": [
+        "inaccuracy",
+        82
+      ],
+      "Qd2": [
+        "inaccuracy",
+        77
+      ],
+      "Bh6": [
+        "blunder",
+        501
+      ],
+      "Na3": [
+        "inaccuracy",
+        75
+      ],
+      "g4": [
+        "mistake",
+        175
+      ],
+      "e4": [
+        "mistake",
+        120
+      ]
+    }
+  },
+  "d4 d5 c4 c6": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "cxd5"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        96
+      ],
+      "Kd2": [
+        "mistake",
+        145
+      ],
+      "Qd2": [
+        "inaccuracy",
+        88
+      ],
+      "Bh6": [
+        "blunder",
+        521
+      ],
+      "c5": [
+        "mistake",
+        104
+      ],
+      "f3": [
+        "mistake",
+        111
+      ],
+      "b3": [
+        "inaccuracy",
+        85
+      ],
+      "h4": [
+        "inaccuracy",
+        71
+      ],
+      "g4": [
+        "mistake",
+        159
+      ],
+      "f4": [
+        "inaccuracy",
+        87
+      ],
+      "e4": [
+        "mistake",
+        108
+      ],
+      "b4": [
+        "mistake",
+        182
+      ]
+    }
+  },
+  "d4 d5 c4 dxc4": {
+    "book": [
+      "Nf3",
+      "e3",
+      "e4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        165
+      ],
+      "Kd2": [
+        "blunder",
+        377
+      ],
+      "Qd3": [
+        "blunder",
+        676
+      ],
+      "Qb3": [
+        "blunder",
+        694
+      ],
+      "Qd2": [
+        "mistake",
+        108
+      ],
+      "Qc2": [
+        "mistake",
+        114
+      ],
+      "Bh6": [
+        "blunder",
+        529
+      ],
+      "Bg5": [
+        "inaccuracy",
+        95
+      ],
+      "Be3": [
+        "inaccuracy",
+        99
+      ],
+      "Bd2": [
+        "inaccuracy",
+        99
+      ],
+      "Na3": [
+        "mistake",
+        128
+      ],
+      "Nd2": [
+        "inaccuracy",
+        81
+      ],
+      "d5": [
+        "mistake",
+        137
+      ],
+      "h3": [
+        "inaccuracy",
+        98
+      ],
+      "g3": [
+        "inaccuracy",
+        81
+      ],
+      "f3": [
+        "mistake",
+        162
+      ],
+      "b3": [
+        "mistake",
+        192
+      ],
+      "a3": [
+        "inaccuracy",
+        97
+      ],
+      "h4": [
+        "mistake",
+        109
+      ],
+      "g4": [
+        "mistake",
+        206
+      ],
+      "f4": [
+        "inaccuracy",
+        82
+      ],
+      "b4": [
+        "blunder",
+        237
+      ],
+      "a4": [
+        "mistake",
+        128
+      ]
+    }
+  },
+  "d4 d5 c4 e6": {
+    "book": [
+      "Nc3",
+      "Nf3"
+    ],
+    "bad": {
+      "Nh3": [
+        "inaccuracy",
+        75
+      ],
+      "Kd2": [
+        "mistake",
+        166
+      ],
+      "Qa4+": [
+        "mistake",
+        110
+      ],
+      "Qd3": [
+        "inaccuracy",
+        84
+      ],
+      "Qb3": [
+        "inaccuracy",
+        81
+      ],
+      "Qd2": [
+        "inaccuracy",
+        90
+      ],
+      "Bh6": [
+        "blunder",
+        536
+      ],
+      "Bg5": [
+        "blunder",
+        456
+      ],
+      "Be3": [
+        "inaccuracy",
+        82
+      ],
+      "Na3": [
+        "inaccuracy",
+        84
+      ],
+      "c5": [
+        "mistake",
+        103
+      ],
+      "f3": [
+        "mistake",
+        117
+      ],
+      "h4": [
+        "inaccuracy",
+        70
+      ],
+      "g4": [
+        "mistake",
+        101
+      ],
+      "f4": [
+        "inaccuracy",
+        98
+      ],
+      "e4": [
+        "mistake",
+        133
+      ],
+      "b4": [
+        "mistake",
+        192
+      ]
+    }
+  },
+  "d4 f5 g3 Nf6": {
+    "book": [
+      "Bg2"
+    ],
+    "bad": {
+      "Kd2": [
+        "mistake",
+        142
+      ],
+      "Bh6": [
+        "blunder",
+        474
+      ],
+      "d5": [
+        "inaccuracy",
+        92
+      ],
+      "g4": [
+        "mistake",
+        135
+      ],
+      "f3": [
+        "mistake",
+        131
+      ],
+      "f4": [
+        "inaccuracy",
+        93
+      ],
+      "e4": [
+        "mistake",
+        157
+      ]
+    }
+  },
+  "d4 g6 c4 Bg7": {
+    "book": [
+      "Nc3",
+      "Nf3",
+      "e4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        112
+      ],
+      "Kd2": [
+        "blunder",
+        224
+      ],
+      "Qa4": [
+        "mistake",
+        191
+      ],
+      "Qb3": [
+        "mistake",
+        170
+      ],
+      "Qd2": [
+        "inaccuracy",
+        75
+      ],
+      "Qc2": [
+        "mistake",
+        175
+      ],
+      "Bh6": [
+        "blunder",
+        592
+      ],
+      "Bg5": [
+        "mistake",
+        112
+      ],
+      "Bf4": [
+        "inaccuracy",
+        74
+      ],
+      "Be3": [
+        "inaccuracy",
+        94
+      ],
+      "Bd2": [
+        "mistake",
+        175
+      ],
+      "Na3": [
+        "inaccuracy",
+        89
+      ],
+      "Nd2": [
+        "mistake",
+        202
+      ],
+      "c5": [
+        "inaccuracy",
+        93
+      ],
+      "f3": [
+        "inaccuracy",
+        79
+      ],
+      "b3": [
+        "inaccuracy",
+        91
+      ],
+      "g4": [
+        "mistake",
+        130
+      ],
+      "f4": [
+        "inaccuracy",
+        71
+      ],
+      "b4": [
+        "mistake",
+        135
+      ]
+    }
+  },
+  "d4 g6 e4 Bg7": {
+    "book": [
+      "Nc3",
+      "Nf3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        163
+      ],
+      "Ba6": [
+        "blunder",
+        551
+      ],
+      "Bd3": [
+        "mistake",
+        136
+      ],
+      "Ke2": [
+        "mistake",
+        179
+      ],
+      "Kd2": [
+        "blunder",
+        226
+      ],
+      "Qh5": [
+        "blunder",
+        677
+      ],
+      "Qg4": [
+        "mistake",
+        200
+      ],
+      "Qf3": [
+        "mistake",
+        140
+      ],
+      "Qe2": [
+        "mistake",
+        172
+      ],
+      "Bh6": [
+        "blunder",
+        556
+      ],
+      "Bg5": [
+        "inaccuracy",
+        79
+      ],
+      "Bd2": [
+        "mistake",
+        137
+      ],
+      "Nd2": [
+        "mistake",
+        157
+      ],
+      "e5": [
+        "mistake",
+        100
+      ],
+      "d5": [
+        "inaccuracy",
+        84
+      ],
+      "b3": [
+        "mistake",
+        124
+      ],
+      "g4": [
+        "mistake",
+        173
+      ],
+      "b4": [
+        "mistake",
+        117
+      ]
+    }
+  },
+  "e4 Nf6 e5 Nd5": {
+    "book": [
+      "d4"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        138
+      ],
+      "Ba6": [
+        "blunder",
+        497
+      ],
+      "Bb5": [
+        "inaccuracy",
+        76
+      ],
+      "Bd3": [
+        "mistake",
+        121
+      ],
+      "Ke2": [
+        "mistake",
+        210
+      ],
+      "Qh5": [
+        "inaccuracy",
+        98
+      ],
+      "Qg4": [
+        "mistake",
+        144
+      ],
+      "Qe2": [
+        "inaccuracy",
+        95
+      ],
+      "e6": [
+        "mistake",
+        182
+      ],
+      "f3": [
+        "mistake",
+        156
+      ],
+      "d3": [
+        "inaccuracy",
+        73
+      ],
+      "b3": [
+        "mistake",
+        109
+      ],
+      "g4": [
+        "mistake",
+        174
+      ],
+      "b4": [
+        "mistake",
+        175
+      ],
+      "a4": [
+        "mistake",
+        103
+      ]
+    }
+  },
+  "e4 c5 Nc3 Nc6": {
+    "book": [
+      "Bb5",
+      "Nf3",
+      "Nge2",
+      "g3"
+    ],
+    "bad": {
+      "Nd5": [
+        "mistake",
+        132
+      ],
+      "Nb5": [
+        "mistake",
+        121
+      ],
+      "Na4": [
+        "mistake",
+        122
+      ],
+      "Nce2": [
+        "mistake",
+        124
+      ],
+      "Nb1": [
+        "mistake",
+        124
+      ],
+      "Nh3": [
+        "inaccuracy",
+        81
+      ],
+      "Ba6": [
+        "blunder",
+        472
+      ],
+      "Ke2": [
+        "mistake",
+        113
+      ],
+      "Qh5": [
+        "mistake",
+        129
+      ],
+      "Qg4": [
+        "mistake",
+        150
+      ],
+      "Qf3": [
+        "mistake",
+        111
+      ],
+      "Qe2": [
+        "inaccuracy",
+        80
+      ],
+      "e5": [
+        "mistake",
+        176
+      ],
+      "f3": [
+        "inaccuracy",
+        86
+      ],
+      "g4": [
+        "inaccuracy",
+        98
+      ],
+      "d4": [
+        "blunder",
+        235
+      ],
+      "b4": [
+        "mistake",
+        218
+      ]
+    }
+  },
+  "e4 c5 Nc3 d6": {
+    "book": [
+      "f4"
+    ],
+    "bad": {
+      "Nd5": [
+        "inaccuracy",
+        82
+      ],
+      "Nb5": [
+        "inaccuracy",
+        91
+      ],
+      "Na4": [
+        "inaccuracy",
+        93
+      ],
+      "Nce2": [
+        "inaccuracy",
+        97
+      ],
+      "Nb1": [
+        "inaccuracy",
+        96
+      ],
+      "Nh3": [
+        "inaccuracy",
+        91
+      ],
+      "Ba6": [
+        "blunder",
+        509
+      ],
+      "Bd3": [
+        "inaccuracy",
+        71
+      ],
+      "Ke2": [
+        "mistake",
+        102
+      ],
+      "Qh5": [
+        "inaccuracy",
+        96
+      ],
+      "Qg4": [
+        "blunder",
+        679
+      ],
+      "Qf3": [
+        "inaccuracy",
+        92
+      ],
+      "Qe2": [
+        "mistake",
+        100
+      ],
+      "e5": [
+        "mistake",
+        158
+      ],
+      "b3": [
+        "inaccuracy",
+        83
+      ],
+      "g4": [
+        "inaccuracy",
+        89
+      ],
+      "b4": [
+        "mistake",
+        159
+      ]
+    }
+  },
+  "e4 c5 Nf3 Nc6": {
+    "book": [
+      "Bb5",
+      "Nc3",
+      "c3",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        122
+      ],
+      "Ne5": [
+        "blunder",
+        463
+      ],
+      "Nh4": [
+        "mistake",
+        125
+      ],
+      "Nd4": [
+        "blunder",
+        569
+      ],
+      "Ng1": [
+        "mistake",
+        123
+      ],
+      "Rg1": [
+        "mistake",
+        135
+      ],
+      "Ba6": [
+        "blunder",
+        453
+      ],
+      "Ke2": [
+        "mistake",
+        137
+      ],
+      "Qe2": [
+        "inaccuracy",
+        92
+      ],
+      "Na3": [
+        "inaccuracy",
+        80
+      ],
+      "e5": [
+        "inaccuracy",
+        87
+      ],
+      "d3": [
+        "inaccuracy",
+        74
+      ],
+      "h4": [
+        "inaccuracy",
+        75
+      ],
+      "g4": [
+        "mistake",
+        179
+      ],
+      "b4": [
+        "inaccuracy",
+        74
+      ]
+    }
+  },
+  "e4 c5 Nf3 d6": {
+    "book": [
+      "Bb5+",
+      "Bc4",
+      "Nc3",
+      "c3",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "inaccuracy",
+        99
+      ],
+      "Ne5": [
+        "blunder",
+        503
+      ],
+      "Nh4": [
+        "mistake",
+        103
+      ],
+      "Nd4": [
+        "blunder",
+        509
+      ],
+      "Ng1": [
+        "mistake",
+        102
+      ],
+      "Rg1": [
+        "mistake",
+        101
+      ],
+      "Ba6": [
+        "blunder",
+        512
+      ],
+      "Ke2": [
+        "mistake",
+        120
+      ],
+      "Qe2": [
+        "inaccuracy",
+        96
+      ],
+      "Na3": [
+        "inaccuracy",
+        77
+      ],
+      "e5": [
+        "inaccuracy",
+        89
+      ],
+      "d3": [
+        "inaccuracy",
+        81
+      ],
+      "b3": [
+        "inaccuracy",
+        75
+      ],
+      "g4": [
+        "blunder",
+        254
+      ],
+      "c4": [
+        "inaccuracy",
+        81
+      ],
+      "b4": [
+        "inaccuracy",
+        72
+      ]
+    }
+  },
+  "e4 c5 Nf3 e6": {
+    "book": [
+      "b3",
+      "c3",
+      "d3",
+      "d4",
+      "g3"
+    ],
+    "bad": {
+      "Ng5": [
+        "blunder",
+        408
+      ],
+      "Ne5": [
+        "inaccuracy",
+        94
+      ],
+      "Nh4": [
+        "blunder",
+        467
+      ],
+      "Nd4": [
+        "blunder",
+        536
+      ],
+      "Ng1": [
+        "mistake",
+        115
+      ],
+      "Rg1": [
+        "mistake",
+        115
+      ],
+      "Ba6": [
+        "blunder",
+        452
+      ],
+      "Ke2": [
+        "mistake",
+        141
+      ],
+      "e5": [
+        "inaccuracy",
+        70
+      ],
+      "g4": [
+        "mistake",
+        126
+      ],
+      "b4": [
+        "inaccuracy",
+        98
+      ]
+    }
+  },
+  "e4 c5 Nf3 g6": {
+    "book": [
+      "c3",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        122
+      ],
+      "Ne5": [
+        "mistake",
+        127
+      ],
+      "Nh4": [
+        "mistake",
+        131
+      ],
+      "Nd4": [
+        "blunder",
+        530
+      ],
+      "Ng1": [
+        "mistake",
+        130
+      ],
+      "Rg1": [
+        "mistake",
+        133
+      ],
+      "Ba6": [
+        "blunder",
+        498
+      ],
+      "Ke2": [
+        "mistake",
+        151
+      ],
+      "Qe2": [
+        "inaccuracy",
+        95
+      ],
+      "e5": [
+        "mistake",
+        110
+      ],
+      "b3": [
+        "inaccuracy",
+        98
+      ],
+      "g4": [
+        "mistake",
+        157
+      ],
+      "b4": [
+        "mistake",
+        115
+      ]
+    }
+  },
+  "e4 c6 Nc3 d5": {
+    "book": [
+      "Nf3"
+    ],
+    "bad": {
+      "Nxd5": [
+        "blunder",
+        395
+      ],
+      "Nb5": [
+        "blunder",
+        411
+      ],
+      "Na4": [
+        "mistake",
+        149
+      ],
+      "Nce2": [
+        "mistake",
+        146
+      ],
+      "Nb1": [
+        "mistake",
+        171
+      ],
+      "Nh3": [
+        "mistake",
+        107
+      ],
+      "Nge2": [
+        "mistake",
+        102
+      ],
+      "Ba6": [
+        "blunder",
+        488
+      ],
+      "Bb5": [
+        "blunder",
+        383
+      ],
+      "Bc4": [
+        "blunder",
+        413
+      ],
+      "Ke2": [
+        "mistake",
+        106
+      ],
+      "Qh5": [
+        "inaccuracy",
+        90
+      ],
+      "Qg4": [
+        "blunder",
+        672
+      ],
+      "Qe2": [
+        "inaccuracy",
+        74
+      ],
+      "Rb1": [
+        "inaccuracy",
+        82
+      ],
+      "f3": [
+        "inaccuracy",
+        77
+      ],
+      "b3": [
+        "inaccuracy",
+        84
+      ],
+      "g4": [
+        "mistake",
+        177
+      ],
+      "b4": [
+        "mistake",
+        120
+      ]
+    }
+  },
+  "e4 c6 Nf3 d5": {
+    "book": [
+      "Nc3",
+      "d3"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        192
+      ],
+      "Ne5": [
+        "mistake",
+        109
+      ],
+      "Nh4": [
+        "mistake",
+        168
+      ],
+      "Nd4": [
+        "mistake",
+        188
+      ],
+      "Ng1": [
+        "mistake",
+        191
+      ],
+      "Rg1": [
+        "mistake",
+        199
+      ],
+      "Ba6": [
+        "blunder",
+        489
+      ],
+      "Bb5": [
+        "blunder",
+        420
+      ],
+      "Bc4": [
+        "blunder",
+        379
+      ],
+      "Be2": [
+        "mistake",
+        137
+      ],
+      "Ke2": [
+        "blunder",
+        304
+      ],
+      "Na3": [
+        "mistake",
+        185
+      ],
+      "h3": [
+        "inaccuracy",
+        81
+      ],
+      "g3": [
+        "mistake",
+        185
+      ],
+      "c3": [
+        "mistake",
+        175
+      ],
+      "b3": [
+        "mistake",
+        181
+      ],
+      "a3": [
+        "mistake",
+        147
+      ],
+      "h4": [
+        "inaccuracy",
+        95
+      ],
+      "g4": [
+        "blunder",
+        230
+      ],
+      "c4": [
+        "blunder",
+        230
+      ],
+      "b4": [
+        "blunder",
+        227
+      ],
+      "a4": [
+        "mistake",
+        140
+      ]
+    }
+  },
+  "e4 c6 d4 d5": {
+    "book": [
+      "Nc3",
+      "Nd2",
+      "e5",
+      "exd5"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        122
+      ],
+      "Nf3": [
+        "mistake",
+        115
+      ],
+      "Ne2": [
+        "inaccuracy",
+        75
+      ],
+      "Ba6": [
+        "blunder",
+        489
+      ],
+      "Bb5": [
+        "blunder",
+        439
+      ],
+      "Bc4": [
+        "blunder",
+        395
+      ],
+      "Be2": [
+        "mistake",
+        118
+      ],
+      "Ke2": [
+        "mistake",
+        191
+      ],
+      "Kd2": [
+        "mistake",
+        200
+      ],
+      "Qh5": [
+        "mistake",
+        199
+      ],
+      "Qg4": [
+        "blunder",
+        701
+      ],
+      "Qd2": [
+        "mistake",
+        131
+      ],
+      "Bh6": [
+        "blunder",
+        519
+      ],
+      "Bg5": [
+        "mistake",
+        126
+      ],
+      "Bf4": [
+        "inaccuracy",
+        94
+      ],
+      "Be3": [
+        "mistake",
+        109
+      ],
+      "Bd2": [
+        "mistake",
+        141
+      ],
+      "Na3": [
+        "mistake",
+        138
+      ],
+      "h3": [
+        "inaccuracy",
+        96
+      ],
+      "g3": [
+        "mistake",
+        112
+      ],
+      "c3": [
+        "mistake",
+        108
+      ],
+      "b3": [
+        "mistake",
+        170
+      ],
+      "a3": [
+        "mistake",
+        120
+      ],
+      "h4": [
+        "mistake",
+        141
+      ],
+      "g4": [
+        "mistake",
+        102
+      ],
+      "f4": [
+        "mistake",
+        197
+      ],
+      "c4": [
+        "inaccuracy",
+        93
+      ],
+      "b4": [
+        "mistake",
+        183
+      ],
+      "a4": [
+        "mistake",
+        128
+      ]
+    }
+  },
+  "e4 d5 exd5 Qxd5": {
+    "book": [
+      "Nc3"
+    ],
+    "bad": {
+      "Nh3": [
+        "blunder",
+        470
+      ],
+      "Ne2": [
+        "inaccuracy",
+        76
+      ],
+      "Ba6": [
+        "blunder",
+        602
+      ],
+      "Bb5+": [
+        "blunder",
+        528
+      ],
+      "Bc4": [
+        "blunder",
+        534
+      ],
+      "Bd3": [
+        "blunder",
+        270
+      ],
+      "Be2": [
+        "mistake",
+        214
+      ],
+      "Ke2": [
+        "blunder",
+        10061
+      ],
+      "Qh5": [
+        "blunder",
+        679
+      ],
+      "Qg4": [
+        "blunder",
+        740
+      ],
+      "Qf3": [
+        "mistake",
+        101
+      ],
+      "Qe2": [
+        "inaccuracy",
+        95
+      ],
+      "Na3": [
+        "mistake",
+        124
+      ],
+      "g3": [
+        "blunder",
+        510
+      ],
+      "f3": [
+        "mistake",
+        164
+      ],
+      "d3": [
+        "inaccuracy",
+        87
+      ],
+      "c3": [
+        "mistake",
+        100
+      ],
+      "b3": [
+        "blunder",
+        340
+      ],
+      "a3": [
+        "inaccuracy",
+        98
+      ],
+      "h4": [
+        "mistake",
+        111
+      ],
+      "g4": [
+        "blunder",
+        515
+      ],
+      "f4": [
+        "mistake",
+        140
+      ],
+      "c4": [
+        "mistake",
+        102
+      ],
+      "b4": [
+        "blunder",
+        317
+      ],
+      "a4": [
+        "inaccuracy",
+        84
+      ]
+    }
+  },
+  "e4 d6 d4 Nf6": {
+    "book": [
+      "Nc3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        178
+      ],
+      "Nf3": [
+        "mistake",
+        141
+      ],
+      "Ne2": [
+        "mistake",
+        155
+      ],
+      "Ba6": [
+        "blunder",
+        513
+      ],
+      "Bc4": [
+        "mistake",
+        129
+      ],
+      "Be2": [
+        "mistake",
+        151
+      ],
+      "Ke2": [
+        "mistake",
+        218
+      ],
+      "Kd2": [
+        "blunder",
+        229
+      ],
+      "Qh5": [
+        "blunder",
+        646
+      ],
+      "Qg4": [
+        "blunder",
+        717
+      ],
+      "Qf3": [
+        "inaccuracy",
+        90
+      ],
+      "Qd2": [
+        "mistake",
+        194
+      ],
+      "Bh6": [
+        "blunder",
+        438
+      ],
+      "Bg5": [
+        "mistake",
+        182
+      ],
+      "Bf4": [
+        "mistake",
+        150
+      ],
+      "Be3": [
+        "mistake",
+        144
+      ],
+      "Bd2": [
+        "mistake",
+        171
+      ],
+      "Na3": [
+        "mistake",
+        164
+      ],
+      "e5": [
+        "mistake",
+        159
+      ],
+      "d5": [
+        "mistake",
+        164
+      ],
+      "h3": [
+        "mistake",
+        131
+      ],
+      "g3": [
+        "mistake",
+        128
+      ],
+      "c3": [
+        "mistake",
+        162
+      ],
+      "b3": [
+        "mistake",
+        172
+      ],
+      "a3": [
+        "mistake",
+        153
+      ],
+      "h4": [
+        "mistake",
+        156
+      ],
+      "g4": [
+        "mistake",
+        183
+      ],
+      "f4": [
+        "mistake",
+        173
+      ],
+      "c4": [
+        "mistake",
+        129
+      ],
+      "b4": [
+        "mistake",
+        160
+      ],
+      "a4": [
+        "mistake",
+        145
+      ]
+    }
+  },
+  "e4 e5 Bc4 Nf6": {
+    "book": [
+      "d3"
+    ],
+    "bad": {
+      "Bxf7+": [
+        "blunder",
+        288
+      ],
+      "Be6": [
+        "blunder",
+        477
+      ],
+      "Ba6": [
+        "blunder",
+        484
+      ],
+      "Bd5": [
+        "mistake",
+        125
+      ],
+      "Bb5": [
+        "mistake",
+        151
+      ],
+      "Bd3": [
+        "inaccuracy",
+        99
+      ],
+      "Be2": [
+        "mistake",
+        145
+      ],
+      "Bf1": [
+        "mistake",
+        158
+      ],
+      "Nh3": [
+        "inaccuracy",
+        99
+      ],
+      "Ne2": [
+        "mistake",
+        119
+      ],
+      "Ke2": [
+        "blunder",
+        279
+      ],
+      "Kf1": [
+        "mistake",
+        201
+      ],
+      "Qh5": [
+        "blunder",
+        619
+      ],
+      "Qg4": [
+        "blunder",
+        652
+      ],
+      "Qf3": [
+        "inaccuracy",
+        80
+      ],
+      "Na3": [
+        "mistake",
+        169
+      ],
+      "h3": [
+        "mistake",
+        131
+      ],
+      "g3": [
+        "mistake",
+        168
+      ],
+      "f3": [
+        "mistake",
+        120
+      ],
+      "c3": [
+        "mistake",
+        148
+      ],
+      "b3": [
+        "mistake",
+        182
+      ],
+      "a3": [
+        "mistake",
+        151
+      ],
+      "h4": [
+        "mistake",
+        148
+      ],
+      "g4": [
+        "mistake",
+        196
+      ],
+      "f4": [
+        "mistake",
+        157
+      ],
+      "b4": [
+        "mistake",
+        185
+      ],
+      "a4": [
+        "mistake",
+        163
+      ]
+    }
+  },
+  "e4 e5 Nc3 Nf6": {
+    "book": [
+      "Bc4"
+    ],
+    "bad": {
+      "Nb5": [
+        "mistake",
+        135
+      ],
+      "Na4": [
+        "mistake",
+        155
+      ],
+      "Nce2": [
+        "mistake",
+        181
+      ],
+      "Nb1": [
+        "mistake",
+        191
+      ],
+      "Nh3": [
+        "mistake",
+        116
+      ],
+      "Ba6": [
+        "blunder",
+        504
+      ],
+      "Bb5": [
+        "inaccuracy",
+        95
+      ],
+      "Ke2": [
+        "mistake",
+        182
+      ],
+      "Qh5": [
+        "blunder",
+        654
+      ],
+      "Qg4": [
+        "blunder",
+        640
+      ],
+      "Qf3": [
+        "mistake",
+        113
+      ],
+      "Qe2": [
+        "inaccuracy",
+        99
+      ],
+      "Rb1": [
+        "inaccuracy",
+        84
+      ],
+      "f3": [
+        "mistake",
+        119
+      ],
+      "d3": [
+        "inaccuracy",
+        76
+      ],
+      "b3": [
+        "inaccuracy",
+        96
+      ],
+      "g4": [
+        "mistake",
+        163
+      ],
+      "b4": [
+        "blunder",
+        223
+      ],
+      "a4": [
+        "inaccuracy",
+        77
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nc6": {
+    "book": [
+      "Bb5",
+      "Bc4",
+      "Nc3",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "blunder",
+        461
+      ],
+      "Nxe5": [
+        "blunder",
+        317
+      ],
+      "Nh4": [
+        "blunder",
+        507
+      ],
+      "Nd4": [
+        "blunder",
+        499
+      ],
+      "Ng1": [
+        "mistake",
+        151
+      ],
+      "Rg1": [
+        "mistake",
+        165
+      ],
+      "Ba6": [
+        "blunder",
+        410
+      ],
+      "Ke2": [
+        "mistake",
+        173
+      ],
+      "Qe2": [
+        "inaccuracy",
+        91
+      ],
+      "Na3": [
+        "mistake",
+        143
+      ],
+      "c3": [
+        "inaccuracy",
+        75
+      ],
+      "b3": [
+        "mistake",
+        102
+      ],
+      "h4": [
+        "inaccuracy",
+        83
+      ],
+      "g4": [
+        "mistake",
+        196
+      ],
+      "b4": [
+        "mistake",
+        201
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nf6": {
+    "book": [
+      "Nc3",
+      "Nxe5",
+      "d4"
+    ],
+    "bad": {
+      "Ng5": [
+        "mistake",
+        159
+      ],
+      "Nh4": [
+        "blunder",
+        242
+      ],
+      "Nd4": [
+        "blunder",
+        484
+      ],
+      "Ng1": [
+        "blunder",
+        239
+      ],
+      "Rg1": [
+        "mistake",
+        193
+      ],
+      "Ba6": [
+        "blunder",
+        502
+      ],
+      "Bb5": [
+        "inaccuracy",
+        86
+      ],
+      "Bc4": [
+        "inaccuracy",
+        94
+      ],
+      "Bd3": [
+        "mistake",
+        124
+      ],
+      "Ke2": [
+        "blunder",
+        268
+      ],
+      "Qe2": [
+        "inaccuracy",
+        94
+      ],
+      "Na3": [
+        "mistake",
+        165
+      ],
+      "h3": [
+        "inaccuracy",
+        82
+      ],
+      "g3": [
+        "inaccuracy",
+        95
+      ],
+      "d3": [
+        "inaccuracy",
+        78
+      ],
+      "c3": [
+        "inaccuracy",
+        78
+      ],
+      "b3": [
+        "mistake",
+        184
+      ],
+      "a3": [
+        "inaccuracy",
+        81
+      ],
+      "h4": [
+        "mistake",
+        112
+      ],
+      "g4": [
+        "mistake",
+        198
+      ],
+      "c4": [
+        "mistake",
+        117
+      ],
+      "b4": [
+        "mistake",
+        205
+      ],
+      "a4": [
+        "inaccuracy",
+        94
+      ]
+    }
+  },
+  "e4 e6 d4 d5": {
+    "book": [
+      "Nc3",
+      "Nd2",
+      "e5",
+      "exd5"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        133
+      ],
+      "Nf3": [
+        "mistake",
+        124
+      ],
+      "Ne2": [
+        "inaccuracy",
+        88
+      ],
+      "Ba6": [
+        "blunder",
+        508
+      ],
+      "Bc4": [
+        "blunder",
+        436
+      ],
+      "Bd3": [
+        "inaccuracy",
+        70
+      ],
+      "Be2": [
+        "mistake",
+        155
+      ],
+      "Ke2": [
+        "mistake",
+        217
+      ],
+      "Kd2": [
+        "blunder",
+        223
+      ],
+      "Qh5": [
+        "mistake",
+        199
+      ],
+      "Qg4": [
+        "mistake",
+        210
+      ],
+      "Qf3": [
+        "inaccuracy",
+        74
+      ],
+      "Qd2": [
+        "mistake",
+        164
+      ],
+      "Bh6": [
+        "blunder",
+        527
+      ],
+      "Bg5": [
+        "blunder",
+        490
+      ],
+      "Bf4": [
+        "mistake",
+        118
+      ],
+      "Be3": [
+        "mistake",
+        114
+      ],
+      "Bd2": [
+        "mistake",
+        167
+      ],
+      "Na3": [
+        "mistake",
+        185
+      ],
+      "h3": [
+        "mistake",
+        161
+      ],
+      "g3": [
+        "mistake",
+        125
+      ],
+      "f3": [
+        "mistake",
+        128
+      ],
+      "c3": [
+        "mistake",
+        114
+      ],
+      "b3": [
+        "mistake",
+        169
+      ],
+      "a3": [
+        "mistake",
+        115
+      ],
+      "h4": [
+        "mistake",
+        132
+      ],
+      "g4": [
+        "mistake",
+        141
+      ],
+      "f4": [
+        "blunder",
+        257
+      ],
+      "c4": [
+        "mistake",
+        123
+      ],
+      "b4": [
+        "mistake",
+        202
+      ],
+      "a4": [
+        "mistake",
+        143
+      ]
+    }
+  },
+  "e4 g6 d4 Bg7": {
+    "book": [
+      "Nc3",
+      "Nf3"
+    ],
+    "bad": {
+      "Nh3": [
+        "mistake",
+        163
+      ],
+      "Ba6": [
+        "blunder",
+        551
+      ],
+      "Bd3": [
+        "mistake",
+        136
+      ],
+      "Ke2": [
+        "mistake",
+        179
+      ],
+      "Kd2": [
+        "blunder",
+        226
+      ],
+      "Qh5": [
+        "blunder",
+        677
+      ],
+      "Qg4": [
+        "mistake",
+        200
+      ],
+      "Qf3": [
+        "mistake",
+        140
+      ],
+      "Qe2": [
+        "mistake",
+        172
+      ],
+      "Bh6": [
+        "blunder",
+        556
+      ],
+      "Bg5": [
+        "inaccuracy",
+        79
+      ],
+      "Bd2": [
+        "mistake",
+        137
+      ],
+      "Nd2": [
+        "mistake",
+        157
+      ],
+      "e5": [
+        "mistake",
+        100
+      ],
+      "d5": [
+        "inaccuracy",
+        84
+      ],
+      "b3": [
+        "mistake",
+        124
+      ],
+      "g4": [
+        "mistake",
+        173
+      ],
+      "b4": [
+        "mistake",
+        117
+      ]
+    }
+  },
+  "Nf3 Nf6 b3 g6 Bb2": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        80
+      ],
+      "Na6": [
+        "inaccuracy",
+        78
+      ],
+      "Ng8": [
+        "blunder",
+        473
+      ],
+      "Nh5": [
+        "blunder",
+        500
+      ],
+      "Nd5": [
+        "blunder",
+        450
+      ],
+      "Ng4": [
+        "blunder",
+        414
+      ],
+      "Ne4": [
+        "blunder",
+        411
+      ],
+      "g5": [
+        "mistake",
+        162
+      ],
+      "h5": [
+        "inaccuracy",
+        75
+      ],
+      "e5": [
+        "mistake",
+        124
+      ],
+      "b5": [
+        "inaccuracy",
+        89
+      ]
+    }
+  },
+  "Nf3 Nf6 c4 e6 Nc3": {
+    "book": [
+      "Bb4",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        107
+      ],
+      "Bd6": [
+        "mistake",
+        106
+      ],
+      "Ba3": [
+        "blunder",
+        420
+      ],
+      "Ke7": [
+        "mistake",
+        114
+      ],
+      "Qe7": [
+        "mistake",
+        103
+      ],
+      "Na6": [
+        "inaccuracy",
+        70
+      ],
+      "Ng8": [
+        "mistake",
+        107
+      ],
+      "Nh5": [
+        "inaccuracy",
+        99
+      ],
+      "Nd5": [
+        "blunder",
+        428
+      ],
+      "Ng4": [
+        "mistake",
+        105
+      ],
+      "Ne4": [
+        "blunder",
+        393
+      ],
+      "e5": [
+        "mistake",
+        134
+      ],
+      "h5": [
+        "inaccuracy",
+        79
+      ],
+      "g5": [
+        "mistake",
+        160
+      ],
+      "b5": [
+        "inaccuracy",
+        95
+      ]
+    }
+  },
+  "Nf3 Nf6 c4 g6 Nc3": {
+    "book": [
+      "Bg7",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        82
+      ],
+      "Nd5": [
+        "blunder",
+        458
+      ],
+      "Ne4": [
+        "blunder",
+        412
+      ],
+      "g5": [
+        "mistake",
+        110
+      ]
+    }
+  },
+  "Nf3 Nf6 g3 d5 Bg2": {
+    "book": [
+      "c6",
+      "e6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        89
+      ],
+      "Kd7": [
+        "mistake",
+        110
+      ],
+      "Bh3": [
+        "blunder",
+        493
+      ],
+      "Ng8": [
+        "inaccuracy",
+        70
+      ],
+      "d4": [
+        "mistake",
+        104
+      ],
+      "g5": [
+        "mistake",
+        129
+      ],
+      "e5": [
+        "inaccuracy",
+        99
+      ]
+    }
+  },
+  "Nf3 d5 d4 Nf6 c4": {
+    "book": [
+      "c6",
+      "e6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        144
+      ],
+      "Kd7": [
+        "mistake",
+        140
+      ],
+      "Qd7": [
+        "mistake",
+        124
+      ],
+      "Qd6": [
+        "mistake",
+        117
+      ],
+      "Bd7": [
+        "inaccuracy",
+        98
+      ],
+      "Bh3": [
+        "blunder",
+        471
+      ],
+      "Nbd7": [
+        "inaccuracy",
+        89
+      ],
+      "Na6": [
+        "mistake",
+        112
+      ],
+      "Ng8": [
+        "mistake",
+        143
+      ],
+      "Nfd7": [
+        "mistake",
+        143
+      ],
+      "Nh5": [
+        "mistake",
+        151
+      ],
+      "Ng4": [
+        "mistake",
+        140
+      ],
+      "h6": [
+        "inaccuracy",
+        82
+      ],
+      "b6": [
+        "inaccuracy",
+        93
+      ],
+      "a6": [
+        "inaccuracy",
+        85
+      ],
+      "h5": [
+        "mistake",
+        108
+      ],
+      "g5": [
+        "mistake",
+        162
+      ],
+      "e5": [
+        "mistake",
+        170
+      ],
+      "b5": [
+        "inaccuracy",
+        97
+      ],
+      "a5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "Nf3 d5 e3 Nf6 c4": {
+    "book": [
+      "c6",
+      "e6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        114
+      ],
+      "Kd7": [
+        "mistake",
+        134
+      ],
+      "Qd7": [
+        "inaccuracy",
+        74
+      ],
+      "Qd6": [
+        "inaccuracy",
+        78
+      ],
+      "Bh3": [
+        "blunder",
+        475
+      ],
+      "Na6": [
+        "inaccuracy",
+        80
+      ],
+      "Ng8": [
+        "mistake",
+        114
+      ],
+      "Nfd7": [
+        "mistake",
+        145
+      ],
+      "Nh5": [
+        "mistake",
+        110
+      ],
+      "Ng4": [
+        "mistake",
+        111
+      ],
+      "Ne4": [
+        "inaccuracy",
+        84
+      ],
+      "d4": [
+        "inaccuracy",
+        85
+      ],
+      "h5": [
+        "inaccuracy",
+        84
+      ],
+      "e5": [
+        "inaccuracy",
+        91
+      ],
+      "b5": [
+        "inaccuracy",
+        88
+      ],
+      "a5": [
+        "inaccuracy",
+        82
+      ]
+    }
+  },
+  "Nf3 d5 g3 Nf6 Bg2": {
+    "book": [
+      "e6"
+    ],
+    "bad": {
+      "Kd7": [
+        "mistake",
+        115
+      ],
+      "Bh3": [
+        "blunder",
+        501
+      ],
+      "d4": [
+        "inaccuracy",
+        90
+      ],
+      "g5": [
+        "mistake",
+        151
+      ],
+      "e5": [
+        "mistake",
+        104
+      ]
+    }
+  },
+  "Nf3 d5 g3 g6 Bg2": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "Kd7": [
+        "inaccuracy",
+        94
+      ],
+      "Bh3": [
+        "blunder",
+        515
+      ],
+      "f6": [
+        "inaccuracy",
+        95
+      ],
+      "g5": [
+        "mistake",
+        179
+      ],
+      "d4": [
+        "inaccuracy",
+        99
+      ],
+      "e5": [
+        "mistake",
+        129
+      ]
+    }
+  },
+  "b3 e5 Bb2 Nc6 e3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Bd6": [
+        "inaccuracy",
+        98
+      ],
+      "Bc5": [
+        "mistake",
+        109
+      ],
+      "Bb4": [
+        "mistake",
+        124
+      ],
+      "Ba3": [
+        "blunder",
+        529
+      ],
+      "Ke7": [
+        "mistake",
+        151
+      ],
+      "Qf6": [
+        "mistake",
+        104
+      ],
+      "Qg5": [
+        "mistake",
+        124
+      ],
+      "Qh4": [
+        "mistake",
+        124
+      ],
+      "Rb8": [
+        "inaccuracy",
+        87
+      ],
+      "Nb8": [
+        "mistake",
+        210
+      ],
+      "Nce7": [
+        "mistake",
+        215
+      ],
+      "Na5": [
+        "blunder",
+        227
+      ],
+      "Nd4": [
+        "blunder",
+        439
+      ],
+      "Nb4": [
+        "mistake",
+        218
+      ],
+      "b6": [
+        "inaccuracy",
+        73
+      ],
+      "e4": [
+        "inaccuracy",
+        91
+      ],
+      "g5": [
+        "mistake",
+        125
+      ],
+      "f5": [
+        "inaccuracy",
+        82
+      ],
+      "b5": [
+        "mistake",
+        208
+      ],
+      "a5": [
+        "inaccuracy",
+        85
+      ]
+    }
+  },
+  "c4 Nf6 Nc3 e5 Nf3": {
+    "book": [
+      "Nc6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        216
+      ],
+      "Be7": [
+        "mistake",
+        134
+      ],
+      "Bc5": [
+        "mistake",
+        138
+      ],
+      "Bb4": [
+        "mistake",
+        116
+      ],
+      "Ba3": [
+        "blunder",
+        427
+      ],
+      "Ke7": [
+        "mistake",
+        211
+      ],
+      "Na6": [
+        "mistake",
+        139
+      ],
+      "Ng8": [
+        "mistake",
+        185
+      ],
+      "Nh5": [
+        "mistake",
+        177
+      ],
+      "Nd5": [
+        "blunder",
+        504
+      ],
+      "Ng4": [
+        "mistake",
+        163
+      ],
+      "Ne4": [
+        "blunder",
+        399
+      ],
+      "h6": [
+        "mistake",
+        135
+      ],
+      "g6": [
+        "mistake",
+        121
+      ],
+      "c6": [
+        "mistake",
+        133
+      ],
+      "b6": [
+        "mistake",
+        134
+      ],
+      "a6": [
+        "mistake",
+        133
+      ],
+      "e4": [
+        "inaccuracy",
+        81
+      ],
+      "h5": [
+        "mistake",
+        164
+      ],
+      "g5": [
+        "mistake",
+        186
+      ],
+      "d5": [
+        "mistake",
+        124
+      ],
+      "c5": [
+        "mistake",
+        127
+      ],
+      "b5": [
+        "mistake",
+        102
+      ],
+      "a5": [
+        "mistake",
+        130
+      ]
+    }
+  },
+  "c4 e5 Nc3 Nf6 Nf3": {
+    "book": [
+      "Nc6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        219
+      ],
+      "Be7": [
+        "mistake",
+        128
+      ],
+      "Bc5": [
+        "mistake",
+        146
+      ],
+      "Bb4": [
+        "mistake",
+        110
+      ],
+      "Ba3": [
+        "blunder",
+        421
+      ],
+      "Ke7": [
+        "mistake",
+        213
+      ],
+      "Na6": [
+        "mistake",
+        156
+      ],
+      "Ng8": [
+        "mistake",
+        193
+      ],
+      "Nh5": [
+        "mistake",
+        195
+      ],
+      "Nd5": [
+        "blunder",
+        532
+      ],
+      "Ng4": [
+        "mistake",
+        169
+      ],
+      "Ne4": [
+        "blunder",
+        458
+      ],
+      "h6": [
+        "mistake",
+        144
+      ],
+      "g6": [
+        "mistake",
+        146
+      ],
+      "c6": [
+        "mistake",
+        138
+      ],
+      "b6": [
+        "mistake",
+        127
+      ],
+      "a6": [
+        "mistake",
+        147
+      ],
+      "e4": [
+        "inaccuracy",
+        83
+      ],
+      "h5": [
+        "mistake",
+        168
+      ],
+      "g5": [
+        "mistake",
+        182
+      ],
+      "d5": [
+        "mistake",
+        129
+      ],
+      "c5": [
+        "mistake",
+        126
+      ],
+      "b5": [
+        "inaccuracy",
+        89
+      ],
+      "a5": [
+        "mistake",
+        133
+      ]
+    }
+  },
+  "c4 e5 g3 Nf6 Bg2": {
+    "book": [
+      "c6",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        130
+      ],
+      "Ba3": [
+        "blunder",
+        450
+      ],
+      "Ke7": [
+        "mistake",
+        101
+      ],
+      "Ng8": [
+        "inaccuracy",
+        74
+      ],
+      "Nd5": [
+        "blunder",
+        475
+      ],
+      "Ng4": [
+        "inaccuracy",
+        71
+      ],
+      "Ne4": [
+        "blunder",
+        389
+      ],
+      "b6": [
+        "blunder",
+        347
+      ],
+      "e4": [
+        "mistake",
+        104
+      ],
+      "g5": [
+        "mistake",
+        165
+      ],
+      "b5": [
+        "blunder",
+        318
+      ]
+    }
+  },
+  "c4 e6 Nc3 d5 d4": {
+    "book": [
+      "Be7",
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        85
+      ],
+      "Bc5": [
+        "blunder",
+        323
+      ],
+      "Ba3": [
+        "blunder",
+        394
+      ],
+      "Ke7": [
+        "mistake",
+        107
+      ],
+      "Kd7": [
+        "mistake",
+        160
+      ],
+      "Qe7": [
+        "mistake",
+        146
+      ],
+      "Qf6": [
+        "mistake",
+        168
+      ],
+      "Qg5": [
+        "blunder",
+        647
+      ],
+      "Qh4": [
+        "mistake",
+        156
+      ],
+      "Bd7": [
+        "mistake",
+        123
+      ],
+      "Nd7": [
+        "inaccuracy",
+        75
+      ],
+      "f6": [
+        "mistake",
+        114
+      ],
+      "e5": [
+        "mistake",
+        137
+      ],
+      "g5": [
+        "inaccuracy",
+        99
+      ],
+      "b5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "d4 Nf6 Nf3 d5 c4": {
+    "book": [
+      "e6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        144
+      ],
+      "Kd7": [
+        "mistake",
+        140
+      ],
+      "Qd7": [
+        "mistake",
+        124
+      ],
+      "Qd6": [
+        "mistake",
+        117
+      ],
+      "Bd7": [
+        "inaccuracy",
+        98
+      ],
+      "Bh3": [
+        "blunder",
+        471
+      ],
+      "Nbd7": [
+        "inaccuracy",
+        89
+      ],
+      "Na6": [
+        "mistake",
+        112
+      ],
+      "Ng8": [
+        "mistake",
+        143
+      ],
+      "Nfd7": [
+        "mistake",
+        143
+      ],
+      "Nh5": [
+        "mistake",
+        151
+      ],
+      "Ng4": [
+        "mistake",
+        140
+      ],
+      "h6": [
+        "inaccuracy",
+        82
+      ],
+      "b6": [
+        "inaccuracy",
+        93
+      ],
+      "a6": [
+        "inaccuracy",
+        85
+      ],
+      "h5": [
+        "mistake",
+        108
+      ],
+      "g5": [
+        "mistake",
+        162
+      ],
+      "e5": [
+        "mistake",
+        170
+      ],
+      "b5": [
+        "inaccuracy",
+        97
+      ],
+      "a5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "d4 Nf6 Nf3 e6 c4": {
+    "book": [
+      "b6",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        80
+      ],
+      "Bc5": [
+        "blunder",
+        436
+      ],
+      "Ba3": [
+        "blunder",
+        513
+      ],
+      "Ke7": [
+        "inaccuracy",
+        91
+      ],
+      "Ng8": [
+        "mistake",
+        108
+      ],
+      "Nh5": [
+        "mistake",
+        113
+      ],
+      "Nd5": [
+        "blunder",
+        453
+      ],
+      "Ng4": [
+        "mistake",
+        106
+      ],
+      "e5": [
+        "mistake",
+        140
+      ],
+      "h5": [
+        "inaccuracy",
+        74
+      ],
+      "g5": [
+        "blunder",
+        238
+      ]
+    }
+  },
+  "d4 Nf6 c4 c5 d5": {
+    "book": [
+      "b5"
+    ],
+    "bad": {
+      "Nc6": [
+        "blunder",
+        316
+      ],
+      "Nh5": [
+        "inaccuracy",
+        90
+      ],
+      "Nxd5": [
+        "blunder",
+        323
+      ],
+      "Ng4": [
+        "inaccuracy",
+        84
+      ],
+      "g5": [
+        "inaccuracy",
+        85
+      ]
+    }
+  },
+  "d4 Nf6 c4 e6 Nc3": {
+    "book": [
+      "Bb4",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        122
+      ],
+      "Bd6": [
+        "mistake",
+        127
+      ],
+      "Bc5": [
+        "blunder",
+        426
+      ],
+      "Ba3": [
+        "blunder",
+        383
+      ],
+      "Ke7": [
+        "mistake",
+        143
+      ],
+      "Qe7": [
+        "mistake",
+        120
+      ],
+      "Na6": [
+        "inaccuracy",
+        88
+      ],
+      "Ng8": [
+        "mistake",
+        120
+      ],
+      "Nh5": [
+        "mistake",
+        171
+      ],
+      "Nd5": [
+        "blunder",
+        441
+      ],
+      "Ng4": [
+        "mistake",
+        158
+      ],
+      "Ne4": [
+        "blunder",
+        411
+      ],
+      "h6": [
+        "inaccuracy",
+        76
+      ],
+      "g6": [
+        "inaccuracy",
+        88
+      ],
+      "a6": [
+        "inaccuracy",
+        74
+      ],
+      "e5": [
+        "mistake",
+        173
+      ],
+      "h5": [
+        "mistake",
+        102
+      ],
+      "g5": [
+        "blunder",
+        228
+      ],
+      "b5": [
+        "inaccuracy",
+        84
+      ],
+      "a5": [
+        "inaccuracy",
+        80
+      ]
+    }
+  },
+  "d4 Nf6 c4 e6 Nf3": {
+    "book": [
+      "Bb4+",
+      "b6",
+      "c5",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        79
+      ],
+      "Bc5": [
+        "blunder",
+        448
+      ],
+      "Ba3": [
+        "blunder",
+        508
+      ],
+      "Ke7": [
+        "inaccuracy",
+        92
+      ],
+      "Qe7": [
+        "inaccuracy",
+        80
+      ],
+      "Ng8": [
+        "mistake",
+        101
+      ],
+      "Nh5": [
+        "mistake",
+        109
+      ],
+      "Nd5": [
+        "blunder",
+        419
+      ],
+      "Ng4": [
+        "mistake",
+        111
+      ],
+      "e5": [
+        "mistake",
+        131
+      ],
+      "h5": [
+        "inaccuracy",
+        82
+      ],
+      "g5": [
+        "blunder",
+        244
+      ]
+    }
+  },
+  "d4 Nf6 c4 e6 g3": {
+    "book": [
+      "Bb4+",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        78
+      ],
+      "Bc5": [
+        "blunder",
+        461
+      ],
+      "Ba3": [
+        "blunder",
+        515
+      ],
+      "Ke7": [
+        "inaccuracy",
+        81
+      ],
+      "Nh5": [
+        "mistake",
+        108
+      ],
+      "Nd5": [
+        "blunder",
+        434
+      ],
+      "Ng4": [
+        "inaccuracy",
+        98
+      ],
+      "e5": [
+        "inaccuracy",
+        73
+      ],
+      "g5": [
+        "blunder",
+        226
+      ]
+    }
+  },
+  "d4 Nf6 c4 g6 Nc3": {
+    "book": [
+      "Bg7",
+      "d5"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        88
+      ],
+      "Bh6": [
+        "blunder",
+        499
+      ],
+      "Ng8": [
+        "inaccuracy",
+        82
+      ],
+      "Nh5": [
+        "inaccuracy",
+        99
+      ],
+      "Nd5": [
+        "blunder",
+        465
+      ],
+      "Ng4": [
+        "inaccuracy",
+        83
+      ],
+      "Ne4": [
+        "blunder",
+        426
+      ],
+      "e6": [
+        "inaccuracy",
+        75
+      ],
+      "g5": [
+        "blunder",
+        229
+      ],
+      "e5": [
+        "mistake",
+        166
+      ],
+      "b5": [
+        "inaccuracy",
+        76
+      ]
+    }
+  },
+  "d4 Nf6 c4 g6 Nf3": {
+    "book": [
+      "Bg7"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        95
+      ],
+      "Bh6": [
+        "blunder",
+        513
+      ],
+      "Nd5": [
+        "blunder",
+        461
+      ],
+      "Ng4": [
+        "inaccuracy",
+        75
+      ],
+      "g5": [
+        "mistake",
+        201
+      ],
+      "h5": [
+        "inaccuracy",
+        71
+      ],
+      "e5": [
+        "inaccuracy",
+        96
+      ]
+    }
+  },
+  "d4 Nf6 c4 g6 g3": {
+    "book": [
+      "Bg7",
+      "c6"
+    ],
+    "bad": {
+      "Rg8": [
+        "inaccuracy",
+        90
+      ],
+      "Bh6": [
+        "blunder",
+        527
+      ],
+      "Ng8": [
+        "inaccuracy",
+        87
+      ],
+      "Nd5": [
+        "blunder",
+        461
+      ],
+      "Ng4": [
+        "inaccuracy",
+        71
+      ],
+      "Ne4": [
+        "inaccuracy",
+        73
+      ],
+      "b6": [
+        "inaccuracy",
+        73
+      ],
+      "g5": [
+        "blunder",
+        244
+      ],
+      "e5": [
+        "inaccuracy",
+        81
+      ],
+      "b5": [
+        "inaccuracy",
+        92
+      ]
+    }
+  },
+  "d4 d5 Nf3 Nf6 c4": {
+    "book": [
+      "c6",
+      "e6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        144
+      ],
+      "Kd7": [
+        "mistake",
+        140
+      ],
+      "Qd7": [
+        "mistake",
+        124
+      ],
+      "Qd6": [
+        "mistake",
+        117
+      ],
+      "Bd7": [
+        "inaccuracy",
+        98
+      ],
+      "Bh3": [
+        "blunder",
+        471
+      ],
+      "Nbd7": [
+        "inaccuracy",
+        89
+      ],
+      "Na6": [
+        "mistake",
+        112
+      ],
+      "Ng8": [
+        "mistake",
+        143
+      ],
+      "Nfd7": [
+        "mistake",
+        143
+      ],
+      "Nh5": [
+        "mistake",
+        151
+      ],
+      "Ng4": [
+        "mistake",
+        140
+      ],
+      "h6": [
+        "inaccuracy",
+        82
+      ],
+      "b6": [
+        "inaccuracy",
+        93
+      ],
+      "a6": [
+        "inaccuracy",
+        85
+      ],
+      "h5": [
+        "mistake",
+        108
+      ],
+      "g5": [
+        "mistake",
+        162
+      ],
+      "e5": [
+        "mistake",
+        170
+      ],
+      "b5": [
+        "inaccuracy",
+        97
+      ],
+      "a5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "d4 d5 c4 c6 Nc3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        89
+      ],
+      "Kd7": [
+        "mistake",
+        208
+      ],
+      "Qd7": [
+        "mistake",
+        132
+      ],
+      "Qc7": [
+        "mistake",
+        157
+      ],
+      "Qd6": [
+        "inaccuracy",
+        81
+      ],
+      "Qb6": [
+        "mistake",
+        135
+      ],
+      "Bd7": [
+        "mistake",
+        116
+      ],
+      "Bf5": [
+        "inaccuracy",
+        96
+      ],
+      "Bh3": [
+        "blunder",
+        481
+      ],
+      "Nd7": [
+        "mistake",
+        108
+      ],
+      "Na6": [
+        "inaccuracy",
+        72
+      ],
+      "f6": [
+        "mistake",
+        106
+      ],
+      "c5": [
+        "mistake",
+        180
+      ],
+      "g5": [
+        "mistake",
+        163
+      ],
+      "f5": [
+        "inaccuracy",
+        72
+      ],
+      "b5": [
+        "mistake",
+        118
+      ]
+    }
+  },
+  "d4 d5 c4 c6 Nf3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        82
+      ],
+      "Kd7": [
+        "mistake",
+        165
+      ],
+      "Qd7": [
+        "mistake",
+        134
+      ],
+      "Bh3": [
+        "blunder",
+        441
+      ],
+      "Na6": [
+        "inaccuracy",
+        76
+      ],
+      "f6": [
+        "mistake",
+        110
+      ],
+      "c5": [
+        "mistake",
+        135
+      ],
+      "g5": [
+        "mistake",
+        174
+      ],
+      "f5": [
+        "inaccuracy",
+        71
+      ],
+      "e5": [
+        "inaccuracy",
+        93
+      ]
+    }
+  },
+  "d4 d5 c4 dxc4 Nf3": {
+    "book": [
+      "Nf6",
+      "e6"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        112
+      ],
+      "Kd7": [
+        "mistake",
+        186
+      ],
+      "Qd7": [
+        "mistake",
+        134
+      ],
+      "Qd6": [
+        "mistake",
+        120
+      ],
+      "Qd5": [
+        "mistake",
+        132
+      ],
+      "Qxd4": [
+        "blunder",
+        490
+      ],
+      "Bd7": [
+        "inaccuracy",
+        81
+      ],
+      "Be6": [
+        "inaccuracy",
+        88
+      ],
+      "Bg4": [
+        "inaccuracy",
+        84
+      ],
+      "Bh3": [
+        "blunder",
+        441
+      ],
+      "Na6": [
+        "mistake",
+        124
+      ],
+      "h6": [
+        "inaccuracy",
+        80
+      ],
+      "g6": [
+        "inaccuracy",
+        73
+      ],
+      "f6": [
+        "mistake",
+        140
+      ],
+      "c3": [
+        "mistake",
+        108
+      ],
+      "h5": [
+        "mistake",
+        111
+      ],
+      "g5": [
+        "mistake",
+        137
+      ],
+      "f5": [
+        "inaccuracy",
+        91
+      ],
+      "e5": [
+        "inaccuracy",
+        99
+      ]
+    }
+  },
+  "d4 d5 c4 dxc4 e4": {
+    "book": [
+      "Nf6",
+      "e5"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        125
+      ],
+      "Kd7": [
+        "mistake",
+        178
+      ],
+      "Qd7": [
+        "mistake",
+        146
+      ],
+      "Qd6": [
+        "mistake",
+        116
+      ],
+      "Qd5": [
+        "blunder",
+        591
+      ],
+      "Qxd4": [
+        "blunder",
+        556
+      ],
+      "Bd7": [
+        "mistake",
+        116
+      ],
+      "Be6": [
+        "inaccuracy",
+        89
+      ],
+      "Bf5": [
+        "blunder",
+        491
+      ],
+      "Bg4": [
+        "blunder",
+        349
+      ],
+      "Bh3": [
+        "blunder",
+        493
+      ],
+      "Nd7": [
+        "mistake",
+        101
+      ],
+      "Nc6": [
+        "inaccuracy",
+        80
+      ],
+      "Na6": [
+        "mistake",
+        125
+      ],
+      "h6": [
+        "mistake",
+        104
+      ],
+      "g6": [
+        "mistake",
+        108
+      ],
+      "f6": [
+        "mistake",
+        184
+      ],
+      "c6": [
+        "inaccuracy",
+        90
+      ],
+      "b6": [
+        "inaccuracy",
+        91
+      ],
+      "c3": [
+        "mistake",
+        116
+      ],
+      "h5": [
+        "mistake",
+        144
+      ],
+      "g5": [
+        "mistake",
+        137
+      ],
+      "f5": [
+        "mistake",
+        122
+      ],
+      "a5": [
+        "mistake",
+        100
+      ]
+    }
+  },
+  "d4 d5 c4 e6 Nc3": {
+    "book": [
+      "Be7",
+      "Nf6",
+      "a6",
+      "c5",
+      "c6"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        136
+      ],
+      "Bd6": [
+        "mistake",
+        108
+      ],
+      "Bc5": [
+        "blunder",
+        407
+      ],
+      "Ba3": [
+        "blunder",
+        434
+      ],
+      "Ke7": [
+        "mistake",
+        134
+      ],
+      "Kd7": [
+        "mistake",
+        183
+      ],
+      "Qe7": [
+        "mistake",
+        170
+      ],
+      "Qd7": [
+        "inaccuracy",
+        73
+      ],
+      "Qf6": [
+        "mistake",
+        172
+      ],
+      "Qd6": [
+        "inaccuracy",
+        78
+      ],
+      "Qg5": [
+        "blunder",
+        601
+      ],
+      "Qh4": [
+        "mistake",
+        173
+      ],
+      "Bd7": [
+        "inaccuracy",
+        78
+      ],
+      "Nd7": [
+        "inaccuracy",
+        86
+      ],
+      "f6": [
+        "mistake",
+        101
+      ],
+      "e5": [
+        "mistake",
+        169
+      ],
+      "g5": [
+        "mistake",
+        127
+      ],
+      "b5": [
+        "mistake",
+        106
+      ]
+    }
+  },
+  "d4 d5 c4 e6 Nf3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        101
+      ],
+      "Bc5": [
+        "blunder",
+        459
+      ],
+      "Ba3": [
+        "blunder",
+        512
+      ],
+      "Ke7": [
+        "mistake",
+        115
+      ],
+      "Kd7": [
+        "mistake",
+        108
+      ],
+      "Qf6": [
+        "mistake",
+        123
+      ],
+      "Qg5": [
+        "blunder",
+        647
+      ],
+      "Qh4": [
+        "blunder",
+        566
+      ],
+      "f6": [
+        "inaccuracy",
+        74
+      ],
+      "e5": [
+        "mistake",
+        159
+      ],
+      "g5": [
+        "blunder",
+        227
+      ],
+      "b5": [
+        "inaccuracy",
+        92
+      ]
+    }
+  },
+  "e4 Nf6 e5 Nd5 d4": {
+    "book": [
+      "d6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        123
+      ],
+      "Nf6": [
+        "blunder",
+        385
+      ],
+      "Nf4": [
+        "blunder",
+        444
+      ],
+      "Ne3": [
+        "blunder",
+        471
+      ],
+      "Nc3": [
+        "blunder",
+        485
+      ],
+      "f6": [
+        "mistake",
+        112
+      ],
+      "b6": [
+        "mistake",
+        133
+      ],
+      "g5": [
+        "mistake",
+        118
+      ],
+      "f5": [
+        "mistake",
+        124
+      ],
+      "b5": [
+        "mistake",
+        109
+      ]
+    }
+  },
+  "e4 c5 Nf3 Nc6 Bb5": {
+    "book": [
+      "Nf6",
+      "d6",
+      "e5",
+      "e6",
+      "g6"
+    ],
+    "bad": {
+      "Ne5": [
+        "blunder",
+        428
+      ],
+      "c4": [
+        "mistake",
+        139
+      ],
+      "f5": [
+        "inaccuracy",
+        80
+      ]
+    }
+  },
+  "e4 c5 Nf3 Nc6 Nc3": {
+    "book": [
+      "Nf6",
+      "e5",
+      "g6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        80
+      ],
+      "Nb8": [
+        "inaccuracy",
+        79
+      ],
+      "Ne5": [
+        "blunder",
+        463
+      ],
+      "Nb4": [
+        "inaccuracy",
+        77
+      ],
+      "f6": [
+        "inaccuracy",
+        89
+      ],
+      "c4": [
+        "blunder",
+        222
+      ],
+      "g5": [
+        "inaccuracy",
+        77
+      ],
+      "d5": [
+        "inaccuracy",
+        72
+      ],
+      "b5": [
+        "mistake",
+        151
+      ],
+      "a5": [
+        "mistake",
+        145
+      ]
+    }
+  },
+  "e4 c5 Nf3 Nc6 d4": {
+    "book": [
+      "cxd4"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        165
+      ],
+      "Nf6": [
+        "mistake",
+        205
+      ],
+      "Qc7": [
+        "mistake",
+        124
+      ],
+      "Qb6": [
+        "mistake",
+        187
+      ],
+      "Qa5+": [
+        "mistake",
+        126
+      ],
+      "Rb8": [
+        "mistake",
+        165
+      ],
+      "Nb8": [
+        "mistake",
+        140
+      ],
+      "Ne5": [
+        "blunder",
+        553
+      ],
+      "Na5": [
+        "mistake",
+        183
+      ],
+      "Nb4": [
+        "mistake",
+        192
+      ],
+      "h6": [
+        "mistake",
+        172
+      ],
+      "g6": [
+        "mistake",
+        138
+      ],
+      "f6": [
+        "mistake",
+        180
+      ],
+      "e6": [
+        "mistake",
+        165
+      ],
+      "d6": [
+        "mistake",
+        100
+      ],
+      "b6": [
+        "mistake",
+        155
+      ],
+      "a6": [
+        "inaccuracy",
+        97
+      ],
+      "c4": [
+        "blunder",
+        260
+      ],
+      "h5": [
+        "mistake",
+        190
+      ],
+      "g5": [
+        "mistake",
+        139
+      ],
+      "f5": [
+        "mistake",
+        128
+      ],
+      "e5": [
+        "mistake",
+        210
+      ],
+      "d5": [
+        "mistake",
+        165
+      ],
+      "b5": [
+        "blunder",
+        226
+      ],
+      "a5": [
+        "mistake",
+        146
+      ]
+    }
+  },
+  "e4 c5 Nf3 d6 Bb5+": {
+    "book": [
+      "Bd7",
+      "Nd7"
+    ],
+    "bad": {
+      "Qd7": [
+        "blunder",
+        553
+      ]
+    }
+  },
+  "e4 c5 Nf3 d6 d4": {
+    "book": [
+      "Nf6",
+      "cxd4"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        148
+      ],
+      "Kd7": [
+        "blunder",
+        305
+      ],
+      "Qd7": [
+        "inaccuracy",
+        99
+      ],
+      "Qc7": [
+        "inaccuracy",
+        71
+      ],
+      "Qb6": [
+        "inaccuracy",
+        71
+      ],
+      "Qa5+": [
+        "inaccuracy",
+        70
+      ],
+      "Be6": [
+        "inaccuracy",
+        97
+      ],
+      "Bf5": [
+        "blunder",
+        520
+      ],
+      "Bg4": [
+        "mistake",
+        108
+      ],
+      "Bh3": [
+        "blunder",
+        425
+      ],
+      "Nc6": [
+        "inaccuracy",
+        90
+      ],
+      "Na6": [
+        "mistake",
+        105
+      ],
+      "h6": [
+        "mistake",
+        114
+      ],
+      "g6": [
+        "inaccuracy",
+        97
+      ],
+      "f6": [
+        "mistake",
+        134
+      ],
+      "b6": [
+        "mistake",
+        157
+      ],
+      "a6": [
+        "mistake",
+        105
+      ],
+      "d5": [
+        "mistake",
+        122
+      ],
+      "c4": [
+        "mistake",
+        201
+      ],
+      "h5": [
+        "mistake",
+        139
+      ],
+      "g5": [
+        "mistake",
+        186
+      ],
+      "f5": [
+        "mistake",
+        170
+      ],
+      "e5": [
+        "mistake",
+        193
+      ],
+      "b5": [
+        "mistake",
+        191
+      ],
+      "a5": [
+        "mistake",
+        190
+      ]
+    }
+  },
+  "e4 c5 Nf3 e6 c3": {
+    "book": [
+      "Nf6",
+      "d5"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        106
+      ],
+      "Ke7": [
+        "mistake",
+        118
+      ],
+      "Qe7": [
+        "inaccuracy",
+        70
+      ],
+      "Qf6": [
+        "mistake",
+        115
+      ],
+      "Qg5": [
+        "blunder",
+        651
+      ],
+      "Qh4": [
+        "blunder",
+        620
+      ],
+      "Na6": [
+        "inaccuracy",
+        86
+      ],
+      "f6": [
+        "inaccuracy",
+        83
+      ],
+      "e5": [
+        "mistake",
+        163
+      ],
+      "c4": [
+        "mistake",
+        147
+      ],
+      "g5": [
+        "inaccuracy",
+        94
+      ],
+      "f5": [
+        "inaccuracy",
+        79
+      ],
+      "b5": [
+        "mistake",
+        110
+      ]
+    }
+  },
+  "e4 c5 Nf3 e6 d4": {
+    "book": [
+      "cxd4"
+    ],
+    "bad": {
+      "Ne7": [
+        "mistake",
+        128
+      ],
+      "Nh6": [
+        "mistake",
+        101
+      ],
+      "Nf6": [
+        "inaccuracy",
+        74
+      ],
+      "Bd6": [
+        "mistake",
+        189
+      ],
+      "Ke7": [
+        "mistake",
+        145
+      ],
+      "Qe7": [
+        "mistake",
+        129
+      ],
+      "Qf6": [
+        "mistake",
+        154
+      ],
+      "Qb6": [
+        "inaccuracy",
+        97
+      ],
+      "Qg5": [
+        "blunder",
+        684
+      ],
+      "Qa5+": [
+        "inaccuracy",
+        78
+      ],
+      "Qh4": [
+        "blunder",
+        586
+      ],
+      "Nc6": [
+        "mistake",
+        156
+      ],
+      "Na6": [
+        "inaccuracy",
+        89
+      ],
+      "g6": [
+        "mistake",
+        101
+      ],
+      "f6": [
+        "mistake",
+        149
+      ],
+      "d6": [
+        "mistake",
+        112
+      ],
+      "b6": [
+        "mistake",
+        103
+      ],
+      "e5": [
+        "blunder",
+        240
+      ],
+      "c4": [
+        "mistake",
+        149
+      ],
+      "h5": [
+        "inaccuracy",
+        86
+      ],
+      "g5": [
+        "mistake",
+        185
+      ],
+      "f5": [
+        "mistake",
+        148
+      ],
+      "b5": [
+        "mistake",
+        115
+      ],
+      "a5": [
+        "mistake",
+        122
+      ]
+    }
+  },
+  "e4 c6 d4 d5 Nc3": {
+    "book": [
+      "dxe4"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        87
+      ],
+      "Kd7": [
+        "mistake",
+        189
+      ],
+      "Qd7": [
+        "inaccuracy",
+        81
+      ],
+      "Qc7": [
+        "mistake",
+        116
+      ],
+      "Qd6": [
+        "inaccuracy",
+        99
+      ],
+      "Qb6": [
+        "mistake",
+        143
+      ],
+      "Qa5": [
+        "inaccuracy",
+        82
+      ],
+      "Bd7": [
+        "mistake",
+        117
+      ],
+      "Bf5": [
+        "blunder",
+        521
+      ],
+      "Bg4": [
+        "blunder",
+        423
+      ],
+      "Bh3": [
+        "blunder",
+        555
+      ],
+      "Nd7": [
+        "mistake",
+        106
+      ],
+      "Na6": [
+        "mistake",
+        132
+      ],
+      "f6": [
+        "mistake",
+        215
+      ],
+      "b6": [
+        "inaccuracy",
+        87
+      ],
+      "c5": [
+        "mistake",
+        200
+      ],
+      "h5": [
+        "inaccuracy",
+        79
+      ],
+      "g5": [
+        "mistake",
+        182
+      ],
+      "f5": [
+        "mistake",
+        114
+      ],
+      "e5": [
+        "mistake",
+        132
+      ],
+      "b5": [
+        "inaccuracy",
+        70
+      ],
+      "a5": [
+        "inaccuracy",
+        81
+      ]
+    }
+  },
+  "e4 c6 d4 d5 Nd2": {
+    "book": [
+      "dxe4"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        79
+      ],
+      "Kd7": [
+        "inaccuracy",
+        95
+      ],
+      "Qd7": [
+        "inaccuracy",
+        78
+      ],
+      "Qd6": [
+        "inaccuracy",
+        85
+      ],
+      "Bf5": [
+        "blunder",
+        488
+      ],
+      "Bg4": [
+        "blunder",
+        459
+      ],
+      "Bh3": [
+        "blunder",
+        539
+      ],
+      "Na6": [
+        "inaccuracy",
+        84
+      ],
+      "f6": [
+        "mistake",
+        113
+      ],
+      "b6": [
+        "inaccuracy",
+        80
+      ],
+      "g5": [
+        "mistake",
+        112
+      ],
+      "f5": [
+        "mistake",
+        119
+      ],
+      "e5": [
+        "mistake",
+        103
+      ],
+      "b5": [
+        "mistake",
+        144
+      ]
+    }
+  },
+  "e4 c6 d4 d5 e5": {
+    "book": [
+      "Bf5"
+    ],
+    "bad": {
+      "Nf6": [
+        "blunder",
+        321
+      ],
+      "Kd7": [
+        "inaccuracy",
+        96
+      ],
+      "Qd7": [
+        "inaccuracy",
+        72
+      ],
+      "Qd6": [
+        "blunder",
+        630
+      ],
+      "Bg4": [
+        "blunder",
+        467
+      ],
+      "Bh3": [
+        "blunder",
+        480
+      ],
+      "Na6": [
+        "inaccuracy",
+        73
+      ],
+      "f6": [
+        "inaccuracy",
+        70
+      ],
+      "g5": [
+        "mistake",
+        151
+      ],
+      "f5": [
+        "mistake",
+        131
+      ],
+      "b5": [
+        "inaccuracy",
+        87
+      ]
+    }
+  },
+  "e4 c6 d4 d5 exd5": {
+    "book": [
+      "cxd5"
+    ],
+    "bad": {
+      "Nh6": [
+        "mistake",
+        168
+      ],
+      "Kd7": [
+        "blunder",
+        248
+      ],
+      "Qd7": [
+        "mistake",
+        183
+      ],
+      "Qc7": [
+        "mistake",
+        149
+      ],
+      "Qd6": [
+        "mistake",
+        139
+      ],
+      "Qb6": [
+        "mistake",
+        141
+      ],
+      "Bd7": [
+        "mistake",
+        144
+      ],
+      "Be6": [
+        "blunder",
+        596
+      ],
+      "Bf5": [
+        "inaccuracy",
+        90
+      ],
+      "Bg4": [
+        "blunder",
+        489
+      ],
+      "Bh3": [
+        "blunder",
+        546
+      ],
+      "Nd7": [
+        "mistake",
+        117
+      ],
+      "Na6": [
+        "mistake",
+        189
+      ],
+      "h6": [
+        "mistake",
+        149
+      ],
+      "g6": [
+        "mistake",
+        114
+      ],
+      "f6": [
+        "mistake",
+        184
+      ],
+      "e6": [
+        "mistake",
+        121
+      ],
+      "b6": [
+        "mistake",
+        163
+      ],
+      "a6": [
+        "mistake",
+        103
+      ],
+      "c5": [
+        "blunder",
+        227
+      ],
+      "h5": [
+        "mistake",
+        204
+      ],
+      "g5": [
+        "mistake",
+        191
+      ],
+      "f5": [
+        "mistake",
+        172
+      ],
+      "e5": [
+        "mistake",
+        158
+      ],
+      "b5": [
+        "blunder",
+        252
+      ],
+      "a5": [
+        "mistake",
+        159
+      ]
+    }
+  },
+  "e4 d5 exd5 Qxd5 Nc3": {
+    "book": [
+      "Qa5",
+      "Qd6",
+      "Qd8"
+    ],
+    "bad": {
+      "Nh6": [
+        "blunder",
+        585
+      ],
+      "Nf6": [
+        "blunder",
+        468
+      ],
+      "Kd8": [
+        "blunder",
+        565
+      ],
+      "Kd7": [
+        "blunder",
+        621
+      ],
+      "Bd7": [
+        "blunder",
+        628
+      ],
+      "Be6": [
+        "blunder",
+        470
+      ],
+      "Bf5": [
+        "blunder",
+        584
+      ],
+      "Bg4": [
+        "blunder",
+        502
+      ],
+      "Bh3": [
+        "blunder",
+        683
+      ],
+      "Nd7": [
+        "blunder",
+        665
+      ],
+      "Nc6": [
+        "blunder",
+        591
+      ],
+      "Na6": [
+        "blunder",
+        593
+      ],
+      "Qc6": [
+        "blunder",
+        437
+      ],
+      "Qh5": [
+        "blunder",
+        583
+      ],
+      "Qg5": [
+        "inaccuracy",
+        79
+      ],
+      "Qb5": [
+        "blunder",
+        659
+      ],
+      "Qe4+": [
+        "blunder",
+        593
+      ],
+      "Qc4": [
+        "blunder",
+        658
+      ],
+      "Qf3": [
+        "blunder",
+        634
+      ],
+      "Qd3": [
+        "blunder",
+        622
+      ],
+      "Qb3": [
+        "blunder",
+        587
+      ],
+      "Qxg2": [
+        "blunder",
+        633
+      ],
+      "Qxd2+": [
+        "blunder",
+        695
+      ],
+      "Qxa2": [
+        "blunder",
+        611
+      ],
+      "h6": [
+        "blunder",
+        661
+      ],
+      "g6": [
+        "blunder",
+        654
+      ],
+      "f6": [
+        "blunder",
+        652
+      ],
+      "e6": [
+        "blunder",
+        512
+      ],
+      "c6": [
+        "blunder",
+        547
+      ],
+      "b6": [
+        "blunder",
+        659
+      ],
+      "a6": [
+        "blunder",
+        668
+      ],
+      "h5": [
+        "blunder",
+        656
+      ],
+      "g5": [
+        "blunder",
+        658
+      ],
+      "f5": [
+        "blunder",
+        672
+      ],
+      "e5": [
+        "blunder",
+        619
+      ],
+      "c5": [
+        "blunder",
+        664
+      ],
+      "b5": [
+        "blunder",
+        665
+      ],
+      "a5": [
+        "blunder",
+        644
+      ]
+    }
+  },
+  "e4 d6 d4 Nf6 Nc3": {
+    "book": [
+      "e5",
+      "g6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        103
+      ],
+      "Kd7": [
+        "mistake",
+        158
+      ],
+      "Bd7": [
+        "inaccuracy",
+        71
+      ],
+      "Be6": [
+        "inaccuracy",
+        71
+      ],
+      "Bf5": [
+        "blunder",
+        471
+      ],
+      "Bh3": [
+        "blunder",
+        511
+      ],
+      "Ng8": [
+        "inaccuracy",
+        86
+      ],
+      "Nh5": [
+        "blunder",
+        453
+      ],
+      "Nd5": [
+        "blunder",
+        469
+      ],
+      "Ng4": [
+        "inaccuracy",
+        83
+      ],
+      "Nxe4": [
+        "blunder",
+        342
+      ],
+      "d5": [
+        "inaccuracy",
+        87
+      ],
+      "g5": [
+        "mistake",
+        187
+      ],
+      "c5": [
+        "inaccuracy",
+        88
+      ],
+      "b5": [
+        "mistake",
+        137
+      ]
+    }
+  },
+  "e4 e5 Bc4 Nf6 d3": {
+    "book": [
+      "Bc5",
+      "Nc6",
+      "c6"
+    ],
+    "bad": {
+      "Rg8": [
+        "mistake",
+        173
+      ],
+      "Ba3": [
+        "blunder",
+        514
+      ],
+      "Ke7": [
+        "mistake",
+        201
+      ],
+      "Na6": [
+        "inaccuracy",
+        94
+      ],
+      "Ng8": [
+        "mistake",
+        141
+      ],
+      "Nh5": [
+        "blunder",
+        498
+      ],
+      "Nd5": [
+        "blunder",
+        501
+      ],
+      "Ng4": [
+        "mistake",
+        160
+      ],
+      "Nxe4": [
+        "blunder",
+        417
+      ],
+      "g6": [
+        "mistake",
+        103
+      ],
+      "b6": [
+        "mistake",
+        103
+      ],
+      "h5": [
+        "mistake",
+        126
+      ],
+      "g5": [
+        "blunder",
+        256
+      ],
+      "c5": [
+        "mistake",
+        108
+      ],
+      "b5": [
+        "mistake",
+        150
+      ],
+      "a5": [
+        "mistake",
+        100
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nc6 Bb5": {
+    "book": [
+      "Nf6",
+      "Nge7",
+      "a6",
+      "f5",
+      "g6"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        77
+      ],
+      "Bb4": [
+        "inaccuracy",
+        70
+      ],
+      "Ba3": [
+        "blunder",
+        437
+      ],
+      "Ke7": [
+        "mistake",
+        136
+      ],
+      "Qe7": [
+        "inaccuracy",
+        91
+      ],
+      "Qg5": [
+        "blunder",
+        602
+      ],
+      "Qh4": [
+        "blunder",
+        617
+      ],
+      "Nb8": [
+        "inaccuracy",
+        92
+      ],
+      "Nce7": [
+        "mistake",
+        162
+      ],
+      "Na5": [
+        "inaccuracy",
+        93
+      ],
+      "Nb4": [
+        "mistake",
+        113
+      ],
+      "g5": [
+        "mistake",
+        152
+      ],
+      "d5": [
+        "mistake",
+        145
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nc6 Bc4": {
+    "book": [
+      "Bc5",
+      "Nf6"
+    ],
+    "bad": {
+      "Nge7": [
+        "inaccuracy",
+        94
+      ],
+      "Nh6": [
+        "mistake",
+        108
+      ],
+      "Bb4": [
+        "mistake",
+        116
+      ],
+      "Ba3": [
+        "blunder",
+        471
+      ],
+      "Ke7": [
+        "mistake",
+        189
+      ],
+      "Qe7": [
+        "mistake",
+        100
+      ],
+      "Qf6": [
+        "mistake",
+        105
+      ],
+      "Qg5": [
+        "blunder",
+        688
+      ],
+      "Qh4": [
+        "blunder",
+        631
+      ],
+      "Rb8": [
+        "inaccuracy",
+        87
+      ],
+      "Nb8": [
+        "blunder",
+        282
+      ],
+      "Nce7": [
+        "mistake",
+        216
+      ],
+      "Na5": [
+        "inaccuracy",
+        77
+      ],
+      "Nd4": [
+        "mistake",
+        146
+      ],
+      "Nb4": [
+        "mistake",
+        219
+      ],
+      "g6": [
+        "inaccuracy",
+        77
+      ],
+      "f6": [
+        "mistake",
+        142
+      ],
+      "b6": [
+        "inaccuracy",
+        91
+      ],
+      "h5": [
+        "inaccuracy",
+        81
+      ],
+      "g5": [
+        "mistake",
+        191
+      ],
+      "f5": [
+        "inaccuracy",
+        90
+      ],
+      "d5": [
+        "mistake",
+        120
+      ],
+      "b5": [
+        "mistake",
+        170
+      ],
+      "a5": [
+        "inaccuracy",
+        84
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nc6 Nc3": {
+    "book": [
+      "Nf6"
+    ],
+    "bad": {
+      "Nge7": [
+        "inaccuracy",
+        73
+      ],
+      "Nh6": [
+        "mistake",
+        136
+      ],
+      "Ba3": [
+        "blunder",
+        373
+      ],
+      "Ke7": [
+        "mistake",
+        159
+      ],
+      "Qe7": [
+        "mistake",
+        100
+      ],
+      "Qf6": [
+        "inaccuracy",
+        90
+      ],
+      "Qg5": [
+        "blunder",
+        613
+      ],
+      "Qh4": [
+        "blunder",
+        609
+      ],
+      "Nb8": [
+        "blunder",
+        220
+      ],
+      "Nce7": [
+        "mistake",
+        199
+      ],
+      "Na5": [
+        "mistake",
+        186
+      ],
+      "Nd4": [
+        "mistake",
+        118
+      ],
+      "Nb4": [
+        "mistake",
+        191
+      ],
+      "f6": [
+        "inaccuracy",
+        91
+      ],
+      "b6": [
+        "inaccuracy",
+        72
+      ],
+      "h5": [
+        "inaccuracy",
+        76
+      ],
+      "g5": [
+        "mistake",
+        202
+      ],
+      "f5": [
+        "mistake",
+        120
+      ],
+      "d5": [
+        "inaccuracy",
+        93
+      ],
+      "b5": [
+        "mistake",
+        208
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nc6 d4": {
+    "book": [
+      "exd4"
+    ],
+    "bad": {
+      "Nge7": [
+        "mistake",
+        170
+      ],
+      "Nh6": [
+        "mistake",
+        163
+      ],
+      "Nf6": [
+        "inaccuracy",
+        96
+      ],
+      "Be7": [
+        "mistake",
+        154
+      ],
+      "Bc5": [
+        "blunder",
+        450
+      ],
+      "Bb4+": [
+        "mistake",
+        117
+      ],
+      "Ba3": [
+        "blunder",
+        470
+      ],
+      "Ke7": [
+        "blunder",
+        260
+      ],
+      "Qe7": [
+        "inaccuracy",
+        93
+      ],
+      "Qf6": [
+        "mistake",
+        105
+      ],
+      "Qg5": [
+        "blunder",
+        661
+      ],
+      "Qh4": [
+        "blunder",
+        593
+      ],
+      "Rb8": [
+        "mistake",
+        167
+      ],
+      "Nb8": [
+        "blunder",
+        220
+      ],
+      "Nce7": [
+        "mistake",
+        196
+      ],
+      "Na5": [
+        "mistake",
+        210
+      ],
+      "Nb4": [
+        "mistake",
+        189
+      ],
+      "h6": [
+        "mistake",
+        159
+      ],
+      "g6": [
+        "mistake",
+        132
+      ],
+      "f6": [
+        "inaccuracy",
+        98
+      ],
+      "b6": [
+        "mistake",
+        164
+      ],
+      "a6": [
+        "mistake",
+        139
+      ],
+      "h5": [
+        "mistake",
+        153
+      ],
+      "g5": [
+        "blunder",
+        239
+      ],
+      "f5": [
+        "mistake",
+        101
+      ],
+      "b5": [
+        "mistake",
+        205
+      ],
+      "a5": [
+        "mistake",
+        139
+      ]
+    }
+  },
+  "e4 e5 Nf3 Nf6 Nxe5": {
+    "book": [
+      "d6"
+    ],
+    "bad": {
+      "Rg8": [
+        "blunder",
+        256
+      ],
+      "Be7": [
+        "mistake",
+        103
+      ],
+      "Bd6": [
+        "mistake",
+        112
+      ],
+      "Bc5": [
+        "mistake",
+        122
+      ],
+      "Bb4": [
+        "mistake",
+        123
+      ],
+      "Ba3": [
+        "blunder",
+        407
+      ],
+      "Ke7": [
+        "blunder",
+        295
+      ],
+      "Nc6": [
+        "inaccuracy",
+        85
+      ],
+      "Na6": [
+        "mistake",
+        171
+      ],
+      "Ng8": [
+        "blunder",
+        252
+      ],
+      "Nh5": [
+        "blunder",
+        408
+      ],
+      "Nd5": [
+        "blunder",
+        409
+      ],
+      "Ng4": [
+        "blunder",
+        422
+      ],
+      "h6": [
+        "mistake",
+        145
+      ],
+      "g6": [
+        "mistake",
+        136
+      ],
+      "b6": [
+        "mistake",
+        201
+      ],
+      "a6": [
+        "mistake",
+        121
+      ],
+      "h5": [
+        "mistake",
+        146
+      ],
+      "g5": [
+        "mistake",
+        219
+      ],
+      "c5": [
+        "mistake",
+        146
+      ],
+      "b5": [
+        "mistake",
+        193
+      ],
+      "a5": [
+        "mistake",
+        141
+      ]
+    }
+  },
+  "e4 e6 d4 d5 Nc3": {
+    "book": [
+      "Bb4",
+      "Nf6",
+      "dxe4"
+    ],
+    "bad": {
+      "Ne7": [
+        "inaccuracy",
+        83
+      ],
+      "Nh6": [
+        "inaccuracy",
+        98
+      ],
+      "Bd6": [
+        "inaccuracy",
+        88
+      ],
+      "Bc5": [
+        "blunder",
+        449
+      ],
+      "Ba3": [
+        "blunder",
+        446
+      ],
+      "Ke7": [
+        "mistake",
+        137
+      ],
+      "Kd7": [
+        "mistake",
+        212
+      ],
+      "Qe7": [
+        "mistake",
+        107
+      ],
+      "Qd7": [
+        "mistake",
+        102
+      ],
+      "Qf6": [
+        "mistake",
+        129
+      ],
+      "Qd6": [
+        "mistake",
+        115
+      ],
+      "Qg5": [
+        "blunder",
+        715
+      ],
+      "Qh4": [
+        "mistake",
+        179
+      ],
+      "Bd7": [
+        "mistake",
+        161
+      ],
+      "Nd7": [
+        "mistake",
+        158
+      ],
+      "Na6": [
+        "inaccuracy",
+        83
+      ],
+      "g6": [
+        "inaccuracy",
+        93
+      ],
+      "f6": [
+        "mistake",
+        168
+      ],
+      "b6": [
+        "inaccuracy",
+        71
+      ],
+      "e5": [
+        "mistake",
+        176
+      ],
+      "h5": [
+        "inaccuracy",
+        85
+      ],
+      "g5": [
+        "mistake",
+        136
+      ],
+      "f5": [
+        "inaccuracy",
+        96
+      ],
+      "b5": [
+        "mistake",
+        150
+      ]
+    }
+  },
+  "e4 e6 d4 d5 Nd2": {
+    "book": [
+      "Be7",
+      "c5"
+    ],
+    "bad": {
+      "Nh6": [
+        "inaccuracy",
+        74
+      ],
+      "Bc5": [
+        "blunder",
+        371
+      ],
+      "Ba3": [
+        "blunder",
+        424
+      ],
+      "Ke7": [
+        "mistake",
+        108
+      ],
+      "Kd7": [
+        "mistake",
+        112
+      ],
+      "Qe7": [
+        "inaccuracy",
+        77
+      ],
+      "Qd7": [
+        "inaccuracy",
+        90
+      ],
+      "Qf6": [
+        "mistake",
+        126
+      ],
+      "Qd6": [
+        "mistake",
+        111
+      ],
+      "Qg5": [
+        "inaccuracy",
+        96
+      ],
+      "Qh4": [
+        "inaccuracy",
+        97
+      ],
+      "Na6": [
+        "inaccuracy",
+        72
+      ],
+      "f6": [
+        "mistake",
+        101
+      ],
+      "e5": [
+        "inaccuracy",
+        70
+      ],
+      "g5": [
+        "mistake",
+        111
+      ],
+      "f5": [
+        "inaccuracy",
+        81
+      ],
+      "b5": [
+        "mistake",
+        186
+      ]
+    }
+  },
+  "e4 g6 d4 Bg7 Nc3": {
+    "book": [
+      "a6",
+      "c6",
+      "d6"
+    ],
+    "bad": {
+      "Nf6": [
+        "inaccuracy",
+        74
+      ],
+      "Kf8": [
+        "inaccuracy",
+        84
+      ],
+      "Bf8": [
+        "inaccuracy",
+        76
+      ],
+      "Bh6": [
+        "mistake",
+        105
+      ],
+      "Bf6": [
+        "inaccuracy",
+        70
+      ],
+      "Be5": [
+        "blunder",
+        506
+      ],
+      "Bxd4": [
+        "blunder",
+        421
+      ],
+      "f6": [
+        "inaccuracy",
+        94
+      ],
+      "g5": [
+        "mistake",
+        209
+      ],
+      "f5": [
+        "mistake",
+        161
+      ],
+      "b5": [
+        "mistake",
+        127
+      ]
+    }
+  }
+}
