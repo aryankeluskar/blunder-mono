@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet" />
 <style>
   @font-face {
     font-family: 'Blunder Mono';
@@ -12,9 +12,9 @@
     font-weight: 400;
     font-style: normal;
   }
-  @font-palette-values --blunder-dark {
+  @font-palette-values --blunder-light {
     font-family: 'Blunder Mono';
-    base-palette: 1;
+    base-palette: 0;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -22,18 +22,16 @@
     width: 1600px;
     height: 900px;
     overflow: hidden;
-    background: #0a0a0a;
-    color: #ededed;
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
-    font-optical-sizing: auto;
+    background: #f5f2eb;
+    color: #141413;
+    font-family: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
-  /* Pure flat #0a0a0a stage — no soft gradients filling empty space (Rule 6.2) */
   .stage {
     position: relative;
     width: 1600px;
     height: 900px;
-    background: #0a0a0a;
+    background: #f5f2eb;
   }
 
   .scene {
@@ -46,171 +44,148 @@
     opacity: 0;
     pointer-events: none;
   }
-  .scene.active {
-    opacity: 1;
-  }
+  .scene.active { opacity: 1; }
 
-  /* Scene 1: Hero (no all-caps eyebrow, no decorative mono) */
-  .hero-row {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-    margin-bottom: 18px;
-  }
-  .hero-mark {
-    width: 68px;
-    height: 68px;
-    border-radius: 18px;
-    background: #dc2626;
-    color: #ffffff;
+  /* Scene 1: Editorial Poster Hero */
+  .hero-grid {
+    width: 1360px;
     display: grid;
-    place-items: center;
-    font-size: 32px;
-    font-weight: 700;
-    letter-spacing: -0.05em;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 64px;
+    align-items: center;
   }
   .hero-title {
-    font-size: 80px;
-    font-weight: 650;
-    letter-spacing: -0.04em;
-    color: #ededed;
+    font-size: 92px;
+    font-weight: 700;
+    line-height: 0.94;
+    letter-spacing: -0.048em;
+    color: #141413;
+    margin-bottom: 24px;
   }
   .hero-sub {
-    font-size: 30px;
-    font-weight: 450;
-    color: #a1a1a1;
-    margin-bottom: 30px;
-    letter-spacing: -0.015em;
+    font-size: 26px;
+    line-height: 1.4;
+    color: #52504b;
   }
-  .hero-facts {
+  .hero-sub strong { color: #141413; font-weight: 600; }
+
+  .felt-card {
+    background: #1d4f34;
+    border-radius: 28px;
+    overflow: hidden;
+    color: #f5f2eb;
+    box-shadow: 0 28px 64px -20px oklch(0 0 0 / 0.32);
+  }
+  .chess-edge {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    height: 26px;
+  }
+  .chess-edge span:nth-child(odd) { background: #111110; }
+  .chess-edge.bottom span:nth-child(odd) { background: transparent; }
+  .chess-edge.bottom span:nth-child(even) { background: #111110; }
+  .felt-inner {
+    padding: 36px 36px 40px;
     display: flex;
-    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
   }
-  .hero-facts span {
-    font-size: 18px;
-    font-weight: 500;
-    color: #a1a1a1;
-    padding: 8px 16px;
-    border-radius: 9px;
-    background: #141414;
-    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.08);
-  }
-
-  /* Editor window scenes */
-  .caption-top {
-    font-size: 24px;
-    font-weight: 500;
-    color: #a1a1a1;
-    margin-bottom: 20px;
-    letter-spacing: -0.015em;
-    height: 34px;
-  }
-  .caption-top strong {
-    color: #ededed;
-    font-weight: 600;
-  }
-
-  .win {
-    width: 1320px;
-    background: #141414;
+  .felt-step { font-size: 20px; font-weight: 500; color: rgb(245 242 235 / 0.85); }
+  .felt-sample-box {
+    width: 100%;
+    background: #f8f6f0;
+    color: #141413;
     border-radius: 16px;
-    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.09), 0 24px 72px rgba(0, 0, 0, 0.55);
+    padding: 24px 20px;
+    text-align: center;
+    font-family: 'Blunder Mono', monospace;
+    font-palette: --blunder-light;
+    font-feature-settings: "calt" 1;
+    font-variant-ligatures: contextual;
+    font-size: 27px;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+  .felt-note { font-size: 18px; color: #b7f0cb; font-weight: 500; }
+
+  /* Editor specimen scenes */
+  .caption-top {
+    font-size: 28px;
+    font-weight: 500;
+    color: #52504b;
+    margin-bottom: 22px;
+    letter-spacing: -0.02em;
+    height: 38px;
+  }
+  .caption-top strong { color: #141413; font-weight: 700; }
+
+  .sheet {
+    width: 1360px;
+    background: #ffffff;
+    border-radius: 26px;
+    box-shadow: 0 0 0 1px oklch(0 0 0 / 0.06), 0 24px 64px -20px oklch(0 0 0 / 0.12);
     overflow: hidden;
   }
-  .win-bar {
+  .sheet-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 14px 20px 14px 24px;
-    border-bottom: 1px solid oklch(1 0 0 / 0.08);
+    padding: 20px 28px;
+    border-bottom: 1px solid oklch(0 0 0 / 0.08);
   }
-  .win-left {
+  .sheet-brand {
     display: flex;
     align-items: center;
     gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
   }
-  .mini-mark {
-    width: 24px;
-    height: 24px;
-    border-radius: 6px;
-    background: #dc2626;
-    color: #ffffff;
+  .mini-knight {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #1d4f34;
+    color: #f5f2eb;
     display: grid;
     place-items: center;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: -0.05em;
+    font-size: 18px;
   }
-  .win-title {
-    font-size: 16px;
-    font-weight: 500;
-    color: #a1a1a1;
-  }
-
-  /* Concentric segmented control: outer 10px = 7px + 3px */
   .seg {
     display: inline-flex;
-    padding: 3px;
-    border-radius: 10px;
-    background: #1c1c1c;
+    padding: 4px;
+    border-radius: 999px;
+    background: #edeae1;
     gap: 2px;
   }
   .mpill {
-    font-size: 15px;
-    font-weight: 500;
-    padding: 6px 14px;
-    border-radius: 7px;
-    color: #6e6e6e;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 999px;
+    color: #52504b;
   }
   .mpill.active {
-    background: #2a2a2a;
-    color: #ededed;
-    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.08);
-  }
-
-  .tel-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 12px 24px;
-    border-bottom: 1px solid oklch(1 0 0 / 0.08);
-    font-size: 16px;
-    color: #a1a1a1;
-  }
-  .tel-items {
-    display: flex;
-    gap: 24px;
-  }
-  .tel-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-variant-numeric: tabular-nums;
-  }
-  .tel-item b {
-    color: #ededed;
-    font-weight: 600;
-  }
-  .tdot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-  .tel-src {
-    font-size: 14px;
-    color: #6e6e6e;
+    background: #141413;
+    color: #f5f2eb;
   }
 
   .code-body {
-    padding: 30px 32px;
+    padding: 36px 38px;
     font-family: 'Blunder Mono', monospace;
-    font-palette: --blunder-dark;
-    font-size: 26px;
-    line-height: 1.75;
-    color: #ededed;
+    font-palette: --blunder-light;
+    font-size: 30px;
+    line-height: 1.9;
+    color: #141413;
     white-space: pre-wrap;
     min-height: 410px;
   }
   .code-body.mode-raw {
     font-feature-settings: "calt" 0, "ss01" 0;
     font-variant-ligatures: none;
-    color: #d4d4d4;
+    color: #3f3d39;
+    font-size: 30px;
   }
   .code-body.mode-review {
     font-feature-settings: "calt" 1, "ss01" 0;
@@ -221,234 +196,235 @@
     font-variant-ligatures: contextual;
   }
 
+  .sheet-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 28px;
+    background: #edeae1;
+    border-top: 1px solid oklch(0 0 0 / 0.07);
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .tel-items { display: flex; gap: 14px; }
+  .chip {
+    background: #ffffff;
+    padding: 6px 14px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #52504b;
+  }
+  .chip b { color: #141413; }
+  .dot { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+  .tel-src { font-size: 16px; font-weight: 500; color: #7d7970; }
+
   .caret {
     display: inline-block;
-    width: 2.5px;
-    height: 28px;
-    background: #ededed;
-    vertical-align: -5px;
+    width: 3px;
+    height: 36px;
+    background: #141413;
+    vertical-align: -6px;
     margin-left: 2px;
   }
 
-  /* Scene 4: Benchmark card (flat neutral, zero all-caps eyebrow, zero decorative mono) */
-  .bench-card {
-    width: 1120px;
-    background: #141414;
-    border-radius: 18px;
-    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.09), 0 24px 72px rgba(0, 0, 0, 0.5);
-    padding: 40px 44px;
+  /* Scene 4: Editorial Benchmark */
+  .bench-wrap {
+    width: 1240px;
   }
   .bench-head {
-    font-size: 36px;
-    font-weight: 650;
-    letter-spacing: -0.03em;
-    color: #ededed;
-    margin-bottom: 6px;
+    font-size: 62px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin-bottom: 12px;
   }
   .bench-sub {
-    font-size: 18px;
-    color: #a1a1a1;
-    margin-bottom: 30px;
+    font-size: 22px;
+    color: #52504b;
+    margin-bottom: 42px;
   }
-  .bench-grid {
+  .bench-row {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-    margin-bottom: 26px;
-  }
-  .bstat {
-    background: #1c1c1c;
-    border-radius: 12px;
-    padding: 24px 24px;
+    gap: 40px;
+    padding: 40px 0;
+    border-top: 1px solid oklch(0 0 0 / 0.12);
+    border-bottom: 1px solid oklch(0 0 0 / 0.12);
+    margin-bottom: 28px;
   }
   .bnum {
-    font-size: 52px;
-    font-weight: 650;
-    letter-spacing: -0.035em;
+    font-size: 74px;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 1;
     font-variant-numeric: tabular-nums;
-    margin-bottom: 6px;
+    margin-bottom: 12px;
   }
-  .blabel {
-    font-size: 18px;
-    font-weight: 600;
-    color: #ededed;
-    margin-bottom: 3px;
-  }
-  .bsub {
-    font-size: 15px;
-    color: #a1a1a1;
-    font-variant-numeric: tabular-nums;
-  }
-  .bench-foot {
-    font-size: 17px;
-    color: #a1a1a1;
-    line-height: 1.5;
-  }
+  .blabel { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  .bsub { font-size: 18px; color: #52504b; }
+  .bench-foot { font-size: 20px; color: #52504b; }
 
-  /* Scene 5: Copy-paste proof */
-  .split {
-    width: 1320px;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+  /* Scene 5: Copy-Paste Proof */
+  .split { width: 1320px; display: flex; flex-direction: column; gap: 20px; }
+  .proof-box {
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 0 0 1px oklch(0 0 0 / 0.06), 0 12px 36px -14px oklch(0 0 0 / 0.08);
+    padding: 28px 34px;
   }
-  .box-panel {
-    background: #141414;
-    border-radius: 16px;
-    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.09);
-    padding: 24px 28px;
-  }
-  .box-tag {
+  .proof-tag {
     display: flex;
     justify-content: space-between;
-    font-size: 15px;
-    font-weight: 500;
-    color: #6e6e6e;
+    font-size: 16px;
+    font-weight: 600;
+    color: #7d7970;
     margin-bottom: 14px;
   }
   .font-sample {
     font-family: 'Blunder Mono', monospace;
-    font-palette: --blunder-dark;
+    font-palette: --blunder-light;
     font-feature-settings: "calt" 1;
     font-variant-ligatures: contextual;
-    font-size: 27px;
-    line-height: 1.65;
+    font-size: 32px;
+    line-height: 1.6;
   }
   .plain-sample {
     font-family: ui-monospace, Menlo, monospace;
-    font-size: 25px;
-    line-height: 1.65;
-    color: #d4d4d4;
+    font-size: 28px;
+    line-height: 1.6;
+    color: #141413;
   }
   .selected-hl {
-    background: rgba(96, 165, 250, 0.22);
-    border-radius: 5px;
-    padding: 2px 4px;
+    background: rgba(37, 99, 235, 0.15);
+    border-radius: 6px;
+    padding: 2px 6px;
   }
   .shortcut-row {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 14px;
-    font-size: 19px;
-    font-weight: 500;
-    color: #a1a1a1;
+    font-size: 21px;
+    font-weight: 600;
+    color: #52504b;
   }
   .kbd {
-    font-size: 17px;
-    font-weight: 600;
-    background: #1c1c1c;
-    box-shadow: 0 0 0 1px oklch(1 0 0 / 0.12);
-    color: #ededed;
-    padding: 5px 12px;
-    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 0 0 1px oklch(0 0 0 / 0.1), 0 2px 4px oklch(0 0 0 / 0.06);
+    color: #141413;
+    padding: 6px 14px;
+    border-radius: 10px;
+    font-size: 19px;
   }
 
   /* Scene 6: Outro */
+  .outro-title {
+    font-size: 86px;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    margin-bottom: 16px;
+  }
+  .outro-blunder {
+    text-decoration: underline wavy #dc2626;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 5px;
+  }
   .outro-url {
-    font-size: 40px;
-    font-weight: 600;
-    letter-spacing: -0.025em;
-    color: #ededed;
-    margin-top: 22px;
+    font-size: 38px;
+    font-weight: 700;
+    color: #1d4f34;
+    margin-top: 12px;
   }
   .outro-gh {
-    font-size: 22px;
-    color: #a1a1a1;
-    margin-top: 8px;
+    font-size: 23px;
+    color: #52504b;
+    margin-top: 10px;
   }
 </style>
 </head>
 <body>
 <div class="stage">
-  <!-- SCENE 1: HERO (0.0 - 2.8s) -->
+  <!-- SCENE 1: HERO (0.0 - 3.0s) -->
   <div class="scene" id="s1">
-    <div class="hero-row">
-      <div class="hero-mark">??</div>
-      <div class="hero-title">Blunder Mono</div>
-    </div>
-    <div class="hero-sub">Chess game review compiled into a 62.7 KB font.</div>
-    <div class="hero-facts">
-      <span>Zero JavaScript</span>
-      <span>Zero Stockfish at runtime</span>
-      <span>Works in any textarea</span>
+    <div class="hero-grid">
+      <div>
+        <div class="hero-title">We put chess game review in a 64 KB font.</div>
+        <div class="hero-sub"><strong>Zero JavaScript. Zero Stockfish at runtime.</strong> Figurines, blunders, and brilliant sacrifices inside pure OpenType.</div>
+      </div>
+      <div class="felt-card">
+        <div class="chess-edge"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="felt-inner">
+          <div class="felt-step">Live in a plain textarea</div>
+          <div class="felt-sample-box">4. Bd3 dxe4 5. Bxe4 Nxe4</div>
+          <div class="felt-note">64.4 KB WOFF2, pure OpenType</div>
+        </div>
+        <div class="chess-edge bottom"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
     </div>
   </div>
 
-  <!-- SCENE 2: FONT SWITCH + BLUNDERS FOCUS (2.8 - 10.0s) -->
+  <!-- SCENE 2: FONT SWITCH + BLUNDERS FOCUS (3.0 - 10.2s) -->
   <div class="scene" id="s2">
-    <div class="caption-top" id="s2-cap">Paste a raw Chess.com PGN into a plain <strong>textarea</strong></div>
-    <div class="win">
-      <div class="win-bar">
-        <div class="win-left">
-          <div class="mini-mark">??</div>
-          <div class="win-title">Blunder Mono</div>
-        </div>
+    <div class="caption-top" id="s2-cap">Paste a Chess.com PGN into a plain <strong>textarea</strong></div>
+    <div class="sheet">
+      <div class="sheet-head">
+        <div class="sheet-brand"><span class="mini-knight">♞</span> Blunder Mono</div>
         <div class="seg">
           <div class="mpill active" id="p-raw">Raw</div>
           <div class="mpill" id="p-review">Review</div>
           <div class="mpill" id="p-focus">Focus</div>
         </div>
       </div>
-      <div class="tel-bar" id="s2-tel" style="opacity:0;">
+      <div class="code-body mode-raw" id="s2-code">1. e4 e5 2. Bc4 Nf6 3. Nh3 d5 4. Bd3 dxe4 5. Bxe4 Nxe4 6. Ng1 Bc5 7. f3 Nd6 8. Ne2 Qh4+ 9. Ng3 Qf4 10. Rf1 Ne4 11. d3 Nxg3 12. hxg3 Qxg3+ 13. Rf2 Qxf2# 0-1</div>
+      <div class="sheet-foot" id="s2-foot" style="opacity:0;">
         <div class="tel-items">
-          <span class="tel-item"><span class="tdot" style="background:#ff6b6b"></span><b>2</b> Blunders</span>
-          <span class="tel-item"><span class="tdot" style="background:#ffa94d"></span><b>1</b> Mistake</span>
-          <span class="tel-item"><span class="tdot" style="background:#60a5fa"></span><b>3</b> Great / Mate</span>
-          <span class="tel-item"><span class="tdot" style="background:#d5a47d"></span><b>4</b> Book</span>
+          <span class="chip"><span class="dot" style="background:#dc2626"></span><b>2</b> Blunders</span>
+          <span class="chip"><span class="dot" style="background:#d97706"></span><b>1</b> Mistake</span>
+          <span class="chip"><span class="dot" style="background:#2563eb"></span><b>3</b> Great / Mate</span>
+          <span class="chip"><span class="dot" style="background:#9a6539"></span><b>4</b> Book</span>
         </div>
-        <div class="tel-src">Decoded from GPOS advance width</div>
+        <span class="tel-src">Decoded from GPOS advance width</span>
       </div>
-      <div class="code-body mode-raw" id="s2-code">[White "IntrepidOffer (526)"]
-[Black "aryankeluskar (485)"]
-[ECO "C24"]  [Result "0-1"]
-
-1. e4 e5 2. Bc4 Nf6 3. Nh3 d5 4. Bd3 dxe4 5. Bxe4 Nxe4 6. Ng1 Bc5 7. f3 Nd6 8. Ne2 Qh4+ 9. Ng3 Qf4 10. Rf1 Ne4 11. d3 Nxg3 12. hxg3 Qxg3+ 13. Rf2 Qxf2# 0-1</div>
     </div>
   </div>
 
-  <!-- SCENE 3: LIVE TYPING MORPHY OPERA SACRIFICE (10.0 - 14.5s) -->
+  <!-- SCENE 3: LIVE TYPING MORPHY OPERA SACRIFICE (10.2 - 14.8s) -->
   <div class="scene" id="s3">
     <div class="caption-top" id="s3-cap">Live OpenType lookahead on <strong>Morphy's Opera Game (1858)</strong></div>
-    <div class="win">
-      <div class="win-bar">
-        <div class="win-left">
-          <div class="mini-mark">??</div>
-          <div class="win-title">Morphy 1858</div>
-        </div>
-        <div class="seg">
-          <div class="mpill active">Review</div>
-        </div>
+    <div class="sheet">
+      <div class="sheet-head">
+        <div class="sheet-brand"><span class="mini-knight">♞</span> Morphy 1858</div>
+        <div class="seg"><div class="mpill active">Review</div></div>
       </div>
       <div class="code-body mode-review" id="s3-code"></div>
     </div>
   </div>
 
-  <!-- SCENE 4: BENCHMARK CARD (14.5 - 18.0s) -->
+  <!-- SCENE 4: BENCHMARK (14.8 - 18.0s) -->
   <div class="scene" id="s4">
-    <div class="bench-card">
-      <div class="bench-head">Tested against Stockfish 18</div>
-      <div class="bench-sub">76 real games (4,729 plies) shaped directly through BlunderMono.ttf via HarfBuzz</div>
-      <div class="bench-grid">
-        <div class="bstat">
-          <div class="bnum" style="color:#ff6b6b">92.0%</div>
+    <div class="bench-wrap">
+      <div class="bench-head">Tested against Stockfish 18.</div>
+      <div class="bench-sub">76 real games (4,729 plies) shaped directly through BlunderMono.ttf via HarfBuzz.</div>
+      <div class="bench-row">
+        <div>
+          <div class="bnum" style="color:#dc2626">92.0%</div>
           <div class="blabel">Blunder (??) precision</div>
           <div class="bsub">Chess.com games (23 / 25)</div>
         </div>
-        <div class="bstat">
-          <div class="bnum" style="color:#60a5fa">94.1%</div>
-          <div class="blabel">Any-error precision</div>
-          <div class="bsub">All error classes (32 / 34)</div>
-        </div>
-        <div class="bstat">
-          <div class="bnum" style="color:#d5a47d">98.7%</div>
+        <div>
+          <div class="bnum" style="color:#9a6539">98.7%</div>
           <div class="blabel">GM opening book</div>
           <div class="bsub">38,285 GM games (303 / 307)</div>
         </div>
+        <div>
+          <div class="bnum" style="color:#1d4f34">64.4 KB</div>
+          <div class="blabel">Compressed WOFF2</div>
+          <div class="bsub">203 Stockfish openings + GSUB tactics</div>
+        </div>
       </div>
-      <div class="bench-foot">
-        203 Stockfish-18 opening positions and universal GSUB tactical lookahead compiled into 62.7 KB WOFF2.
-      </div>
+      <div class="bench-foot">Zero JavaScript. Zero engine at runtime. Runs anywhere OpenType works.</div>
     </div>
   </div>
 
@@ -456,8 +432,8 @@
   <div class="scene" id="s5">
     <div class="caption-top">Copy from the editor. <strong>It was plain text the whole time.</strong></div>
     <div class="split">
-      <div class="box-panel">
-        <div class="box-tag"><span>Blunder Mono</span><span>62.7 KB WOFF2</span></div>
+      <div class="proof-box">
+        <div class="proof-tag"><span>Blunder Mono</span><span>64.4 KB WOFF2</span></div>
         <div class="font-sample"><span id="s5-sel">4. Bd3 dxe4 5. Bxe4 Nxe4 12. hxg3 Qxg3+ 13. Rf2 Qxf2# 0-1</span></div>
       </div>
       <div class="shortcut-row">
@@ -466,8 +442,8 @@
         <span class="kbd">⌘V</span>
         <span>into plain text</span>
       </div>
-      <div class="box-panel">
-        <div class="box-tag"><span>Plain-text clipboard</span><span>Unmodified PGN</span></div>
+      <div class="proof-box">
+        <div class="proof-tag"><span>Plain-text clipboard</span><span>No figurines, no badges</span></div>
         <div class="plain-sample" id="s5-plain">&nbsp;</div>
       </div>
     </div>
@@ -475,25 +451,14 @@
 
   <!-- SCENE 6: OUTRO (20.4 - 22.0s) -->
   <div class="scene" id="s6">
-    <div class="hero-row">
-      <div class="hero-mark">??</div>
-      <div class="hero-title">Blunder Mono</div>
-    </div>
-    <div class="hero-facts">
-      <span>62.7 KB WOFF2</span>
-      <span>Pure OpenType</span>
-      <span>Open Source</span>
-    </div>
+    <div class="outro-title"><span class="outro-blunder">Blunder</span> Mono</div>
     <div class="outro-url">blunder-mono.vercel.app</div>
     <div class="outro-gh">github.com/aryankeluskar/blunder-mono</div>
   </div>
 </div>
 
 <script>
-  const OPERA_BASE = `[Event "Paris Opera House (1858)"]
-[White "Paul Morphy"]  [Black "Duke Karl & Count Isouard"]
-
-1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 `;
+  const OPERA_BASE = `1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 `;
   const OPERA_TAIL = `16. Qb8+ Nxb8 17. Rd8# 1-0`;
 
   const scenes = ['s1', 's2', 's3', 's4', 's5', 's6'].map((id) => document.getElementById(id));
@@ -502,36 +467,36 @@
   }
 
   window.renderFrame = function(t) {
-    if (t < 2.8) {
+    if (t < 3.0) {
       showOnly(0);
-    } else if (t < 10.0) {
+    } else if (t < 10.2) {
       showOnly(1);
       const code = document.getElementById('s2-code');
-      const tel = document.getElementById('s2-tel');
+      const foot = document.getElementById('s2-foot');
       const cap = document.getElementById('s2-cap');
       const pRaw = document.getElementById('p-raw');
       const pRev = document.getElementById('p-review');
       const pFoc = document.getElementById('p-focus');
 
-      if (t < 4.3) {
+      if (t < 4.5) {
         code.className = 'code-body mode-raw';
-        tel.style.opacity = '0';
-        cap.innerHTML = 'Paste a raw Chess.com PGN into a plain <strong>textarea</strong>';
+        foot.style.opacity = '0';
+        cap.innerHTML = 'Paste a Chess.com PGN into a plain <strong>textarea</strong>';
         pRaw.className = 'mpill active'; pRev.className = 'mpill'; pFoc.className = 'mpill';
-      } else if (t < 7.3) {
+      } else if (t < 7.4) {
         code.className = 'code-body mode-review';
-        tel.style.opacity = '1';
-        cap.innerHTML = 'Switch font to <strong>Blunder Mono</strong> — instant review, zero JavaScript';
+        foot.style.opacity = '1';
+        cap.innerHTML = 'Switch font to <strong>Blunder Mono</strong> — figurines, blunders, zero JS';
         pRaw.className = 'mpill'; pRev.className = 'mpill active'; pFoc.className = 'mpill';
       } else {
         code.className = 'code-body mode-focus';
-        tel.style.opacity = '1';
-        cap.innerHTML = 'Switch to <strong>Focus (ss01)</strong> — blunders and tactics stand out';
+        foot.style.opacity = '1';
+        cap.innerHTML = 'Switch to <strong>Focus (ss01)</strong> — errors and tactics stand out';
         pRaw.className = 'mpill'; pRev.className = 'mpill'; pFoc.className = 'mpill active';
       }
-    } else if (t < 14.5) {
+    } else if (t < 14.8) {
       showOnly(2);
-      const dt = t - 10.0;
+      const dt = t - 10.2;
       const chars = Math.min(OPERA_TAIL.length, Math.max(0, Math.floor((dt - 0.35) * 9.5)));
       const typed = OPERA_TAIL.slice(0, chars);
       const el = document.getElementById('s3-code');
@@ -543,7 +508,7 @@
       }
       const cap = document.getElementById('s3-cap');
       if (typed.includes('Rd8#')) {
-        cap.innerHTML = 'Watch <strong>16. Qb8+</strong> turn <strong>!! Brilliant</strong> the instant <strong>17. Rd8#</strong> is typed';
+        cap.innerHTML = 'Watch <strong>♛b8+</strong> flip to <strong>!! Brilliant</strong> the instant <strong>♜d8#</strong> is typed';
       } else {
         cap.innerHTML = 'Live OpenType lookahead on <strong>Morphy\'s Opera Game (1858)</strong>';
       }
