@@ -51,7 +51,7 @@ def main():
         exe = str(cands[0]) if cands else "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
         print(f"Using Chromium binary: {exe}")
         browser = p.chromium.launch(headless=True, executable_path=exe)
-        page = browser.new_page(viewport={"width": 1600, "height": 1000}, device_scale_factor=1)
+        page = browser.new_page(viewport={"width": 1600, "height": 900}, device_scale_factor=1)
         page.goto(url, wait_until="networkidle")
         page.evaluate("() => document.fonts.ready")
 

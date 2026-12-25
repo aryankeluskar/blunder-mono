@@ -316,19 +316,19 @@ def build_font() -> Tuple[Path, Path]:
         rgba("#1d4ed8"), rgba("#3b82f6"),                   # 10,11 great
         rgba("#0f766e"), rgba("#14b8a6"),                   # 12,13 brilliant
         rgba("#047857"), rgba("#10b981"),                   # 14,15 mate
-        rgba("#94a3b8"),                                    # 16 dim
-        rgba("#cbd5e1"),                                    # 17 dim2 (ss01 muted)
+        rgba("#8a8a8a"),                                    # 16 dim (untinted neutral)
+        rgba("#c4c4c4"),                                    # 17 dim2 (ss01 muted, untinted neutral)
     ]
     pal_dark = [
         rgba("#ff6b6b"), rgba("#e03131"), rgba("#ffffff"),  # 0,1,2 blunder
-        rgba("#ffa94d"), rgba("#e8590c"), rgba("#111827"),  # 3,4,5 mistake + dark pill ink
+        rgba("#ffa94d"), rgba("#e8590c"), rgba("#111111"),  # 3,4,5 mistake + dark pill ink
         rgba("#ffd43b"), rgba("#f0b429"),                   # 6,7 inacc
         rgba("#d5a47d"), rgba("#8c5a32"),                   # 8,9 book
         rgba("#60a5fa"), rgba("#2563eb"),                   # 10,11 great
         rgba("#2dd4bf"), rgba("#0d9488"),                   # 12,13 brilliant
         rgba("#34d399"), rgba("#059669"),                   # 14,15 mate
-        rgba("#64748b"),                                    # 16 dim
-        rgba("#475569"),                                    # 17 dim2 (ss01 muted)
+        rgba("#6e6e6e"),                                    # 16 dim (untinted neutral)
+        rgba("#4a4a4a"),                                    # 17 dim2 (ss01 muted, untinted neutral)
     ]
     palettes = [pal_light, pal_dark]
 
