@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Blunder Mono — Chess Game Review in a 64 KB Font</title>
-<meta name="description" content="We put chess game review in a 64.4 KB OpenType font. Pieces turn into Staunton figurines, blunders light up red, and sacrifices flash brilliant with zero JavaScript." />
+<meta name="description" content="Chess game review in a 64.4 KB OpenType font. Paste a Chess.com or Lichess PGN for figurines, blunders, sacrifices and book moves with zero JavaScript." />
 <meta property="og:title" content="Blunder Mono — Chess Game Review in a 64 KB Font" />
-<meta property="og:description" content="Paste any Chess.com or Lichess PGN. Figurines, blunders, sacrifices, and GM book moves render live inside a 64.4 KB font. Zero JS." />
+<meta property="og:description" content="Chess game review in a 64.4 KB OpenType font. Paste a Chess.com or Lichess PGN for figurines, blunders, sacrifices and book moves with zero JavaScript." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Blunder Mono — Chess Game Review in a 64 KB Font" />
-<meta name="twitter:description" content="Paste any Chess.com or Lichess PGN. Figurines, blunders, sacrifices, and GM book moves render live inside a 64.4 KB font." />
+<meta name="twitter:description" content="Chess game review in a 64.4 KB OpenType font. Paste a Chess.com or Lichess PGN for figurines, blunders, sacrifices and book moves with zero JavaScript." />
 <meta name="twitter:image" content="/og.png" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4f34'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='38' fill='%23f5f2eb'%3E%E2%99%9E%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -901,7 +901,7 @@
         <div id="dl-menu" class="popover" role="menu" data-open="false" inert>
           <a class="menu-item" role="menuitem" href="./fonts/BlunderMono.ttf" download>
             <span>Desktop font (.ttf)</span>
-            <span>281 KB</span>
+            <span>281.8 KB</span>
           </a>
           <a class="menu-item" role="menuitem" href="./fonts/BlunderMono.woff2" download>
             <span>Web font (.woff2)</span>
@@ -914,9 +914,9 @@
 
   <section class="hero">
     <div>
-      <h1 class="hero-title">We put chess game review in a 64 KB font.</h1>
+      <h1 class="hero-title">I put chess game review in a 64 KB font.</h1>
       <p class="hero-lead">
-        <strong>Zero JavaScript, zero Stockfish at runtime.</strong> Paste any Chess.com or Lichess PGN—pieces turn into figurines, blunders light up red, and sacrifices flash brilliant inside pure OpenType.
+        <strong>Zero JavaScript, no Stockfish at runtime.</strong> Paste any Chess.com or Lichess PGN and Blunder Mono turns piece letters into chess figurines, colors blunders red, and marks brilliant sacrifices in pure OpenType.
       </p>
       <div class="hero-ctas">
         <a class="pill-cta" href="#playground">Try it live ↓</a>
@@ -999,7 +999,7 @@
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4m0-4h.01"/></svg>
             </button>
             <div class="tip-bubble" role="tooltip">
-              Counts are decoded purely from the font's GPOS advance-width delta (ss03 on vs off), with zero JavaScript chess parsing.
+              Counted directly from the font's GPOS text width with ss03 on vs off, without any JavaScript PGN parser.
             </div>
           </div>
 
@@ -1041,11 +1041,11 @@
       <div>
         <div class="b-num">64.4 KB</div>
         <div class="b-label">Compressed WOFF2</div>
-        <div class="b-sub">Sub-millisecond HarfBuzz shaping, zero JS</div>
+        <div class="b-sub">Under 1 ms in HarfBuzz, zero JS</div>
       </div>
     </div>
     <p class="scope-note">
-      Evaluated by shaping 76 real games (4,729 plies: 36 Chess.com games plus 40 Carlsen and Nakamura games) directly through <code>BlunderMono.ttf</code> against Stockfish 18. Pure OpenType has no 64-square board memory, so the font catches hanging pieces, bad pawn trades, mate-in-1 blunders, tactical sacrifices into checkmate, and 203 Stockfish-18 opening positions—leaving quiet positional mistakes to a real engine.
+      I tested <code>BlunderMono.ttf</code> directly with HarfBuzz against Stockfish 18 on 76 real games (4,729 plies: 36 games from Chess.com and 40 from Carlsen and Nakamura). Pure OpenType has no 64-square board memory. It catches hanging pieces, bad pawn trades, mate-in-1 blunders, sacrifices into checkmate, and 203 opening positions graded by Stockfish 18, leaving quiet positional mistakes to a real engine.
     </p>
   </section>
 </div>
@@ -1090,7 +1090,7 @@
   });
   heroPaste.addEventListener('input', () => {
     if (heroPaste.value.includes('Bxe4') || heroPaste.value.includes('Nxe4')) {
-      heroReveal.textContent = 'No figurines. No badges. Pure ASCII text.';
+      heroReveal.textContent = 'No figurines. No badges. Just plain ASCII text.';
     } else if (!heroPaste.value.trim()) {
       heroReveal.textContent = '';
     }

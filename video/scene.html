@@ -350,8 +350,8 @@
   <div class="scene" id="s1">
     <div class="hero-grid">
       <div>
-        <div class="hero-title">We put chess game review in a 64 KB font.</div>
-        <div class="hero-sub"><strong>Zero JavaScript. Zero Stockfish at runtime.</strong> Figurines, blunders, and brilliant sacrifices inside pure OpenType.</div>
+        <div class="hero-title">I put chess game review in a 64 KB font.</div>
+        <div class="hero-sub"><strong>Zero JavaScript, no Stockfish at runtime.</strong> Piece letters become figurines, blunders turn red, and sacrifices flash brilliant in pure OpenType.</div>
       </div>
       <div class="felt-card">
         <div class="chess-edge"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
@@ -385,14 +385,14 @@
           <span class="chip"><span class="dot" style="background:#2563eb"></span><b>3</b> Great / Mate</span>
           <span class="chip"><span class="dot" style="background:#9a6539"></span><b>4</b> Book</span>
         </div>
-        <span class="tel-src">Decoded from GPOS advance width</span>
+        <span class="tel-src">Counted from GPOS text width</span>
       </div>
     </div>
   </div>
 
   <!-- SCENE 3: LIVE TYPING MORPHY OPERA SACRIFICE (10.2 - 14.8s) -->
   <div class="scene" id="s3">
-    <div class="caption-top" id="s3-cap">Live OpenType lookahead on <strong>Morphy's Opera Game (1858)</strong></div>
+    <div class="caption-top" id="s3-cap">Live lookahead on <strong>Morphy's Opera Game (1858)</strong></div>
     <div class="sheet">
       <div class="sheet-head">
         <div class="sheet-brand"><span class="mini-knight">♞</span> Morphy 1858</div>
@@ -406,25 +406,25 @@
   <div class="scene" id="s4">
     <div class="bench-wrap">
       <div class="bench-head">Tested against Stockfish 18.</div>
-      <div class="bench-sub">76 real games (4,729 plies) shaped directly through BlunderMono.ttf via HarfBuzz.</div>
+      <div class="bench-sub">76 real games (4,729 plies) shaped through BlunderMono.ttf with HarfBuzz.</div>
       <div class="bench-row">
         <div>
           <div class="bnum" style="color:#dc2626">92.0%</div>
           <div class="blabel">Blunder (??) precision</div>
-          <div class="bsub">Chess.com games (23 / 25)</div>
+          <div class="bsub">Chess.com games (23 of 25)</div>
         </div>
         <div>
           <div class="bnum" style="color:#9a6539">98.7%</div>
           <div class="blabel">GM opening book</div>
-          <div class="bsub">38,285 GM games (303 / 307)</div>
+          <div class="bsub">38,285 GM games (303 of 307)</div>
         </div>
         <div>
           <div class="bnum" style="color:#1d4f34">64.4 KB</div>
           <div class="blabel">Compressed WOFF2</div>
-          <div class="bsub">203 Stockfish openings + GSUB tactics</div>
+          <div class="bsub">203 graded openings + GSUB tactics</div>
         </div>
       </div>
-      <div class="bench-foot">Zero JavaScript. Zero engine at runtime. Runs anywhere OpenType works.</div>
+      <div class="bench-foot">Zero JavaScript. No engine at runtime. Runs anywhere OpenType works.</div>
     </div>
   </div>
 
@@ -443,7 +443,7 @@
         <span>into plain text</span>
       </div>
       <div class="proof-box">
-        <div class="proof-tag"><span>Plain-text clipboard</span><span>No figurines, no badges</span></div>
+        <div class="proof-tag"><span>Plain-text clipboard</span><span>Just ASCII text</span></div>
         <div class="plain-sample" id="s5-plain">&nbsp;</div>
       </div>
     </div>
@@ -486,7 +486,7 @@
       } else if (t < 7.4) {
         code.className = 'code-body mode-review';
         foot.style.opacity = '1';
-        cap.innerHTML = 'Switch font to <strong>Blunder Mono</strong> — figurines, blunders, zero JS';
+        cap.innerHTML = 'Switch to <strong>Blunder Mono</strong> — figurines, blunders, zero JS';
         pRaw.className = 'mpill'; pRev.className = 'mpill active'; pFoc.className = 'mpill';
       } else {
         code.className = 'code-body mode-focus';
@@ -508,9 +508,9 @@
       }
       const cap = document.getElementById('s3-cap');
       if (typed.includes('Rd8#')) {
-        cap.innerHTML = 'Watch <strong>♛b8+</strong> flip to <strong>!! Brilliant</strong> the instant <strong>♜d8#</strong> is typed';
+        cap.innerHTML = '<strong>♛b8+</strong> flips to <strong>!! Brilliant</strong> the instant <strong>♜d8#</strong> is typed';
       } else {
-        cap.innerHTML = 'Live OpenType lookahead on <strong>Morphy\'s Opera Game (1858)</strong>';
+        cap.innerHTML = 'Live lookahead on <strong>Morphy\'s Opera Game (1858)</strong>';
       }
     } else if (t < 18.0) {
       showOnly(3);
