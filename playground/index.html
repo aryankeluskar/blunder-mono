@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Blunder Mono — Chess Game Review in a 62 KB Font</title>
-<meta name="description" content="Paste any Chess.com or Lichess PGN into a plain text box. Blunders, opening mistakes, sacrifices, and GM book moves highlight live inside a 62.5 KB OpenType font." />
+<meta name="description" content="Paste any Chess.com or Lichess PGN into a plain text box. Blunders, opening mistakes, sacrifices, and GM book moves highlight live inside a 62.7 KB OpenType font." />
 <meta property="og:title" content="Blunder Mono — Chess Game Review in a 62 KB Font" />
 <meta property="og:description" content="Paste any Chess.com or Lichess PGN. Blunders, sacrifices, and book moves highlight live inside a pure OpenType font. Zero JS." />
 <meta property="og:type" content="website" />
@@ -47,6 +47,7 @@
     --fg-muted: #525252;
     --fg-faint: #737373;
     --focus-ring: #171717;
+    --meter-empty: oklch(0 0 0 / 0.07);
 
     --shadow-card:
       0 0 0 1px oklch(0 0 0 / 0.06),
@@ -59,11 +60,8 @@
 
     --c-blunder: #dc2626;
     --c-mistake: #d97706;
-    --c-inacc: #b45309;
-    --c-book: #8c5a32;
-    --c-great: #1d4ed8;
-    --c-brilliant: #0f766e;
-    --c-mate: #047857;
+    --c-book: #9a6539;
+    --c-great: #2563eb;
 
     --font-ui: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono-plain: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
@@ -80,22 +78,19 @@
     --fg-muted: #a1a1a1;
     --fg-faint: #6e6e6e;
     --focus-ring: #ededed;
+    --meter-empty: oklch(1 0 0 / 0.08);
 
     --shadow-card: 0 0 0 1px oklch(1 0 0 / 0.08);
     --shadow-popover:
       0 0 0 1px oklch(1 0 0 / 0.10),
       0 12px 32px -4px oklch(0 0 0 / 0.65);
 
-    --c-blunder: #ff6b6b;
-    --c-mistake: #ffa94d;
-    --c-inacc: #ffd43b;
-    --c-book: #d5a47d;
-    --c-great: #60a5fa;
-    --c-brilliant: #2dd4bf;
-    --c-mate: #34d399;
+    --c-blunder: #ef4444;
+    --c-mistake: #f59e0b;
+    --c-book: #c5956c;
+    --c-great: #3b82f6;
   }
 
-  /* Instant, synchronized theme switch — no uneven cross-fades */
   html.theme-switching,
   html.theme-switching *,
   html.theme-switching *::before,
@@ -132,16 +127,16 @@
   .page {
     max-width: 1040px;
     margin: 0 auto;
-    padding: 28px 28px 64px;
+    padding: 26px 28px 60px;
   }
 
-  /* ---- Top bar: compact, understated, human ---- */
+  /* ---- Top bar ---- */
   .topbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    margin-bottom: 28px;
+    margin-bottom: 24px;
   }
 
   .brand {
@@ -170,7 +165,6 @@
     font-size: 15px;
     font-weight: 600;
     letter-spacing: -0.015em;
-    color: var(--fg);
   }
 
   .brand-size {
@@ -186,7 +180,6 @@
     flex-shrink: 0;
   }
 
-  /* Quiet borderless ghost controls */
   .ghost-btn {
     height: 32px;
     padding: 0 10px;
@@ -215,9 +208,7 @@
       color: var(--fg);
     }
   }
-  .ghost-btn:active {
-    background: var(--surface-active);
-  }
+  .ghost-btn:active { background: var(--surface-active); }
 
   /* Portfolio keycap split CTA (product-design-rules 7.5) */
   .split-wrap {
@@ -234,7 +225,6 @@
     overflow: hidden;
     transition: box-shadow 150ms ease-out, transform 100ms ease-out;
   }
-
   [data-theme="dark"] .keycap-split {
     background:
       linear-gradient(#ffffff, #f0f0ee) padding-box,
@@ -256,8 +246,7 @@
       0 2px 6px -2px rgb(0 0 0 / 0.18);
   }
 
-  .keycap-main,
-  .keycap-more {
+  .keycap-main, .keycap-more {
     border: 0;
     background: none;
     color: inherit;
@@ -266,18 +255,13 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
     text-decoration: none;
     cursor: pointer;
     transition: background-color 140ms ease-out;
   }
-  .keycap-main {
-    padding: 0 11px;
-  }
-  .keycap-more {
-    width: 28px;
-    padding: 0;
-  }
+  .keycap-main { padding: 0 11px; }
+  .keycap-more { width: 28px; padding: 0; }
+
   [data-theme="light"] .keycap-more {
     border-left: 1px solid #1a1a19;
     box-shadow: inset 1px 0 0 rgb(255 255 255 / 0.06);
@@ -301,12 +285,8 @@
       color: #0a0a0a;
     }
   }
-  .keycap-main:active,
-  .keycap-more:active {
-    background: rgb(0 0 0 / 0.12);
-  }
+  .keycap-main:active, .keycap-more:active { background: rgb(0 0 0 / 0.12); }
 
-  /* Download menu anchored to trigger top-right (make-interfaces-feel-better animations) */
   .popover {
     position: absolute;
     top: calc(100% + 6px);
@@ -342,7 +322,7 @@
     justify-content: space-between;
     gap: 12px;
     padding: 7px 10px;
-    border-radius: 6px; /* concentric: 10px - 4px = 6px */
+    border-radius: 6px;
     text-decoration: none;
     font-size: 13px;
     color: var(--fg);
@@ -354,17 +334,15 @@
     font-variant-numeric: tabular-nums;
   }
   @media (hover: hover) and (pointer: fine) {
-    .menu-item:hover {
-      background: var(--surface-subtle);
-    }
+    .menu-item:hover { background: var(--surface-subtle); }
   }
 
-  /* ---- Intro heading (tight, zero slop) ---- */
+  /* ---- Intro ---- */
   .intro {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
   }
   .intro h1 {
-    margin: 0 0 6px;
+    margin: 0 0 5px;
     font-size: 24px;
     font-weight: 600;
     letter-spacing: -0.025em;
@@ -374,11 +352,11 @@
     margin: 0;
     font-size: 14px;
     color: var(--fg-muted);
-    max-width: 600px;
+    max-width: 580px;
     text-wrap: pretty;
   }
 
-  /* ---- Toolbar row: mode segmented control + game tabs ---- */
+  /* ---- Toolbar ---- */
   .toolbar {
     display: flex;
     align-items: center;
@@ -388,7 +366,6 @@
     margin-bottom: 12px;
   }
 
-  /* Concentric segmented control: outer 10px = inner 7px + padding 3px */
   .seg {
     position: relative;
     display: inline-flex;
@@ -397,7 +374,6 @@
     border-radius: 10px;
     background: var(--surface-subtle);
   }
-
   .seg-indicator {
     position: absolute;
     top: 3px;
@@ -414,7 +390,6 @@
       transition: transform 200ms cubic-bezier(0.2, 0, 0, 1), width 200ms cubic-bezier(0.2, 0, 0, 1);
     }
   }
-
   .seg button {
     position: relative;
     z-index: 1;
@@ -430,16 +405,11 @@
     user-select: none;
     transition: color 140ms ease-out;
   }
-  .seg button[aria-selected="true"] {
-    color: var(--fg);
-  }
+  .seg button[aria-selected="true"] { color: var(--fg); }
   @media (hover: hover) and (pointer: fine) {
-    .seg button:hover {
-      color: var(--fg);
-    }
+    .seg button:hover { color: var(--fg); }
   }
 
-  /* Borderless preset tabs */
   .presets {
     display: flex;
     align-items: center;
@@ -470,7 +440,7 @@
     color: var(--fg);
   }
 
-  /* ---- Core workspace surface (single unified surface, zero double dividers) ---- */
+  /* ---- Core workspace (single clean surface + Bencho ContextMeter header) ---- */
   .workspace {
     background: var(--surface);
     border-radius: 14px;
@@ -479,47 +449,124 @@
   }
 
   .ws-header {
+    padding: 14px 16px 14px 18px;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ws-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
+    gap: 14px;
     flex-wrap: wrap;
-    padding: 10px 14px 10px 18px;
-    border-bottom: 1px solid var(--hairline);
   }
 
-  /* Fixed-slot telemetry counts so digits NEVER shift neighboring items */
-  .counts {
+  /* Bencho-inspired interactive chips + spring odometer counts */
+  .meter-chips {
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 6px;
     flex-wrap: wrap;
   }
-  .stat {
+
+  .mchip {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    font-size: 13px;
+    gap: 7px;
+    height: 28px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--surface-subtle);
     color: var(--fg-muted);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: default;
+    user-select: none;
+    transition: background-color 150ms ease-out, color 150ms ease-out, scale 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
   }
-  .stat-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
-  .stat-num {
-    display: inline-grid;
-    font-variant-numeric: tabular-nums;
-    font-weight: 600;
+  .mchip[data-on="true"] {
+    background: var(--surface-hover);
     color: var(--fg);
   }
-  .stat-num > span {
-    grid-area: 1 / 1;
-    justify-self: end;
+  @media (prefers-reduced-motion: no-preference) {
+    .mchip[data-on="true"] { scale: 0.975; }
   }
-  .stat-num > .num-reserve {
-    visibility: hidden;
+  .mchip-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  /* Odometer rolling digit window (adapted from Bencho rolling-counter) */
+  .odo {
+    display: inline-flex;
+    height: 18px;
+    line-height: 18px;
+    font-weight: 600;
+    color: var(--fg);
+    font-variant-numeric: tabular-nums;
+    overflow: hidden;
+    mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+    -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+  }
+  .odo-col {
+    width: 0;
+    opacity: 0;
+    overflow: hidden;
+    height: 18px;
+    transition: width 260ms cubic-bezier(0.3, 1.2, 0.4, 1), opacity 180ms ease;
+  }
+  .odo-col[data-on="true"] {
+    width: 0.62em;
+    opacity: 1;
+  }
+  .odo-strip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .odo-strip > span {
+    height: 18px;
+    line-height: 18px;
+  }
+
+  /* Bencho ContextMeter stacked proportion bar (OUTER 6px, INNER 2px, flex-grow transition) */
+  .meter-bar {
+    display: flex;
+    gap: 3px;
+    height: 8px;
+    width: 100%;
+  }
+  .meter-seg {
+    display: block;
+    flex-basis: 0;
+    border-radius: 2px;
+    transition: flex-grow 620ms cubic-bezier(0.65, 0, 0.2, 1), opacity 180ms ease;
+  }
+  .meter-seg:first-child {
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+  }
+  .meter-seg:last-child {
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+  }
+  .meter-seg[data-zero="true"] {
+    display: none;
+  }
+  .meter-seg[data-dim="true"] {
+    opacity: 0.22;
+  }
+  .meter-seg.seg-empty {
+    background: var(--meter-empty);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .meter-seg { transition-duration: 1ms; }
   }
 
   .ws-actions {
@@ -528,15 +575,12 @@
     gap: 4px;
   }
 
-  /* Tooltip trigger for progressive disclosure (Rule 2.1) */
-  .tip-wrap {
-    position: relative;
-  }
+  .tip-wrap { position: relative; }
   .tip-bubble {
     position: absolute;
     bottom: calc(100% + 8px);
     right: 0;
-    width: 240px;
+    width: 248px;
     padding: 8px 10px;
     border-radius: 8px;
     background: var(--fg);
@@ -549,21 +593,17 @@
     z-index: 20;
   }
   .tip-wrap:hover .tip-bubble,
-  .tip-wrap:focus-within .tip-bubble {
-    opacity: 1;
-  }
+  .tip-wrap:focus-within .tip-bubble { opacity: 1; }
   @media (prefers-reduced-motion: no-preference) {
     .tip-bubble {
       scale: 0.96;
       transition: opacity 150ms ease-out, scale 150ms ease-out;
     }
     .tip-wrap:hover .tip-bubble,
-    .tip-wrap:focus-within .tip-bubble {
-      scale: 1;
-    }
+    .tip-wrap:focus-within .tip-bubble { scale: 1; }
   }
 
-  /* Copy button: stacked grid labels + contextual icon swap (make-interfaces-feel-better) */
+  /* Copy button: fixed width, contextual Copy->Check swap */
   .copy-btn {
     height: 30px;
     padding: 0 10px;
@@ -581,17 +621,11 @@
     transition: background-color 140ms ease-out, scale 150ms ease-out;
   }
   @media (hover: hover) and (pointer: fine) {
-    .copy-btn:hover {
-      background: var(--surface-hover);
-    }
+    .copy-btn:hover { background: var(--surface-hover); }
   }
-  .copy-btn:active {
-    background: var(--surface-active);
-  }
+  .copy-btn:active { background: var(--surface-active); }
   @media (prefers-reduced-motion: no-preference) {
-    .copy-btn:active {
-      scale: 0.96;
-    }
+    .copy-btn:active { scale: 0.96; }
   }
 
   .swap-slot {
@@ -600,38 +634,27 @@
     width: 15px;
     height: 15px;
   }
-  .swap-slot > svg {
-    grid-area: 1 / 1;
-  }
-  .swap-slot > [data-current="false"] {
-    opacity: 0;
-  }
+  .swap-slot > svg { grid-area: 1 / 1; }
+  .swap-slot > [data-current="false"] { opacity: 0; }
   @media (prefers-reduced-motion: no-preference) {
     .swap-slot > svg {
       transition: opacity 260ms cubic-bezier(0.2, 0, 0, 1), scale 260ms cubic-bezier(0.2, 0, 0, 1);
     }
-    .swap-slot > [data-current="false"] {
-      scale: 0.35;
-    }
+    .swap-slot > [data-current="false"] { scale: 0.35; }
   }
 
   .label-slot {
     display: inline-grid;
     place-items: center start;
   }
-  .label-slot > span {
-    grid-area: 1 / 1;
-  }
-  .label-slot > [data-visible="false"] {
-    visibility: hidden;
-  }
+  .label-slot > span { grid-area: 1 / 1; }
+  .label-slot > [data-visible="false"] { visibility: hidden; }
 
-  /* Native textarea using Blunder Mono */
   #pgn-editor {
     display: block;
     width: 100%;
-    min-height: 330px;
-    padding: 20px 22px;
+    min-height: 320px;
+    padding: 20px 22px 24px;
     border: 0;
     outline: none;
     resize: vertical;
@@ -644,49 +667,14 @@
     font-feature-settings: "calt" 1;
     font-variant-ligatures: contextual;
   }
-  #pgn-editor:focus-visible {
-    outline: none;
-  }
-  [data-theme="dark"] #pgn-editor {
-    font-palette: --blunder-dark;
-  }
+  #pgn-editor:focus-visible { outline: none; }
+  [data-theme="dark"] #pgn-editor { font-palette: --blunder-dark; }
   #pgn-editor.mode-review { font-feature-settings: "calt" 1, "ss01" 0, "ss02" 0; }
   #pgn-editor.mode-focus  { font-feature-settings: "calt" 1, "ss01" 1, "ss02" 0; }
   #pgn-editor.mode-ink    { font-feature-settings: "calt" 1, "ss01" 0, "ss02" 1; }
   #pgn-editor.mode-raw    { font-feature-settings: "calt" 0, "ss01" 0, "ss02" 0; font-variant-ligatures: none; }
 
-  /* Subtle legend strip inside the workspace footer */
-  .ws-footer {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-    padding: 10px 18px;
-    border-top: 1px solid var(--hairline);
-    background: var(--surface-subtle);
-    font-size: 12.5px;
-    color: var(--fg-muted);
-  }
-  .legend {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-  .legend-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .swatch {
-    width: 8px;
-    height: 8px;
-    border-radius: 999px;
-    flex-shrink: 0;
-  }
-
-  /* ---- Under-workspace disclosure panels (clean, symmetrical, no walls of prose) ---- */
+  /* ---- Lower strip: live raw-movetext clipboard proof + Stockfish benchmark ---- */
   .lower {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -719,21 +707,21 @@
   .panel-meta {
     font-size: 12.5px;
     color: var(--fg-faint);
+    font-variant-numeric: tabular-nums;
   }
 
-  /* Nested plain-text clipboard mirror: concentric 14px panel -> 8px inset look */
   #plain-mirror {
     display: block;
     width: 100%;
-    height: 164px;
+    height: 152px;
     padding: 12px 14px;
     border: 0;
     border-radius: 8px;
     background: var(--surface-subtle);
     color: var(--fg-muted);
     font-family: var(--font-mono-plain);
-    font-size: 12px;
-    line-height: 1.62;
+    font-size: 12.5px;
+    line-height: 1.65;
     resize: none;
     outline: none;
   }
@@ -749,9 +737,7 @@
     border-bottom: 1px solid var(--hairline);
     color: var(--fg-muted);
   }
-  table.bench td:first-child {
-    color: var(--fg);
-  }
+  table.bench td:first-child { color: var(--fg); }
   table.bench td:last-child {
     text-align: right;
     font-weight: 600;
@@ -857,76 +843,77 @@
   </div>
 
   <main class="workspace">
-    <div class="ws-header">
-      <div class="counts" aria-label="Font-computed move counts">
-        <span class="stat">
-          <span class="stat-dot" style="background:var(--c-blunder)"></span>
-          <span class="stat-num"><span class="num-reserve" aria-hidden="true">00</span><span id="c-blunder">0</span></span>
-          <span id="l-blunder">Blunders</span>
-        </span>
-        <span class="stat">
-          <span class="stat-dot" style="background:var(--c-mistake)"></span>
-          <span class="stat-num"><span class="num-reserve" aria-hidden="true">00</span><span id="c-mistake">0</span></span>
-          <span id="l-mistake">Mistakes</span>
-        </span>
-        <span class="stat">
-          <span class="stat-dot" style="background:var(--c-great)"></span>
-          <span class="stat-num"><span class="num-reserve" aria-hidden="true">00</span><span id="c-great">0</span></span>
-          Great
-        </span>
-        <span class="stat">
-          <span class="stat-dot" style="background:var(--c-book)"></span>
-          <span class="stat-num"><span class="num-reserve" aria-hidden="true">00</span><span id="c-book">0</span></span>
-          Book
-        </span>
-      </div>
-
-      <div class="ws-actions">
-        <div class="tip-wrap">
-          <button class="ghost-btn icon-only" type="button" aria-label="How move counts are measured">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4m0-4h.01"/></svg>
+    <div class="ws-header" id="meter-root">
+      <div class="ws-top">
+        <div class="meter-chips" aria-label="Font-computed move counts">
+          <button type="button" class="mchip" data-kind="blunder">
+            <span class="mchip-dot" style="background:var(--c-blunder)"></span>
+            <span class="odo" data-odo="blunder" aria-hidden="true"></span>
+            <span class="sr-only" id="c-blunder">0</span>
+            <span id="l-blunder">Blunders</span>
           </button>
-          <div class="tip-bubble" role="tooltip">
-            Counts are decoded directly from the font's GPOS advance-width delta (ss03 on vs off), with zero JavaScript chess parsing.
-          </div>
+          <button type="button" class="mchip" data-kind="mistake">
+            <span class="mchip-dot" style="background:var(--c-mistake)"></span>
+            <span class="odo" data-odo="mistake" aria-hidden="true"></span>
+            <span class="sr-only" id="c-mistake">0</span>
+            <span id="l-mistake">Mistakes</span>
+          </button>
+          <button type="button" class="mchip" data-kind="great">
+            <span class="mchip-dot" style="background:var(--c-great)"></span>
+            <span class="odo" data-odo="great" aria-hidden="true"></span>
+            <span class="sr-only" id="c-great">0</span>
+            <span>Great / Mate</span>
+          </button>
+          <button type="button" class="mchip" data-kind="book">
+            <span class="mchip-dot" style="background:var(--c-book)"></span>
+            <span class="odo" data-odo="book" aria-hidden="true"></span>
+            <span class="sr-only" id="c-book">0</span>
+            <span>Book</span>
+          </button>
         </div>
 
-        <button id="copy-btn" class="copy-btn" type="button" aria-label="Copy PGN">
-          <span class="swap-slot" aria-hidden="true">
-            <svg id="ico-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" data-current="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            <svg id="ico-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-current="false"><path d="M5 12.5 9.5 17 19 7.5"/></svg>
-          </span>
-          <span class="label-slot">
-            <span id="lbl-copy" data-visible="true">Copy PGN</span>
-            <span id="lbl-copied" data-visible="false" aria-hidden="true">Copied</span>
-          </span>
-        </button>
+        <div class="ws-actions">
+          <div class="tip-wrap">
+            <button class="ghost-btn icon-only" type="button" aria-label="How move counts are measured">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4m0-4h.01"/></svg>
+            </button>
+            <div class="tip-bubble" role="tooltip">
+              Counts are decoded directly from the font's GPOS advance-width delta (ss03 on vs off), with zero JavaScript chess parsing.
+            </div>
+          </div>
+
+          <button id="copy-btn" class="copy-btn" type="button" aria-label="Copy PGN">
+            <span class="swap-slot" aria-hidden="true">
+              <svg id="ico-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" data-current="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg id="ico-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-current="false"><path d="M5 12.5 9.5 17 19 7.5"/></svg>
+            </span>
+            <span class="label-slot">
+              <span id="lbl-copy" data-visible="true">Copy PGN</span>
+              <span id="lbl-copied" data-visible="false" aria-hidden="true">Copied</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="meter-bar" id="meter-bar" aria-hidden="true">
+        <i class="meter-seg" data-kind="blunder" style="background:var(--c-blunder);flex-grow:2"></i>
+        <i class="meter-seg" data-kind="mistake" style="background:var(--c-mistake);flex-grow:1"></i>
+        <i class="meter-seg" data-kind="great"   style="background:var(--c-great);flex-grow:3"></i>
+        <i class="meter-seg" data-kind="book"    style="background:var(--c-book);flex-grow:4"></i>
+        <i class="meter-seg seg-empty" data-kind="empty" data-zero="true" style="flex-grow:1"></i>
       </div>
     </div>
 
     <textarea id="pgn-editor" class="mode-review" spellcheck="false" aria-label="Chess PGN editor"></textarea>
-
-    <div class="ws-footer">
-      <div class="legend" aria-label="Move classification colors">
-        <span class="legend-item"><span class="swatch" style="background:var(--c-blunder)"></span>Blunder</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--c-mistake)"></span>Mistake</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--c-inacc)"></span>Inaccuracy</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--c-book)"></span>Book</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--c-great)"></span>Great</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--c-brilliant)"></span>Brilliant sac</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--c-mate)"></span>Checkmate</span>
-      </div>
-      <span>Standard HTML textarea</span>
-    </div>
   </main>
 
   <section class="lower" aria-label="Clipboard proof and Stockfish benchmark">
     <div class="panel">
       <div class="panel-head">
         <h2>Plain-text clipboard</h2>
-        <span class="panel-meta">Unmodified PGN string</span>
+        <span class="panel-meta">Unmodified PGN movetext</span>
       </div>
-      <textarea id="plain-mirror" readonly aria-label="Plain monospace text mirror"></textarea>
+      <textarea id="plain-mirror" readonly aria-label="Plain monospace movetext mirror"></textarea>
     </div>
 
     <div class="panel">
@@ -1007,6 +994,94 @@
 24. Bg5 Qd7 25. Re8+ Qxe8 26. Qxg7# 1-0`
   };
 
+  // ---- Bencho spring odometer for live GPOS counts (2 digits, 0..99) ----
+  const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const CELL_PX = 18;
+  const odometers = {};
+
+  document.querySelectorAll('[data-odo]').forEach((host) => {
+    const key = host.dataset.odo;
+    const cols = [];
+    for (let p = 1; p >= 0; p--) {
+      const col = document.createElement('span');
+      col.className = 'odo-col';
+      if (p === 0) col.dataset.on = 'true';
+      const strip = document.createElement('span');
+      strip.className = 'odo-strip';
+      for (const d of [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0]) {
+        const s = document.createElement('span');
+        s.textContent = d;
+        strip.appendChild(s);
+      }
+      col.appendChild(strip);
+      host.appendChild(col);
+      cols[p] = { col, strip, pos: 0, vel: 0, target: 0 };
+    }
+    odometers[key] = { cols, raf: 0 };
+  });
+
+  function setOdometer(key, val, instant = false) {
+    const odo = odometers[key];
+    if (!odo) return;
+    const clamped = Math.max(0, Math.min(99, val));
+    const shown = clamped >= 10 ? 2 : 1;
+    odo.cols.forEach((c, p) => {
+      c.col.dataset.on = String(p < shown);
+      const next = Math.floor(clamped / (10 ** p));
+      if (instant || reducedMotion()) {
+        c.pos = c.target = next;
+        c.vel = 0;
+        const m = ((c.pos % 10) + 10) % 10;
+        c.strip.style.transform = `translateY(${-m * CELL_PX}px)`;
+      } else {
+        c.target = next;
+      }
+    });
+    if (instant || reducedMotion() || odo.raf) return;
+    let prev = 0;
+    const tick = (t) => {
+      const dt = prev ? Math.min(2.5, Math.max(0, (t - prev) / 16.67)) : 1;
+      prev = t;
+      let busy = false;
+      for (const c of odo.cols) {
+        c.vel += (c.target - c.pos) * 0.15 * dt;
+        c.vel *= Math.pow(0.72, dt);
+        c.pos += c.vel * dt;
+        if (Math.abs(c.target - c.pos) < 0.005 && Math.abs(c.vel) < 0.005) {
+          c.pos = c.target;
+          c.vel = 0;
+        } else {
+          busy = true;
+        }
+        const m = ((c.pos % 10) + 10) % 10;
+        c.strip.style.transform = `translateY(${-m * CELL_PX}px)`;
+      }
+      odo.raf = busy ? requestAnimationFrame(tick) : 0;
+    };
+    odo.raf = requestAnimationFrame(tick);
+  }
+
+  // ---- Bencho ContextMeter hover/focus highlight between chips and stacked bar ----
+  const meterRoot = document.getElementById('meter-root');
+  const mchips = Array.from(document.querySelectorAll('.mchip'));
+  const msegs = Array.from(document.querySelectorAll('.meter-seg'));
+  function setHotKind(kind) {
+    mchips.forEach((c) => { c.dataset.on = String(kind !== null && c.dataset.kind === kind); });
+    msegs.forEach((s) => { s.dataset.dim = String(kind !== null && s.dataset.kind !== kind); });
+  }
+  mchips.forEach((c) => {
+    c.addEventListener('pointerenter', () => setHotKind(c.dataset.kind));
+    c.addEventListener('focus', () => setHotKind(c.dataset.kind));
+    c.addEventListener('blur', () => setHotKind(null));
+  });
+  msegs.forEach((s) => {
+    if (s.dataset.kind !== 'empty') {
+      s.addEventListener('pointerenter', () => setHotKind(s.dataset.kind));
+    }
+  });
+  meterRoot.addEventListener('pointerleave', () => setHotKind(null));
+
+  // ---- Editor & GPOS ss03 advance-width telemetry ----
   const editor = document.getElementById('pgn-editor');
   const mirror = document.getElementById('plain-mirror');
   const probeOff = document.getElementById('probe-off');
@@ -1017,9 +1092,8 @@
 
   function positionSegIndicator(targetBtn, instant = false) {
     if (instant) segIndicator.style.transition = 'none';
-    const x = targetBtn.offsetLeft - 3;
     segIndicator.style.width = targetBtn.offsetWidth + 'px';
-    segIndicator.style.transform = `translateX(${x}px)`;
+    segIndicator.style.transform = `translateX(${targetBtn.offsetLeft - 3}px)`;
     if (instant) {
       segIndicator.getBoundingClientRect();
       segIndicator.style.transition = '';
@@ -1028,13 +1102,19 @@
 
   function autoSizeEditor() {
     editor.style.height = 'auto';
-    editor.style.height = Math.max(310, editor.scrollHeight + 4) + 'px';
+    editor.style.height = Math.max(300, editor.scrollHeight + 4) + 'px';
   }
 
-  function updateTelemetryFromFontWidth() {
+  function formatMovetextPreview(pgn) {
+    const moveLines = pgn.split('\n').filter((l) => l.trim() && !l.trim().startsWith('['));
+    return moveLines.length ? moveLines.join('\n\n') : pgn;
+  }
+
+  function updateTelemetryFromFontWidth(instant = false) {
     const text = editor.value;
-    mirror.value = text;
+    mirror.value = formatMovetextPreview(text);
     autoSizeEditor();
+
     let totalUnits = 0;
     for (const line of text.split('\n')) {
       if (!line.trim() || line.trim().startsWith('[')) continue;
@@ -1044,18 +1124,32 @@
       totalUnits += Math.round(dx * 10);
     }
     if (totalUnits < 0) totalUnits = 0;
-    const blunders = Math.floor(totalUnits / 3000);
-    const rem1 = totalUnits % 3000;
-    const mistakes = Math.floor(rem1 / 250);
-    const rem2 = rem1 % 250;
-    const great = Math.floor(rem2 / 10);
-    const book = rem2 % 10;
-    document.getElementById('c-blunder').textContent = blunders;
-    document.getElementById('l-blunder').textContent = blunders === 1 ? 'Blunder' : 'Blunders';
-    document.getElementById('c-mistake').textContent = mistakes;
-    document.getElementById('l-mistake').textContent = mistakes === 1 ? 'Mistake' : 'Mistakes';
-    document.getElementById('c-great').textContent = great;
-    document.getElementById('c-book').textContent = book;
+    const counts = {
+      blunder: Math.floor(totalUnits / 3000),
+      mistake: Math.floor((totalUnits % 3000) / 250),
+      great: Math.floor(((totalUnits % 3000) % 250) / 10),
+      book: ((totalUnits % 3000) % 250) % 10,
+    };
+
+    for (const k of ['blunder', 'mistake', 'great', 'book']) {
+      document.getElementById('c-' + k).textContent = counts[k];
+      setOdometer(k, counts[k], instant);
+    }
+    document.getElementById('l-blunder').textContent = counts.blunder === 1 ? 'Blunder' : 'Blunders';
+    document.getElementById('l-mistake').textContent = counts.mistake === 1 ? 'Mistake' : 'Mistakes';
+
+    // Update Bencho stacked meter bar
+    const total = counts.blunder + counts.mistake + counts.great + counts.book;
+    msegs.forEach((s) => {
+      const k = s.dataset.kind;
+      if (k === 'empty') {
+        s.dataset.zero = String(total > 0);
+      } else {
+        const v = counts[k] || 0;
+        s.dataset.zero = String(v === 0);
+        s.style.flexGrow = String(Math.max(0.001, v));
+      }
+    });
   }
 
   segButtons.forEach((btn) => {
@@ -1071,11 +1165,11 @@
     btn.addEventListener('click', () => {
       presetButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
       editor.value = PRESETS[btn.dataset.preset];
-      updateTelemetryFromFontWidth();
+      updateTelemetryFromFontWidth(false);
     });
   });
 
-  // Synchronized instant theme switch (no mismatched fade speeds)
+  // Synchronized instant theme switch
   const themeBtn = document.getElementById('theme-btn');
   const icoSun = document.getElementById('ico-sun');
   const icoMoon = document.getElementById('ico-moon');
@@ -1091,7 +1185,7 @@
     requestAnimationFrame(() => document.documentElement.classList.remove('theme-switching'));
   });
 
-  // Split button download popover (inert when closed, Escape + outside-click dismiss)
+  // Split download popover
   const dlMoreBtn = document.getElementById('dl-more-btn');
   const dlMenu = document.getElementById('dl-menu');
   function setMenuOpen(open) {
@@ -1116,7 +1210,7 @@
     }
   });
 
-  // Copy twice safely: fixed slot, cancel stale reset, confirm after write succeeds
+  // Copy twice safely
   const copyBtn = document.getElementById('copy-btn');
   const icoCopy = document.getElementById('ico-copy');
   const icoCheck = document.getElementById('ico-check');
@@ -1128,10 +1222,7 @@
 
   copyBtn.addEventListener('click', async () => {
     const attempt = ++copyAttempt;
-    if (copyTimer) {
-      clearTimeout(copyTimer);
-      copyTimer = null;
-    }
+    if (copyTimer) { clearTimeout(copyTimer); copyTimer = null; }
     try {
       await navigator.clipboard.writeText(editor.value);
       if (attempt !== copyAttempt) return;
@@ -1154,18 +1245,18 @@
     }
   });
 
-  editor.addEventListener('input', updateTelemetryFromFontWidth);
+  editor.addEventListener('input', () => updateTelemetryFromFontWidth(false));
   window.addEventListener('resize', () => {
     const active = segButtons.find((b) => b.getAttribute('aria-selected') === 'true');
     if (active) positionSegIndicator(active, true);
   });
 
   editor.value = PRESETS.user;
-  mirror.value = PRESETS.user;
+  mirror.value = formatMovetextPreview(PRESETS.user);
   positionSegIndicator(segButtons[0], true);
   document.fonts.ready.then(() => {
     positionSegIndicator(segButtons[0], true);
-    updateTelemetryFromFontWidth();
+    updateTelemetryFromFontWidth(true);
   });
 </script>
 </body>
